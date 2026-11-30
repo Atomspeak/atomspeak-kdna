@@ -1,0 +1,112 @@
+name: Verify KDNA Asset
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Verify integrity, contract & hygiene
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Verify SHA-256 checksums
+        run: sha256sum -c SHA256SUMS
+
+      - name: Validate canonical draft input (0 diagnostics, 0 advisories)
+        run: |
+          OUT=$(npx --yes @aikdna/kdna-cli@0.46.0 validate-input source/minimalist-communication-system.draft.json --format human)
+          printf '%s\n' "$OUT"
+          printf '%s\n' "$OUT" | grep -q "Valid input: yes"
+          printf '%s\n' "$OUT" | grep -q "Diagnostics: none"
+          printf '%s\n' "$OUT" | grep -q "Advisories: none"
+
+      - name: Inspect compiled .kdna container metadata
+        run: |
+          OUT=$(npx --yes @aikdna/kdna-cli@0.46.0 inspect minimalist-communication-system-1.0.0.zh-CN.kdna --format human)
+          printf '%s\n' "$OUT"
+          printf '%s\n' "$OUT" | grep -q "Format valid: yes"
+          printf '%s\n' "$OUT" | grep -q "Judgments: 30"
+
+      - name: Validate compiled .kdna container and full system graph
+        run: |
+          OUT=$(npx --yes @aikdna/kdna-cli@0.46.0 validate minimalist-communication-system-1.0.0.zh-CN.kdna --system --format human)
+          printf '%s\n' "$OUT"
+          printf '%s\n' "$OUT" | grep -q "Valid: yes (status accepted, format_valid true)"
+          printf '%s\n' "$OUT" | grep -q "Diagnostics: none"
+          printf '%s\n' "$OUT" | grep -q "System checks: clean"
+
+      - name: Check blind-read catalog size (<= 7168 bytes)
+        run: |
+          BYTES=$(npx --yes @aikdna/kdna-cli@0.46.0 read minimalist-communication-system-1.0.0.zh-CN.kdna --mode catalog --allow-read --format human | wc -c | tr -d ' ')
+          echo "Catalog bytes: ${BYTES}"
+          test "${BYTES}" -le 7168
+
+      - name: Verify REVIEW.md matches compiled .kdna byte-for-byte
+        run: |
+          TMP_REVIEW="$(mktemp -d)/REVIEW.md"
+          npx --yes @aikdna/kdna-cli@0.46.0 review minimalist-communication-system-1.0.0.zh-CN.kdna --allow-read --format human --output "${TMP_REVIEW}"
+          diff -u REVIEW.md "${TMP_REVIEW}"
+
+      - name: Public repository hygiene & privacy guard
+        run: |
+          python3 - <<'PY'
+          import os, pathlib, re, stat, sys
+
+          root = pathlib.Path(".")
+          errors = []
+
+          # Patterns built with character classes to avoid embedding restricted literals.
+          host_path_re = re.compile(r"(?:^|[\s'\"(\[])(?:[/]Users[/]|[/]home[/][A-Za-z0-9._-]+[/]|[A-Za-z]:\\Users\\)")
+          hidden_work_re = re.compile(r"\.kdna[-](?:work|save)")
+
+          text_suffixes = {".md", ".json", ".yml", ".yaml", ".txt", ""}
+          for dirpath, dirnames, filenames in os.walk(root):
+              dirnames[:] = [d for d in dirnames if d != ".git"]
+              for d in dirnames:
+                  if d.startswith(".kdna-"):
+                      errors.append(f"Forbidden hidden scratch directory: {os.path.join(dirpath, d)}")
+              for fname in filenames:
+                  p = pathlib.Path(dirpath) / fname
+                  rel = p.as_posix()
+                  if fname == ".DS_Store" or fname.startswith("._"):
+                      errors.append(f"Forbidden macOS metadata file: {rel}")
+                      continue
+                  mode = stat.S_IMODE(p.stat().st_mode)
+                  if (mode & 0o444) != 0o444:
+                      errors.append(f"Non-world-readable file permission ({oct(mode)}): {rel}")
+                  if p.suffix.lower() not in text_suffixes or fname.endswith(".kdna"):
+                      continue
+                  try:
+                      content = p.read_text(encoding="utf-8")
+                  except UnicodeDecodeError:
+                      continue
+                  if host_path_re.search(content):
+                      errors.append(f"Local host absolute path detected in: {rel}")
+                  if hidden_work_re.search(content):
+                      errors.append(f"Private scratch path reference detected in: {rel}")
+
+          if errors:
+              for e in errors:
+                  print(f"ERROR: {e}", file=sys.stderr)
+              sys.exit(1)
+          print("Public repository hygiene check passed.")
+          PY

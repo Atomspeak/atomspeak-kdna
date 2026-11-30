@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 隐私、安全或商业授权事宜（见 SECURITY.md）/ Security, Privacy & Commercial Licensing
+    url: https://github.com/Atomspeak/atomspeak-kdna/blob/main/SECURITY.md
+    about: 涉及隐私清理、商业侵权、CC BY-NC-SA 4.0 商业书面授权或安全报告，请先查看 SECURITY.md 并直接发邮件至 hi@aikdna.com，切勿公开提交 Issue。
+  - name: KDNA 协议与工具链问题（上游仓库）/ KDNA Protocol, CLI & Reader Upstream
+    url: https://github.com/aikdna
+    about: 底层 .kdna 容器规范、@aikdna/kdna-cli 或 KDNA Reader 桌面端本身的缺陷与建议，请前往 aikdna 官方公开仓库反馈。

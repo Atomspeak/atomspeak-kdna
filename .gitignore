@@ -1,0 +1,30 @@
+# OS & editor clutter
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Local private working directories & scratch files
+.kdna-*/
+*.tmp
+*.temp
+*.bak
+*.orig
+*.log
+local-review.md
+my-custom-*
+
+# Dependencies & environment secrets
+node_modules/
+npm-debug.log*
+.env
+.env.*
+*.pem
+*.key

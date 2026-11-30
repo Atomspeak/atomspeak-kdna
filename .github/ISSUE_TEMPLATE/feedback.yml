@@ -1,0 +1,64 @@
+name: 使用体验与议题反馈 / Usage Feedback & Edge Case
+description: 反馈在真实沟通准备、AI Agent 挂载或 KDNA Reader 阅读中遇到的边界情况与演进建议（Report real-world usage edge cases or judgment suggestions）
+title: "[反馈] "
+labels:
+  - feedback
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢你使用《极简沟通判断系统》（`minimalist-communication-system-1.0.0.zh-CN.kdna`）。
+        提交前请先阅读 `CONTRIBUTING.md`：
+        - **严禁粘贴真实他人的聊天记录、私人姓名、联系方式、公司内部机密或未经授权的第三方隐私内容**（请全部脱敏改写为匿名情境）；
+        - 商业授权、隐私投诉或安全漏洞请勿在此公开提交，请直接发送邮件至 `hi@aikdna.com`（详见 `SECURITY.md`）。
+
+  - type: dropdown
+    id: environment
+    attributes:
+      label: 使用方式 / Usage Environment
+      description: 你是通过哪种方式使用本资产的？
+      options:
+        - KDNA Reader 桌面阅读器（macOS）
+        - 本地终端 / IDE Agent（@aikdna/kdna-cli）
+        - 网页对话 AI（上传/引用 REVIEW.md）
+        - MCP / 自定义程序集成
+        - 直接阅读仓库文档
+    validations:
+      required: true
+
+  - type: input
+    id: judgment_ids
+    attributes:
+      label: 涉及的判断 ID（可选）/ Related Judgment ID(s) (Optional)
+      description: 若涉及具体判断条目，请填写 ID（例如 `quad:destructive-repair-priority-and-exception`、`diag:snf-clear-expression-pass`）
+      placeholder: "例如：diag:pseudo-choice-and-anti-script"
+
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 脱敏后的使用处境与复现过程 / Anonymized Scenario & Steps
+      description: 请描述你遇到的沟通情境、所执行的读取步骤或提问方式（务必完全脱敏）。
+      placeholder: |
+        1. 使用场景（事前准备 / 事后复盘 / 离线阅读）：
+        2. 执行的命令或打开方式：
+        3. 实际观察到的输出或体验：
+    validations:
+      required: true
+
+  - type: textarea
+    id: expectation
+    attributes:
+      label: 你的观察或建议 / Observation or Suggestion
+      description: 你认为哪条边界、例外、适用阶段或表达可以进一步澄清？是否属于三路分诊中的“长期普遍缺口”？
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: privacy_check
+    attributes:
+      label: 公开提交前确认 / Pre-submission Checklist
+      options:
+        - label: 我确认以上内容已完成彻底脱敏，不含任何真实他人隐私、未脱敏聊天记录或保密商业信息。
+          required: true
+        - label: 我理解《极简沟通》核心判断系统为张零原创作品，反馈供作者评估后续版本演进，不构成对原作品的外部改写授权。
+          required: true

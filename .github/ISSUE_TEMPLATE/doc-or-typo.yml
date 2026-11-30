@@ -1,0 +1,47 @@
+name: 文档勘误与翻译建议 / Docs Typo & Translation
+description: 反馈 README、USAGE、HISTORY、EVIDENCE 等文档的错别字、断链、命令清晰度或多语言译名建议（Report doc typos, broken links, or translation ideas）
+title: "[文档] "
+labels:
+  - documentation
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎帮助我们把本仓库的公开文档打磨得更清晰、准确、易读。
+        若涉及底层 `.kdna` 协议、CLI 或桌面阅读器自身的问题，请直接向对应开源上游仓库（`aikdna/kdna`、`aikdna/kdna-cli`、`aikdna/kdna-skills`、`aikdna/kdna-reader-releases`）或 `hi@aikdna.com` 反馈。
+
+  - type: dropdown
+    id: doc_file
+    attributes:
+      label: 涉及文件 / Target File
+      options:
+        - README.md
+        - USAGE.md
+        - HISTORY.md
+        - EVIDENCE.md
+        - CHANGELOG.md
+        - CONTRIBUTING.md
+        - SECURITY.md
+        - 其他文件 / 多语言译名讨论
+    validations:
+      required: true
+
+  - type: textarea
+    id: location_and_issue
+    attributes:
+      label: 具体位置与问题描述 / Location & Description
+      description: 请指出章节、行号或原文片段，并说明发现的错别字、断链、命令歧义或译名建议。
+      placeholder: |
+        - 文件与位置：
+        - 当前原文：
+        - 建议修改及理由：
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认事项 / Confirmation
+      options:
+        - label: 我确认本条反馈不含任何私人敏感信息或第三方未授权材料。
+          required: true

@@ -1,0 +1,101 @@
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+=======================================================================================
+
+Copyright (c) 2026 张零 (Zhang Ling). All rights reserved.
+
+---------------------------------------------------------------------------------------
+中文版权与许可声明（重要）
+---------------------------------------------------------------------------------------
+
+1. 著作权与商业版权归属
+   本仓库所载《极简沟通判断系统》（包括但不限于 `.kdna` 判断资产原件、`source/minimalist-communication-system.draft.json`
+   判断源稿、`REVIEW.md`、`HISTORY.md`、`USAGE.md`、`EVIDENCE.md`、`README.md` 及相关原创文字与
+   结构编排）的全部著作权与**独家商业版权**归原作者 **张零（Zhang Ling）** 独有。
+
+2. 免费非商业开源授权（CC BY-NC-SA 4.0）
+   除另有明确注明外，本作品依据《知识共享 署名-非商业性使用-相同方式共享 4.0 国际许可协议》
+   （Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International，简称
+   `CC BY-NC-SA 4.0`）向公众免费开放：
+
+   - **你可以自由地**：
+     - **共享**：以任何媒介或格式复制、发行本作品，用于个人学习、个人 AI Agent 挂载、
+       非商业研究与公益/社区交流；
+     - **演绎**：在非商业目的下对本作品进行修改、转换、翻译或基于本作品进行再创作。
+   - **前提是你必须遵守以下条件**：
+     - **署名（BY）**：必须给出清晰适当的原作者署名（**张零 / Zhang Ling**），提供指向本许可的
+       链接，并说明是否对原作品作了修改；不得以任何方式暗示作者为你或你的使用方式背书；
+     - **非商业性使用（NC）**：不得将本作品或其演绎版本用于任何商业目的；
+     - **相同方式共享（SA）**：如果你对本作品进行再混合、转换或基于其再创作，你必须以与本许可
+       相同的 `CC BY-NC-SA 4.0` 协议分发你的贡献。
+
+3. 商业使用范围与书面授权
+   凡以直接或间接获取商业利益、经济回报或付费转化为目的的使用，均属于商业使用，**必须事先取得
+   作者张零（Zhang Ling）的书面授权**，包括但不限于：
+   - 将本判断系统（含 `.kdna`、`source/minimalist-communication-system.draft.json` 或其改写/翻译版本）打包进付费课程、商业培训、
+     企业内训、付费训练营、付费咨询工具包或出版物；
+   - 将本判断系统内置、集成或作为核心内容封装于商业软件、商业 SaaS、付费智能体产品、
+     付费 API 服务或付费知识库中对外提供；
+   - 未经授权以本作品名义开展商业变现或商业品牌联合背书。
+
+   商业授权联系邮箱：hi@aikdna.com
+
+4. 第三方归功与边界说明
+   - 本判断系统中提及的外部思想启发（例如斯蒂芬·柯维 Stephen R. Covey 关于“刺激与回应之间的间隙”
+     的表述）其原作著作权归各自原作者所有，本许可不覆盖亦不转让任何第三方权利；
+   - `.kdna` 开放文件格式规范与 AIKDNA 开源工具链（如 `@aikdna/kdna-cli`、`@aikdna/kdna-core`、
+     `@aikdna/kdna-read`）由各自独立开源仓库按其所载许可（Apache-2.0 等）另行治理；`AIKDNA` 与
+     `KDNA` 相关品牌与标识权利归其权利人保留；
+   - 本作品为作者原创的沟通方法论与判断系统，按“现状（AS IS）”提供，不构成法律意见、医疗建议、
+     心理危机干预或任何效果保证。
+
+---------------------------------------------------------------------------------------
+English Copyright & License Notice
+---------------------------------------------------------------------------------------
+
+1. Ownership & Exclusive Commercial Rights
+   All copyright and **exclusive commercial rights** in the *Minimalist Communication
+   Judgment System* (《极简沟通判断系统》) contained in this repository—including the `.kdna`
+   judgment asset, its canonical `source/minimalist-communication-system.draft.json`, `REVIEW.md`, `HISTORY.md`, `USAGE.md`,
+   `EVIDENCE.md`, `README.md`, and original prose/structure—belong solely to the author,
+   **Zhang Ling (张零)**.
+
+2. Free Non-Commercial Open License (CC BY-NC-SA 4.0)
+   Unless otherwise noted, this work is licensed to the public under the **Creative Commons
+   Attribution-NonCommercial-ShareAlike 4.0 International License (`CC BY-NC-SA 4.0`)**:
+   - **You are free to** copy, redistribute, mount in personal AI Agents, study, and adapt
+     this work for **non-commercial purposes**;
+   - **Under the following terms**:
+     - **Attribution (BY)**: Credit **Zhang Ling (张零)** clearly, link to this license, and
+       indicate whether changes were made, without implying endorsement;
+     - **NonCommercial (NC)**: You may not use this material or derivatives for commercial
+       purposes;
+     - **ShareAlike (SA)**: Any remix, translation, or derivative work must be distributed
+       under the identical `CC BY-NC-SA 4.0` license.
+
+3. Commercial Licensing
+   Any commercial use—including paid courses, commercial training, paid consulting kits,
+   commercial publications, or bundling/embedding into commercial software, SaaS, paid
+   AI agent products, or paid APIs—requires **prior written authorization** from Zhang Ling.
+   Commercial inquiries: hi@aikdna.com
+
+4. Third-Party Attributions, Format Separation & Disclaimer
+   - External intellectual inspirations referenced in the work (such as Stephen R. Covey's
+     framing of "the space between stimulus and response") remain the property of their
+     respective authors and are not sublicensed herein.
+   - The open `.kdna` file format and AIKDNA reference tools (`@aikdna/kdna-cli`,
+     `@aikdna/kdna-core`, `@aikdna/kdna-read`) are governed separately by their own
+     repositories and licenses (Apache-2.0).
+   - Provided "AS IS" without warranty of any kind; this work does not constitute legal,
+     medical, or clinical psychological advice.
+
+---------------------------------------------------------------------------------------
+Canonical Legal Code Reference
+---------------------------------------------------------------------------------------
+
+The full binding legal text of the Creative Commons Attribution-NonCommercial-ShareAlike
+4.0 International Public License is incorporated by reference and available at:
+
+  https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+  https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.zh-hans
+
+SPDX-License-Identifier: CC-BY-NC-SA-4.0

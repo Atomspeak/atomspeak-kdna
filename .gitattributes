@@ -1,0 +1,15 @@
+# Default text normalization: UTF-8 with LF line endings
+* text=auto eol=lf
+
+# Compiled KDNA judgment assets are binary ZIP/CBOR containers
+*.kdna binary
+
+# Explicit LF enforcement for public docs, schemas, checksums, and CI workflows
+*.md text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+SHA256SUMS text eol=lf
+LICENSE text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf

@@ -7,7 +7,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        感谢你使用《极简沟通判断系统》（`minimalist-communication-system-1.0.0.zh-CN.kdna`）。
+        感谢你使用《极简沟通判断系统》（`v1.0.1` 中英双语 `.kdna` 资产：`minimalist-communication-system-1.0.1.zh-CN.kdna` / `minimalist-communication-system-1.0.1.en.kdna`）。
         提交前请先阅读 `CONTRIBUTING.md`：
         - **严禁粘贴真实他人的聊天记录、私人姓名、联系方式、公司内部机密或未经授权的第三方隐私内容**（请全部脱敏改写为匿名情境）；
         - 商业授权、隐私投诉或安全漏洞请勿在此公开提交，请直接发送邮件至 `hi@aikdna.com`（详见 `SECURITY.md`）。
@@ -20,7 +20,7 @@ body:
       options:
         - KDNA Reader 桌面阅读器（macOS）
         - 本地终端 / IDE Agent（@aikdna/kdna-cli）
-        - 网页对话 AI（上传/引用 REVIEW.md）
+        - 网页对话 AI（上传/引用 REVIEW.md 或 REVIEW.en.md）
         - MCP / 自定义程序集成
         - 直接阅读仓库文档
     validations:

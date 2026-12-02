@@ -1,4 +1,4 @@
-name: Verify KDNA Asset
+name: Verify KDNA Bilingual Assets
 
 on:
   push:
@@ -16,8 +16,14 @@ concurrency:
 
 jobs:
   verify:
-    name: Verify integrity, contract & hygiene
+    name: Verify bilingual integrity, contract & hygiene
     runs-on: ubuntu-latest
+    env:
+      KDNA_CLI: "@aikdna/kdna-cli@0.47.0"
+      ZH_ASSET: "minimalist-communication-system-1.0.1.zh-CN.kdna"
+      EN_ASSET: "minimalist-communication-system-1.0.1.en.kdna"
+      ZH_DRAFT: "source/minimalist-communication-system.draft.json"
+      EN_DRAFT: "source/minimalist-communication-system.en.draft.json"
 
     steps:
       - name: Checkout repository
@@ -28,43 +34,74 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Verify SHA-256 checksums
-        run: sha256sum -c SHA256SUMS
-
-      - name: Validate canonical draft input (0 diagnostics, 0 advisories)
+      - name: Verify 4-file bilingual SHA-256 checksums
         run: |
-          OUT=$(npx --yes @aikdna/kdna-cli@0.46.0 validate-input source/minimalist-communication-system.draft.json --format human)
-          printf '%s\n' "$OUT"
-          printf '%s\n' "$OUT" | grep -q "Valid input: yes"
-          printf '%s\n' "$OUT" | grep -q "Diagnostics: none"
-          printf '%s\n' "$OUT" | grep -q "Advisories: none"
+          COUNT=$(grep -cve '^[[:space:]]*$' SHA256SUMS)
+          echo "Checksum entries: ${COUNT}"
+          test "${COUNT}" -eq 4
+          sha256sum -c SHA256SUMS
 
-      - name: Inspect compiled .kdna container metadata
+      - name: Validate canonical bilingual drafts (0 diagnostics, 0 advisories)
         run: |
-          OUT=$(npx --yes @aikdna/kdna-cli@0.46.0 inspect minimalist-communication-system-1.0.0.zh-CN.kdna --format human)
-          printf '%s\n' "$OUT"
-          printf '%s\n' "$OUT" | grep -q "Format valid: yes"
-          printf '%s\n' "$OUT" | grep -q "Judgments: 30"
+          for DRAFT in "${ZH_DRAFT}" "${EN_DRAFT}"; do
+            echo "=== validate-input: ${DRAFT} ==="
+            OUT=$(npx --yes "${KDNA_CLI}" validate-input "${DRAFT}" --format human)
+            printf '%s\n' "$OUT"
+            printf '%s\n' "$OUT" | grep -q "Valid input: yes"
+            printf '%s\n' "$OUT" | grep -q "Diagnostics: none"
+            printf '%s\n' "$OUT" | grep -q "Advisories: none"
+          done
 
-      - name: Validate compiled .kdna container and full system graph
+      - name: Inspect compiled bilingual .kdna containers (verified_document_2)
         run: |
-          OUT=$(npx --yes @aikdna/kdna-cli@0.46.0 validate minimalist-communication-system-1.0.0.zh-CN.kdna --system --format human)
-          printf '%s\n' "$OUT"
-          printf '%s\n' "$OUT" | grep -q "Valid: yes (status accepted, format_valid true)"
-          printf '%s\n' "$OUT" | grep -q "Diagnostics: none"
-          printf '%s\n' "$OUT" | grep -q "System checks: clean"
+          for ASSET in "${ZH_ASSET}" "${EN_ASSET}"; do
+            echo "=== inspect: ${ASSET} ==="
+            OUT=$(npx --yes "${KDNA_CLI}" inspect "${ASSET}" --format human)
+            printf '%s\n' "$OUT"
+            printf '%s\n' "$OUT" | grep -q "Format valid: yes"
+            printf '%s\n' "$OUT" | grep -q "Judgments: 30"
+            printf '%s\n' "$OUT" | grep -q "checksums: verified_document_2"
+            printf '%s\n' "$OUT" | grep -q "Diagnostics: none"
+          done
 
-      - name: Check blind-read catalog size (<= 7168 bytes)
+      - name: Validate compiled bilingual .kdna containers and full system graph
         run: |
-          BYTES=$(npx --yes @aikdna/kdna-cli@0.46.0 read minimalist-communication-system-1.0.0.zh-CN.kdna --mode catalog --allow-read --format human | wc -c | tr -d ' ')
-          echo "Catalog bytes: ${BYTES}"
-          test "${BYTES}" -le 7168
+          for ASSET in "${ZH_ASSET}" "${EN_ASSET}"; do
+            echo "=== validate --system: ${ASSET} ==="
+            OUT=$(npx --yes "${KDNA_CLI}" validate "${ASSET}" --system --format human)
+            printf '%s\n' "$OUT"
+            printf '%s\n' "$OUT" | grep -q "Valid: yes (status accepted, format_valid true)"
+            printf '%s\n' "$OUT" | grep -q "Diagnostics: none"
+            printf '%s\n' "$OUT" | grep -q "System checks: clean"
+          done
 
-      - name: Verify REVIEW.md matches compiled .kdna byte-for-byte
+      - name: Check bilingual blind-read catalog size (<= 8192 bytes)
         run: |
-          TMP_REVIEW="$(mktemp -d)/REVIEW.md"
-          npx --yes @aikdna/kdna-cli@0.46.0 review minimalist-communication-system-1.0.0.zh-CN.kdna --allow-read --format human --output "${TMP_REVIEW}"
-          diff -u REVIEW.md "${TMP_REVIEW}"
+          for ASSET in "${ZH_ASSET}" "${EN_ASSET}"; do
+            BYTES=$(npx --yes "${KDNA_CLI}" read "${ASSET}" --mode catalog --allow-read --format human | wc -c | tr -d ' ')
+            echo "Catalog bytes (${ASSET}): ${BYTES}"
+            test "${BYTES}" -gt 0
+            test "${BYTES}" -le 8192
+          done
+
+      - name: Verify REVIEW.md and REVIEW.en.md match compiled .kdna byte-for-byte
+        run: |
+          TMP_DIR="$(mktemp -d)"
+          npx --yes "${KDNA_CLI}" review "${ZH_ASSET}" --allow-read --format human --output "${TMP_DIR}/REVIEW.md"
+          diff -u REVIEW.md "${TMP_DIR}/REVIEW.md"
+          npx --yes "${KDNA_CLI}" review "${EN_ASSET}" --allow-read --format human --output "${TMP_DIR}/REVIEW.en.md"
+          diff -u REVIEW.en.md "${TMP_DIR}/REVIEW.en.md"
+
+      - name: Smoke-test bilingual multi-asset composition (--assets)
+        run: |
+          OUT=$(npx --yes "${KDNA_CLI}" read --assets "${ZH_ASSET},${EN_ASSET}" --mode catalog --allow-read --format human)
+          printf '%s\n' "$OUT" | head -n 30
+          printf '%s\n' "$OUT" | grep -q "Read: ready (multi-asset catalog, 2 assets)"
+          printf '%s\n' "$OUT" | grep -q "${ZH_ASSET}"
+          printf '%s\n' "$OUT" | grep -q "${EN_ASSET}"
+          COUNT=$(printf '%s\n' "$OUT" | grep -c "Catalog (30 judgments)")
+          echo "Multi-asset catalogs found: ${COUNT}"
+          test "${COUNT}" -eq 2
 
       - name: Public repository hygiene & privacy guard
         run: |
@@ -77,6 +114,12 @@ jobs:
           # Patterns built with character classes to avoid embedding restricted literals.
           host_path_re = re.compile(r"(?:^|[\s'\"(\[])(?:[/]Users[/]|[/]home[/][A-Za-z0-9._-]+[/]|[A-Za-z]:\\Users\\)")
           hidden_work_re = re.compile(r"\.kdna[-](?:work|save)")
+          forbidden_rules = [
+              ("legacy domain", re.compile(r"m[c]cic\.com", re.I)),
+              ("legacy brand", re.compile(r"K[n]owledgeDNA", re.I)),
+              ("private workspace", re.compile(r"z[h]anglingx", re.I)),
+              ("private repo slug", re.compile(r"aikdna[/]kdna[-]reader(?![-])", re.I)),
+          ]
 
           text_suffixes = {".md", ".json", ".yml", ".yaml", ".txt", ""}
           for dirpath, dirnames, filenames in os.walk(root):
@@ -103,6 +146,9 @@ jobs:
                       errors.append(f"Local host absolute path detected in: {rel}")
                   if hidden_work_re.search(content):
                       errors.append(f"Private scratch path reference detected in: {rel}")
+                  for label, pat in forbidden_rules:
+                      if pat.search(content):
+                          errors.append(f"Forbidden {label} reference detected in: {rel}")
 
           if errors:
               for e in errors:

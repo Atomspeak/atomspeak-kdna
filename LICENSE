@@ -8,9 +8,13 @@ Copyright (c) 2026 张零 (Zhang Ling). All rights reserved.
 ---------------------------------------------------------------------------------------
 
 1. 著作权与商业版权归属
-   本仓库所载《极简沟通判断系统》（包括但不限于 `.kdna` 判断资产原件、`source/minimalist-communication-system.draft.json`
-   判断源稿、`REVIEW.md`、`HISTORY.md`、`USAGE.md`、`EVIDENCE.md`、`README.md` 及相关原创文字与
-   结构编排）的全部著作权与**独家商业版权**归原作者 **张零（Zhang Ling）** 独有。
+   本仓库所载《极简沟通判断系统》（包括但不限于中英双语 `.kdna` 判断资产原件
+   `minimalist-communication-system-*.zh-CN.kdna` / `minimalist-communication-system-*.en.kdna`、
+   双语声明式判断源稿 `source/minimalist-communication-system.draft.json` /
+   `source/minimalist-communication-system.en.draft.json`、`REVIEW.md`、`REVIEW.en.md`、
+   `HISTORY.md`、`HISTORY.en.md`、`USAGE.md`、`USAGE.en.md`、`EVIDENCE.md`、`EVIDENCE.en.md`、
+   `README.md`、`README.en.md` 及相关原创文字与结构编排）的全部著作权与**独家商业版权**归原作者
+   **张零（Zhang Ling）** 独有。
 
 2. 免费非商业开源授权（CC BY-NC-SA 4.0）
    除另有明确注明外，本作品依据《知识共享 署名-非商业性使用-相同方式共享 4.0 国际许可协议》
@@ -31,8 +35,9 @@ Copyright (c) 2026 张零 (Zhang Ling). All rights reserved.
 3. 商业使用范围与书面授权
    凡以直接或间接获取商业利益、经济回报或付费转化为目的的使用，均属于商业使用，**必须事先取得
    作者张零（Zhang Ling）的书面授权**，包括但不限于：
-   - 将本判断系统（含 `.kdna`、`source/minimalist-communication-system.draft.json` 或其改写/翻译版本）打包进付费课程、商业培训、
-     企业内训、付费训练营、付费咨询工具包或出版物；
+   - 将本判断系统（含中英双语 `.kdna`、`source/minimalist-communication-system.draft.json`、
+     `source/minimalist-communication-system.en.draft.json` 或其改写/翻译版本）打包进付费课程、
+     商业培训、企业内训、付费训练营、付费咨询工具包或出版物；
    - 将本判断系统内置、集成或作为核心内容封装于商业软件、商业 SaaS、付费智能体产品、
      付费 API 服务或付费知识库中对外提供；
    - 未经授权以本作品名义开展商业变现或商业品牌联合背书。
@@ -54,9 +59,13 @@ English Copyright & License Notice
 
 1. Ownership & Exclusive Commercial Rights
    All copyright and **exclusive commercial rights** in the *Minimalist Communication
-   Judgment System* (《极简沟通判断系统》) contained in this repository—including the `.kdna`
-   judgment asset, its canonical `source/minimalist-communication-system.draft.json`, `REVIEW.md`, `HISTORY.md`, `USAGE.md`,
-   `EVIDENCE.md`, `README.md`, and original prose/structure—belong solely to the author,
+   Judgment System* (《极简沟通判断系统》) contained in this repository—including both the
+   Chinese and English `.kdna` judgment assets (`minimalist-communication-system-*.zh-CN.kdna`
+   and `minimalist-communication-system-*.en.kdna`), their canonical declarative sources
+   (`source/minimalist-communication-system.draft.json` and
+   `source/minimalist-communication-system.en.draft.json`), `REVIEW.md`, `REVIEW.en.md`,
+   `HISTORY.md`, `HISTORY.en.md`, `USAGE.md`, `USAGE.en.md`, `EVIDENCE.md`, `EVIDENCE.en.md`,
+   `README.md`, `README.en.md`, and original prose/structure—belong solely to the author,
    **Zhang Ling (张零)**.
 
 2. Free Non-Commercial Open License (CC BY-NC-SA 4.0)

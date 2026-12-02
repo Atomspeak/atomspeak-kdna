@@ -1,0 +1,1864 @@
+{
+  "format": "kdna.draft/1",
+  "asset": {
+    "id": "minimalist-communication-system",
+    "type": "domain",
+    "title": "Minimalist Communication Judgment System",
+    "summary": "An original communication judgment and self-cultivation system centered on choice, covering the nature of communication, the Three Traps, the Three Live Questions, Core Principles, the State Quadrant, the Goal Model, off-stage ACE practice boundaries, and the safety circuit breaker.",
+    "description": "Distilled by Zhang Ling from thirteen years of original research, teaching, and practice in Minimalist Communication. Built to help human readers and AI assistants examine beliefs, see the other person clearly, and clarify real needs at difficult conversational crossroads—while enforcing the boundary between live dialogue and off-stage practice, rejecting manipulation scripts and self-erasing appeasement, and returning attention to real interaction and personal growth.",
+    "keywords": [
+      "Minimalist Communication",
+      "communication judgment system",
+      "Core Principles",
+      "State Quadrant",
+      "Goal Model",
+      "ACE Off-Stage Scaffold",
+      "Zhang Ling"
+    ],
+    "language": "en",
+    "version": "1.0.1",
+    "license": {
+      "identifier": "CC-BY-NC-SA-4.0",
+      "uri": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "provenance_mode": "works",
+    "lineage": [
+      {
+        "source_asset_id": "asset:minimalist-communication-system",
+        "source_version": "1.0.0",
+        "relationship": "revised_from"
+      }
+    ],
+    "history": {
+      "coverage": "complete",
+      "statement": "Upgraded from v1.0.0 to v1.0.1 and released alongside the 1:1 isomorphic English edition: activates CLI 0.47.0 native boundary effects (exclude/out_of_domain/limit), calibration rationale roles (calibration), provenance mode (works), explicit rights_holder attribution, and checksums.json verification, while adding one off-stage/AI boundary qualify edge (48 -> 49 edges) based on the v1.0.0 blind evaluation.",
+      "entries": [
+        {
+          "id": "rev:1.0.0",
+          "version": "1.0.0",
+          "at": "2026-11-30T01:32:00Z",
+          "summary": "Initial public release of the Minimalist Communication Judgment System v1.0.0 (6 chapters, 30 judgments, 48 typed relationships, 6 conditional exceptions; Chinese edition)."
+        },
+        {
+          "id": "rev:1.0.1",
+          "version": "1.0.1",
+          "at": "2026-12-02T03:30:00Z",
+          "previous": "rev:1.0.0",
+          "summary": "Upgraded to CLI 0.47.0 with provenance_mode, rights_holder, typed boundaries.effect (exclude/out_of_domain/limit), reasons.role (calibration), and checksums.json; added one comm:growth-delivery-and-ai-boundary -> train:ace-offstage-scaffold-not-live-script qualify edge (48 -> 49 edges, max closure strictly 4) and launched the isomorphic English edition."
+        }
+      ]
+    }
+  },
+  "scope": "Applies to adults preparing for, debriefing, explaining, or seeking a single-point awareness cue in consequential conversations across close relationships, family life, workplace collaboration, and everyday exchanges. Explicitly excludes generating manipulation scripts, running training checklists during live synchronous dialogue, and handling violence, coercion, unlawful harm, or medical and clinical psychological crises.",
+  "actors": [
+    {
+      "id": "zhangling",
+      "name": "Zhang Ling",
+      "kind": "person"
+    }
+  ],
+  "creator": {
+    "id": "zhangling",
+    "name": "Zhang Ling",
+    "kind": "person",
+    "statement": "This judgment system is authored by Zhang Ling, who holds full copyright and exclusive commercial rights. Personal study, personal AI Agent use, and non-commercial sharing with attribution are freely licensed under CC BY-NC-SA 4.0; commercial courses, corporate training, paid consulting toolkits, and commercial product integrations require prior written authorization from the author. External intellectual inspirations cited herein (such as Stephen R. Covey on the space between stimulus and response) are attributed separately and remain the property of their respective authors. This file was reviewed and approved by the author with AI tools serving solely as structural and editorial aids, never as independent co-authors."
+  },
+  "rights_holder": {
+    "id": "zhangling",
+    "name": "Zhang Ling",
+    "kind": "person",
+    "statement": "Zhang Ling holds full copyright and exclusive commercial rights to the Minimalist Communication Judgment System. Personal study, personal AI Agent use, and non-commercial sharing with attribution are licensed under CC BY-NC-SA 4.0; commercial courses, corporate training, paid consulting toolkits, and commercial product integrations require prior written authorization from the author."
+  },
+  "highest_question": "At consequential and difficult conversational crossroads, how do you stop unexamined automatic reactions from taking over—see your beliefs, the other person, and your real need clearly—and make a grounded choice while honoring hard boundaries and real-world limits?",
+  "boundaries": [
+    {
+      "effect": "exclude",
+      "statement": "Whenever violence, threats, stalking, coercive control, or any danger to physical safety is present, this judgment system halts immediately: physical safety, leaving danger, and contacting police, legal, medical, or crisis professionals take absolute priority over any communication repair."
+    },
+    {
+      "effect": "out_of_domain",
+      "statement": "When the core problem is clear unlawful harm, severe institutional or resource deficits, or a medical or clinical psychological crisis, it lies outside this system's domain: personal communication practice cannot substitute for professional or institutional intervention."
+    },
+    {
+      "effect": "exclude",
+      "statement": "Attempts to use this system to generate deceptive, threatening, guilt-tripping, or manipulative scripts—or to weaponize its principles to put another person on trial—are explicitly excluded, and this system declines to assist."
+    }
+  ],
+  "misuse": [
+    "Never treat this asset's chapter order (Chapters 1 through 6) or the six-step ACE scaffold as a sequential script to execute during live arguments, phone clashes, or rapid group chats.",
+    "Never use this asset as a smooth-talking script generator or quick manipulation guide that wraps a single intent to force someone to back down in polite phrasing.",
+    "Never turn the four Core Principles, the State Quadrant, or the Three Traps outward to lecture others, pass moral judgment, assign permanent personality labels, or demand emotional validation.",
+    "Never cite Agency ('I am responsible for my own emotions') or Path ('I believe communication is the better option') under violence, coercion, or ongoing abuse to pressure someone into enduring harm or reaching dialogue consensus first."
+  ],
+  "worldview": [
+    "Communication is not one-way broadcasting that ends when you finish speaking; it is the full interaction formed by what you say, what the other person actually hears and feels, and how both sides act next—in service of obtaining, building, or protecting what genuinely matters in life.",
+    "Choice is the organizing center of Minimalist Communication. Minimalism strips away not word count or real complexity, but the competing variables vying for attention under pressure—always holding usefulness first and simplicity second.",
+    "Communication capability comes from behavioral practice rather than static theory; the tools and off-stage scaffold serve as a raft for crossing the river, and the ultimate deliverable is the growing self.",
+    "From start to finish, this discipline points inward at yourself: look to the other person, hold yourself to account—yet it never excuses harm done by others, nor does it guarantee every conversation will succeed.",
+    "The three focuses, four principles, two axes, and three need types are bounded original design choices shaped through practical subtraction; they do not claim to exhaust all laws of human communication or to be scientifically proven the sole optimal taxonomy."
+  ],
+  "value_order": [
+    "Physical safety, basic dignity, and protection of lawful rights > preserving conversational warmth or surface consensus",
+    "Verifying observable facts and seeing the specific person in front of you (grounded in their experience) > self-centered impressions, mind-reading, or polished phrasing",
+    "Holding yourself to account alongside firm, honest boundaries > blaming or controlling others, or self-erasing appeasement",
+    "Practical usefulness in real interaction tested against live feedback > tidy brevity, step-by-step completeness, or eloquent debriefs",
+    "Candid influence that preserves the other person's genuine right to say no > short-term compliance gained through deception, coercion, or manipulation"
+  ],
+  "sources": [
+    {
+      "id": "src:book-2.0",
+      "title": "Minimalist Communication 2.0",
+      "identity": "Zhang Ling, Zhejiang Science & Technology Press, 2025 (verified against the author's 2.0 manuscript source; does not claim page-by-page verification against the printed PDF)"
+    },
+    {
+      "id": "src:essay-13years",
+      "title": "Zhang Ling and Minimalist Communication: Thirteen Years of Mutual Shaping",
+      "identity": "Signed public essay by Zhang Ling, October 2026 (specific clauses on the Destructive-state exception and off-stage ACE positioning were updated by the author's November 2026 calibration)"
+    },
+    {
+      "id": "src:author-2026-revision",
+      "title": "Minimalist Communication Core Judgment System — 2026 Author Calibration",
+      "identity": "Authoritative November 2026 calibration by Zhang Ling finalizing core boundaries, the Destructive-state value-first exception, off-stage ACE positioning, and system evolution criteria"
+    },
+    {
+      "id": "src:covey-gap",
+      "title": "The 7 Habits of Highly Effective People (The Space Between Stimulus and Response)",
+      "identity": "Inspired by Stephen R. Covey; cited solely to credit the intellectual origin of 'the space between stimulus and response'"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sec:essence-and-choice",
+      "number": "1",
+      "title": "The Nature of Communication and Choice as Center",
+      "judgments": [
+        "comm:interaction-and-value-anchor",
+        "comm:minimalism-attention-budget",
+        "comm:choice-core-and-outcome-separation",
+        "comm:growth-delivery-and-ai-boundary",
+        "comm:two-auto-reactions-and-attention-trap"
+      ]
+    },
+    {
+      "id": "sec:traps-and-gap",
+      "number": "2",
+      "title": "The Three Traps, the Space, and Anti-Script Diagnosis",
+      "judgments": [
+        "diag:three-traps-diagnosis",
+        "diag:gap-and-three-questions",
+        "diag:pseudo-choice-and-anti-script",
+        "diag:snf-clear-expression-pass"
+      ]
+    },
+    {
+      "id": "sec:core-principles",
+      "number": "3",
+      "title": "Calibrating Beliefs: Core Principles and Self-Cultivation Limits",
+      "judgments": [
+        "princ:fire-prevention-beliefs",
+        "princ:balance-dignity-and-humility",
+        "princ:path-willingness-not-forcing",
+        "princ:ownership-of-emotion-bidirectional",
+        "princ:respect-choice-influence-vs-control",
+        "princ:self-cultivation-only-no-judging"
+      ]
+    },
+    {
+      "id": "sec:state-quadrant",
+      "number": "4",
+      "title": "Seeing the Other Person: The State Quadrant and Feedback Calibration",
+      "judgments": [
+        "quad:other-centered-two-axes",
+        "quad:verify-not-mindread-and-multi-party",
+        "quad:destructive-repair-priority-and-exception",
+        "quad:eight-pathways-and-feedback-check"
+      ]
+    },
+    {
+      "id": "sec:goal-model",
+      "number": "5",
+      "title": "Clarifying Needs: The Goal Model and Compatible Pathways",
+      "judgments": [
+        "goal:four-concepts-and-seven-types",
+        "goal:composite-tradeoff-and-compatibility",
+        "goal:twelve-pathways-and-real-reference",
+        "goal:legitimacy-and-ethics-boundary"
+      ]
+    },
+    {
+      "id": "sec:training-boundaries-meta",
+      "number": "6",
+      "title": "Off-Stage Practice, Stage Isolation, Safety Circuit Breaker, and Evolution",
+      "judgments": [
+        "train:tools-independence-and-mechanism",
+        "train:ace-offstage-scaffold-not-live-script",
+        "train:raft-internalization-and-two-ledgers",
+        "bound:probability-and-non-comm-limits",
+        "bound:safety-and-abuse-circuit-breaker",
+        "meta:core-stability-and-humility",
+        "meta:system-evolution-four-criteria"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "kind": "conflict",
+      "from": "diag:pseudo-choice-and-anti-script",
+      "to": "diag:snf-clear-expression-pass",
+      "statement": "Rejecting manipulative phrasing and leaving clear, honest drafts untouched counterbalance each other: one blocks polite disguises for forcing submission, while the other prevents over-editing a draft that is already direct, factual, and respectful."
+    },
+    {
+      "kind": "conflict",
+      "from": "princ:path-willingness-not-forcing",
+      "to": "bound:probability-and-non-comm-limits",
+      "statement": "Believing communication is the better option stands in productive tension with acknowledging non-communication limits: together they guard against both fatalistic withdrawal after one setback and relentless pushing against hard constraints or sustained refusal."
+    },
+    {
+      "kind": "conflict",
+      "from": "comm:choice-core-and-outcome-separation",
+      "to": "train:raft-internalization-and-two-ledgers",
+      "statement": "Refusing to rename communication success as choice success counterbalances keeping separate ledgers in review: neither hide from unsolved external reality behind 'at least I chose,' nor erase real personal growth when external constraints hold firm."
+    },
+    {
+      "kind": "conflict",
+      "from": "comm:minimalism-attention-budget",
+      "to": "meta:system-evolution-four-criteria",
+      "statement": "Stripping down live attention variables stands in tension with preserving internal completeness as the system evolves; whenever they pull apart, usefulness comes before brevity—never bloating the catalog for show, yet never cutting vital boundaries for tidy prose."
+    },
+    {
+      "kind": "conflict",
+      "from": "comm:two-auto-reactions-and-attention-trap",
+      "to": "diag:gap-and-three-questions",
+      "statement": "Using the Three Live Questions to wake conscious awareness counterbalances the warning that Attentional Mode can still serve old biases: pausing to think opens the door out of reflex, yet does not by itself guarantee freedom—and the long-term aim is building better trained automatic responses."
+    },
+    {
+      "kind": "qualify",
+      "from": "princ:self-cultivation-only-no-judging",
+      "to": "princ:fire-prevention-beliefs",
+      "statement": "Adopting Core Principles ahead of time exists purely for self-restraint; never flip the four principles around as a moral yardstick to grade or police other people."
+    },
+    {
+      "kind": "qualify",
+      "from": "princ:self-cultivation-only-no-judging",
+      "to": "princ:balance-dignity-and-humility",
+      "statement": "Balance calibrates your own posture of humility and dignity; never use it to accuse a manager, partner, or colleague of failing to treat you as an equal."
+    },
+    {
+      "kind": "qualify",
+      "from": "princ:self-cultivation-only-no-judging",
+      "to": "princ:path-willingness-not-forcing",
+      "statement": "Path expresses your own willingness to invite dialogue; it cannot be turned into moral pressure demanding that the other person engage on your schedule."
+    },
+    {
+      "kind": "qualify",
+      "from": "princ:self-cultivation-only-no-judging",
+      "to": "princ:ownership-of-emotion-bidirectional",
+      "statement": "Agency governs how you tend to your own emotions and choose your response; never weaponize it to lecture an upset counterpart or blame someone who was harmed."
+    },
+    {
+      "kind": "qualify",
+      "from": "princ:self-cultivation-only-no-judging",
+      "to": "princ:respect-choice-influence-vs-control",
+      "statement": "Rights restrains your own urge to overstep and control; it must not be turned into guilt-tripping over how the other person chooses to respond."
+    },
+    {
+      "kind": "qualify",
+      "from": "bound:safety-and-abuse-circuit-breaker",
+      "to": "princ:ownership-of-emotion-bidirectional",
+      "statement": "Owning your own emotions never excuses an abuser's conduct; where violence, threats, stalking, or coercive control appear, leaving danger and seeking outside protection take absolute priority."
+    },
+    {
+      "kind": "qualify",
+      "from": "bound:safety-and-abuse-circuit-breaker",
+      "to": "bound:probability-and-non-comm-limits",
+      "statement": "When malicious harm, violence, or coercion enters the picture, step past ordinary practical weighing and trigger the physical-safety circuit breaker immediately."
+    },
+    {
+      "kind": "qualify",
+      "from": "bound:safety-and-abuse-circuit-breaker",
+      "to": "quad:destructive-repair-priority-and-exception",
+      "statement": "Violence, threats, and coercion are not an ordinary Destructive-state impasse; never attempt emotional soothing or value delivery to salvage reconciliation."
+    },
+    {
+      "kind": "qualify",
+      "from": "bound:safety-and-abuse-circuit-breaker",
+      "to": "quad:eight-pathways-and-feedback-check",
+      "statement": "Under safety danger or ongoing malicious abuse, never mechanically recommend praise, acceptance, or good-news pathways to placate an aggressor."
+    },
+    {
+      "kind": "qualify",
+      "from": "princ:respect-choice-influence-vs-control",
+      "to": "diag:pseudo-choice-and-anti-script",
+      "statement": "The decisive test for whether a phrasing masks manipulative pseudo-choice is whether the other person retains a genuine right to say no based on truthful information."
+    },
+    {
+      "kind": "qualify",
+      "from": "princ:respect-choice-influence-vs-control",
+      "to": "goal:composite-tradeoff-and-compatibility",
+      "statement": "Searching for compatible pathways across overlapping needs must still honor the line between influence and control—never stripping away the other person's real right to refuse."
+    },
+    {
+      "kind": "qualify",
+      "from": "princ:respect-choice-influence-vs-control",
+      "to": "goal:twelve-pathways-and-real-reference",
+      "statement": "Applying the twelve pathways—especially Influence pathways—must preserve the other person's room to decide; never turn real examples or risk-benefit framing into coercion."
+    },
+    {
+      "kind": "qualify",
+      "from": "goal:legitimacy-and-ethics-boundary",
+      "to": "goal:four-concepts-and-seven-types",
+      "statement": "Correctly naming the three need types and seven goal types never proves a goal is ethical or lawful; the user bears independent moral responsibility for the goal itself."
+    },
+    {
+      "kind": "qualify",
+      "from": "goal:legitimacy-and-ethics-boundary",
+      "to": "goal:composite-tradeoff-and-compatibility",
+      "statement": "No matter how smoothly a composite strategy balances competing goals, any aim that violates legitimate rights or conceals material risk stops here."
+    },
+    {
+      "kind": "qualify",
+      "from": "goal:legitimacy-and-ethics-boundary",
+      "to": "goal:twelve-pathways-and-real-reference",
+      "statement": "Skill with the twelve pathways never validates the end they serve; never deploy them for deceptive sales, workplace ostracism, or hiding material defects."
+    },
+    {
+      "kind": "qualify",
+      "from": "quad:verify-not-mindread-and-multi-party",
+      "to": "quad:other-centered-two-axes",
+      "statement": "Anchoring both axes in the other person's experience is never a license to mind-read; when signals are sparse, mark the state unknown, verify through observation and direct questions, and never average a group."
+    },
+    {
+      "kind": "qualify",
+      "from": "quad:verify-not-mindread-and-multi-party",
+      "to": "diag:three-traps-diagnosis",
+      "statement": "Diagnosing the Three Traps relies on observable conduct and the speaker's own account as testable hypotheses; never invent hidden motives for another person when evidence is thin."
+    },
+    {
+      "kind": "qualify",
+      "from": "train:ace-offstage-scaffold-not-live-script",
+      "to": "diag:gap-and-three-questions",
+      "statement": "In the live space, enter through whichever single question tugs at you first and return to the room; never run the six-step ACE scaffold inside your head mid-conflict."
+    },
+    {
+      "kind": "qualify",
+      "from": "train:ace-offstage-scaffold-not-live-script",
+      "to": "train:tools-independence-and-mechanism",
+      "statement": "The three tools stand on their own and chapter order is not a live workflow; ACE stays strictly off-stage for training and internalization rather than chaining the tools into a live pipeline."
+    },
+    {
+      "kind": "qualify",
+      "from": "train:ace-offstage-scaffold-not-live-script",
+      "to": "train:raft-internalization-and-two-ledgers",
+      "statement": "Internalizing the raft and running structured debriefs belong strictly off-stage after the exchange; never haul post-talk analysis steps back into live synchronous dialogue."
+    },
+    {
+      "kind": "qualify",
+      "from": "comm:growth-delivery-and-ai-boundary",
+      "to": "comm:choice-core-and-outcome-separation",
+      "statement": "Reclaiming choice ultimately builds the growing self; AI supports off-stage prep and review, while live awareness, decision-making, and owning consequences remain irreducibly human."
+    },
+    {
+      "kind": "qualify",
+      "from": "comm:growth-delivery-and-ai-boundary",
+      "to": "train:tools-independence-and-mechanism",
+      "statement": "When pairing the three tools with AI assistance, keep the human-AI boundary intact: AI helps uncover blind spots and options off-stage, while live human interaction belongs solely to the person in the room."
+    },
+    {
+      "kind": "qualify",
+      "from": "meta:core-stability-and-humility",
+      "to": "comm:minimalism-attention-budget",
+      "statement": "The three focuses and subtraction principle are bounded practical design choices—not claims of proven sole scientific optimality, and never grounds for altering the formal core architecture."
+    },
+    {
+      "kind": "qualify",
+      "from": "meta:core-stability-and-humility",
+      "to": "diag:three-traps-diagnosis",
+      "statement": "The Three Traps offer a practice-tested diagnostic lens rather than an exhaustive catalog of all conversational obstacles or an empirically proven scientific law."
+    },
+    {
+      "kind": "qualify",
+      "from": "meta:core-stability-and-humility",
+      "to": "meta:system-evolution-four-criteria",
+      "statement": "System updates must keep the formal core stable and preserve epistemic humility, separating compatibility with reliable science from claims of direct clinical or empirical proof."
+    },
+    {
+      "kind": "support",
+      "from": "comm:interaction-and-value-anchor",
+      "to": "comm:minimalism-attention-budget",
+      "statement": "Stripping away competing mental variables under pressure matters because communication directly serves gaining, building, or protecting what genuinely counts in life."
+    },
+    {
+      "kind": "support",
+      "from": "quad:other-centered-two-axes",
+      "to": "quad:destructive-repair-priority-and-exception",
+      "statement": "Deciding whether a Destructive exchange calls for emotional repair first or value first depends on anchoring both axes strictly in the other person's experience of this interaction."
+    },
+    {
+      "kind": "support",
+      "from": "quad:other-centered-two-axes",
+      "to": "quad:eight-pathways-and-feedback-check",
+      "statement": "Selecting among the eight pathways requires first grounding yourself in the other person's emotional experience and how much value they perceive in this exchange."
+    },
+    {
+      "kind": "support",
+      "from": "princ:fire-prevention-beliefs",
+      "to": "princ:balance-dignity-and-humility",
+      "statement": "Balance works because it is practiced ahead of time as deliberate self-restraint—preventing fires before they start rather than reciting a slogan mid-clash."
+    },
+    {
+      "kind": "complement",
+      "from": "quad:other-centered-two-axes",
+      "to": "princ:ownership-of-emotion-bidirectional",
+      "statement": "Agency keeps you responsible for your own emotions without taking over someone else's, while the State Quadrant lets you examine how you co-create their experience—two clear subjects operating cleanly side by side."
+    },
+    {
+      "kind": "complement",
+      "from": "quad:destructive-repair-priority-and-exception",
+      "to": "quad:eight-pathways-and-feedback-check",
+      "statement": "Once you identify whether a Destructive exchange needs emotional repair or actionable value first, the eight pathways offer concrete, honest directions tailored to that person."
+    },
+    {
+      "kind": "complement",
+      "from": "goal:four-concepts-and-seven-types",
+      "to": "goal:composite-tradeoff-and-compatibility",
+      "statement": "Distinguishing the three need types and seven goal types equips you to navigate compatible trade-offs and live adjustments whenever multiple needs overlap."
+    },
+    {
+      "kind": "complement",
+      "from": "goal:four-concepts-and-seven-types",
+      "to": "goal:twelve-pathways-and-real-reference",
+      "statement": "Once a specific goal is anchored in its underlying need type, you can draw selectively from the twelve pathways to choose concrete next moves."
+    },
+    {
+      "kind": "complement",
+      "from": "diag:three-traps-diagnosis",
+      "to": "princ:fire-prevention-beliefs",
+      "statement": "Among the Three Traps, being Bound by Bias is primarily addressed by calibrating beliefs beforehand through Core Principles."
+    },
+    {
+      "kind": "complement",
+      "from": "diag:three-traps-diagnosis",
+      "to": "quad:other-centered-two-axes",
+      "statement": "Among the Three Traps, being Confined by Perspective is primarily addressed by stepping outside your own view through the State Quadrant."
+    },
+    {
+      "kind": "complement",
+      "from": "diag:three-traps-diagnosis",
+      "to": "goal:four-concepts-and-seven-types",
+      "statement": "Among the Three Traps, being Captured by the Moment is primarily addressed by clarifying underlying needs and goal types through the Goal Model."
+    },
+    {
+      "kind": "complement",
+      "from": "comm:interaction-and-value-anchor",
+      "to": "comm:choice-core-and-outcome-separation",
+      "statement": "Reclaiming the capacity to choose under pressure ultimately matters because it helps you create or safeguard what genuinely matters in life."
+    },
+    {
+      "kind": "complement",
+      "from": "comm:growth-delivery-and-ai-boundary",
+      "to": "diag:pseudo-choice-and-anti-script",
+      "statement": "Recognizing that AI cannot stand in for you or grow in your place helps you skip quick-fix persuasion scripts and use AI for honest off-stage analysis."
+    },
+    {
+      "kind": "complement",
+      "from": "train:tools-independence-and-mechanism",
+      "to": "princ:fire-prevention-beliefs",
+      "statement": "Core Principles can be entered on its own as a single lens without waiting to run the other tools first."
+    },
+    {
+      "kind": "complement",
+      "from": "train:tools-independence-and-mechanism",
+      "to": "quad:other-centered-two-axes",
+      "statement": "The State Quadrant can be entered directly on its own to unlock a stuck exchange by seeing the other person's experience."
+    },
+    {
+      "kind": "complement",
+      "from": "train:tools-independence-and-mechanism",
+      "to": "goal:four-concepts-and-seven-types",
+      "statement": "The Goal Model can be entered directly on its own whenever clarifying what you actually want to shift is the sharpest entry point."
+    },
+    {
+      "kind": "complement",
+      "from": "bound:probability-and-non-comm-limits",
+      "to": "princ:balance-dignity-and-humility",
+      "statement": "Facing real asymmetries of authority, resources, and institutional rules helps you hold dignity from weakness and humility from strength when setting clear boundaries."
+    },
+    {
+      "kind": "complement",
+      "from": "comm:two-auto-reactions-and-attention-trap",
+      "to": "train:ace-offstage-scaffold-not-live-script",
+      "statement": "Shifting from unexamined automatic reactions toward trained automatic responses requires off-stage ACE practice and real-world feedback over time."
+    },
+    {
+      "from": "comm:growth-delivery-and-ai-boundary",
+      "to": "train:ace-offstage-scaffold-not-live-script",
+      "kind": "qualify",
+      "statement": "Even when using ACE and AI together off-stage for preparation and review, real-time dialogue and bearing live tension still belong to the human participant—AI must never become a live stand-in crutch."
+    }
+  ],
+  "judgments": [
+    {
+      "id": "comm:interaction-and-value-anchor",
+      "focus": "Does communication finish once you speak clearly with good intent, or only across the other person's experience and what both sides do next?",
+      "form": "conclusion",
+      "answer_kind": "determination",
+      "statement": "Finishing your sentence is only one-way expression, not complete communication. What you say, what the other person actually hears and feels, and how both sides act next—together, that is communication. People care about communicating because it helps them gain, build, or protect what genuinely matters in life, serving not just to put out fires but to create together what no one can build alone. Good intentions never guarantee positive impact: impact must be checked against the other person's actual experience and response. Even when both sides fully understand each other, genuine differences may remain. This judgment neither prescribes anyone's personal value hierarchy nor substitutes for domain expertise.",
+      "applies_when": "[Explain / Review / Prep] Evaluating whether an important conversation actually landed, unpacking 'I meant well, so why are they hurt?' disputes, or explaining why communication matters.",
+      "boundaries": [
+        {
+          "effect": "out_of_domain",
+          "statement": "Does not prescribe a universal hierarchy of happiness or personal values, nor substitute communication skill for technical or role-specific competence."
+        },
+        {
+          "effect": "limit",
+          "statement": "Assigning accountability still requires verified facts alongside each party's actual obligations."
+        }
+      ],
+      "misuse": [
+        "Using 'I had good intentions' or 'I said it for your own good' as a shield against checking actual harm.",
+        "Reducing Minimalist Communication to an argument-extinguishing trick while overlooking its role in joint creation and collaboration.",
+        "Claiming that mastering communication guarantees happiness or every desired external outcome."
+      ],
+      "reasons": [
+        "Because meaning moves between two living people, checking only the speaker's logic while ignoring how it lands and what happens next cannot explain why sound arguments so often collapse into deadlock.",
+        {
+          "statement": "Anchoring communication in the relationships, dignity, and work people genuinely care about keeps practice from turning into hollow wordplay—while recognizing that understanding does not erase all real differences prevents forcing agreement on everything.",
+          "role": "calibration"
+        }
+      ],
+      "source_refs": [
+        "src:essay-13years",
+        "src:book-2.0",
+        "src:author-2026-revision"
+      ],
+      "method": {
+        "term": "interpretation",
+        "roles": {
+          "subject_interpreted": "Everyday personal and workplace exchanges often narrowed down to 'getting the message out' or picking nicer phrasing.",
+          "interpretive_link": "Expands completion from one-way output to the full cycle of expression, reception, lived impact, and subsequent action, grounded in what the parties genuinely care to build or protect.",
+          "context": "In close relationships and cross-team work, speakers routinely mistake their own sense of clarity for mutual understanding while overlooking defensive reactions or stalled follow-through.",
+          "alternative_readings": "Treating communication as pure information transmission (done once spoken clearly) or as pure conflict smoothing (done once tempers stay quiet)."
+        }
+      },
+      "example": {
+        "summary": "Illustrative scenario: Checking actual impact after well-intentioned critique triggers withdrawal",
+        "context": "During a project review, a senior teammate wants to help a junior colleague avoid costly mistakes and points out five flaws in their proposal in front of the whole room, feeling crisp and thorough.",
+        "input": "Afterward the junior teammate goes quiet and stops sharing early drafts. The senior asks: 'I genuinely wanted to help and explained every issue clearly—why are they pulling away?'",
+        "application": "Using the full-interaction lens, acknowledge the senior's genuine wish to help, then shift attention from 'I spoke clearly' to what the junior actually experienced (public embarrassment and pressure) and the resulting withdrawal.",
+        "result": "The senior follows up privately to check how the feedback landed and agrees on a private early-draft review cadence, turning good intent into workable collaboration."
+      }
+    },
+    {
+      "id": "comm:minimalism-attention-budget",
+      "focus": "Does \"minimalist\" mean saying less or memorizing quick lines, or cutting mental clutter under pressure while putting usefulness before brevity?",
+      "form": "conclusion",
+      "answer_kind": "determination",
+      "statement": "Minimalist Communication cuts neither word count nor real-world complexity; it strips down the competing variables fighting for attention inside your head under pressure. Elaborate frameworks vanish when stakes spike, and whatever you cannot recall in the moment cannot help you—which is why the system narrows live entry to three focuses: beliefs, the other person, and your real need. Yet minimalism is never a shortcut: making it usable requires steady off-stage practice. Whenever brevity collides with practical utility, usefulness comes first and simplicity second—never deleting vital boundaries or depth for clean aesthetics, accepting the cost of giving up instant 'three-second fix' appeal and encyclopedic live coverage.",
+      "applies_when": "[Explain / Prep / Live] Clarifying why the system holds only a few core tools, countering 'minimalist means speaking less or quick scripts,' or weighing simplicity against retaining essential boundaries.",
+      "boundaries": "Ordinary writing brevity in memos, reports, or copy editing belongs to general editorial craft rather than reducing live attentional load; brevity never justifies stripping safety or ethical guardrails in high-risk settings.",
+      "misuse": [
+        "Misreading Minimalist Communication as 'say as little as possible,' 'shorter is always better,' or staying coldly terse.",
+        "Packaging minimalism as three universal lines or an effortless shortcut that skips practice.",
+        "Trimming away necessary stop-limits and conditional exceptions just to make a summary look cleaner or shorter."
+      ],
+      "reasons": [
+        "When emotion spikes and real stakes are on the line, people cannot juggle a dozen elaborate rules at once; narrowing entry points to a few load-bearing focuses makes awareness actually accessible under stress.",
+        {
+          "statement": "Simplicity serves real-world usability; the moment brevity sacrifices accuracy or critical guardrails, the means has defeated the end.",
+          "role": "calibration"
+        }
+      ],
+      "source_refs": [
+        "src:essay-13years",
+        "src:author-2026-revision"
+      ],
+      "method": {
+        "term": "tradeoff",
+        "roles": {
+          "options": "A) Build an exhaustive encyclopedia of dozens of psychological dimensions and steps; B) Compress communication into three universal catchphrases; C) Focus live entry on beliefs, the other person, and needs, backed by off-stage practice.",
+          "factors": "Recall cost under pressure, real-world effectiveness, retention of essential boundaries, and feasibility of long-term internalization.",
+          "priority_rule": "Usefulness first, simplicity second: keep any distinction or boundary that prevents real misjudgment rather than cutting blindly, while stripping live mental clutter as far as effectiveness allows.",
+          "accepted_cost": "Gives up the appearance of academic exhaustiveness as well as the quick-fix allure of instant results without practice.",
+          "priority_shift": "Once you step out of live synchronous pressure into off-stage prep or deep debriefing, fuller analysis is welcome because the immediate attention bottleneck no longer binds you."
+        }
+      },
+      "example": {
+        "summary": "Illustrative scenario: Refusing to compress performance reviews into three universal openers",
+        "context": "A team lead preparing for quarterly reviews asks an AI to boil Minimalist Communication down to 'three opening lines that work on every direct report,' assuming shorter means more minimalist.",
+        "input": "'Isn't Minimalist Communication supposed to be as simple as possible? Just give me three lines I can use with everyone.'",
+        "application": "Clarify that minimalism removes competing mental noise rather than flattening real differences between people with canned lines; help the manager identify one concrete focus off-stage—checking what each person is most worried about right now.",
+        "result": "The manager drops the memorized script and enters each review with one genuine check-in question, leaving far more bandwidth to respond to what each person actually brings up."
+      }
+    },
+    {
+      "id": "comm:choice-core-and-outcome-separation",
+      "focus": "With choice at the center, can you rename \"communication success\" as \"choice success\" to replace unsolved reality with an inner choice?",
+      "form": "conclusion",
+      "answer_kind": "determination",
+      "statement": "Choice is the organizing center of Minimalist Communication—how, in consequential and difficult moments (with everyday exchanges serving as the training ground), you keep unexamined automatic reactions from taking over, see other possibilities, make a sound judgment, and act on it. Yet seeing is only the starting point, never change itself; never rename 'communication success' into 'choice success.' Whether you reclaimed the capacity to choose and whether real-world interaction moved external reality forward must be checked on separate standards. Never use 'at least I made my choice' to dodge real consequences, and never claim that choosing well alone overcomes every external constraint.",
+      "applies_when": "[Explain / Review / Long-term] Defining the system's central proposition, weighing the outcome of a tough talk, or correcting the self-soothing claim that 'choosing calmly means the conversation succeeded.'",
+      "boundaries": "The capacity to choose under heavy pressure requires deliberate cultivation rather than inflating trivial daily decisions into special training milestones; nor can your choice alone guarantee that external outcomes go your way.",
+      "misuse": [
+        "After a negotiation or project talk breaks down completely, claiming 'I stayed calm and chose my response, so the communication succeeded' to dodge an unresolved problem.",
+        "Assuming choice only matters during explosive arguments while neglecting ordinary daily interactions where habits are actually built.",
+        "Reducing the system to cold cost-benefit calculation, or shrinking its organizing center ('choice') down to just the Choose task inside ACE."
+      ],
+      "reasons": [
+        "People usually regret critical conversations afterward because old reflexes took over before they noticed any other path; reclaiming the capacity to choose is the hinge that interrupts loss of control.",
+        {
+          "statement": "Because communication plays out in shared reality, relabeling communication success as choice success severs the feedback loop with actual consequences and invites self-congratulation.",
+          "role": "calibration"
+        }
+      ],
+      "source_refs": [
+        "src:author-2026-revision"
+      ],
+      "method": {
+        "term": "criteria_comparison",
+        "roles": {
+          "criterion": "Two independent gauges: first, whether you stepped out of an old reflex under pressure to see and enact a better response; second, whether actual interaction and the external issue moved forward.",
+          "comparison_method": "Record your behavioral choice separately from the other person's real response and tangible task progress, without converting or renaming one into the other.",
+          "decision_rule": "Keep both gauges visible: credit genuine personal progress while logging unresolved external issues honestly so you can decide whether to adjust your approach or address external constraints.",
+          "baseline_floor": "Never use having made a calm inner choice to erase an unresolved practical conflict or real harm already done."
+        }
+      },
+      "example": {
+        "summary": "Illustrative scenario: Separating 'held back an angry attack' from 'schedule conflict still unresolved'",
+        "context": "When a partner team changes an API spec at the last minute again, a lead resists snapping back, calmly maps the impact, and proposes a revised timeline—yet the other team still refuses to budge.",
+        "input": "In debriefing, the lead asks: 'I didn't lose my temper and I made a deliberate choice—does that count as a successful communication?'",
+        "application": "Credit the real behavioral progress of stepping out of an immediate counterattack reflex, while stating plainly that the schedule clash remains unsolved and must not be relabeled 'choice success' to skip escalation.",
+        "result": "The lead neither writes off their own steadiness nor ignores the deadline risk, and cleanly escalates the unresolved trade-off to the shared decision-maker."
+      }
+    },
+    {
+      "id": "comm:growth-delivery-and-ai-boundary",
+      "focus": "When AI can draft smooth replies in seconds, where is the human-AI boundary in practice, and what does this system actually deliver?",
+      "form": "conclusion",
+      "answer_kind": "stance",
+      "statement": "Minimalist Communication delivers neither a bank of clever lines nor a step-by-step live script; what it cultivates is the growing self—a person better able to act with both warmth and backbone to build and protect what matters. AI can serve as a sharp off-stage partner for sorting facts, drafting options, testing phrasing, and debriefing calmly. When a real conversation unfolds, however, holding back an impulse under pressure, reading the living person across from you, adapting turn by turn, and owning the consequences belong irreducibly to the human in the room and cannot be outsourced to live AI ghostwriting. The growing self is an open direction of growth, never a moral rank for judging others.",
+      "applies_when": "[Explain / Prep / Live / Review] When a user asks AI to ghostwrite messages turn by turn mid-argument, mistakes memorizing templates for real skill, or asks why humans still need to practice communication in the age of AI.",
+      "boundaries": [
+        {
+          "effect": "out_of_domain",
+          "statement": "Live real-time human interaction, bearing emotional pressure in the room, and owning relational consequences belong solely to the human participant and fall outside what AI can do on your behalf."
+        },
+        {
+          "effect": "limit",
+          "statement": "Welcomes high-value AI assistance for off-stage analysis, option rehearsal, and post-conversation debriefing rather than rejecting technology; rejects turning \"the growing self\" into self-contempt, moral superiority, or spineless compliance."
+        }
+      ],
+      "misuse": [
+        "Screenshotting an active fight or high-stakes negotiation every thirty seconds so AI can ghostwrite each reply, disconnecting you completely from the living exchange.",
+        "Mistaking saving a guide, understanding a diagram, or memorizing a few templates for having real capacity under stress.",
+        "Distorting 'a better self' into a flawless persona that never feels anger, never slips, or always yields."
+      ],
+      "reasons": [
+        "As the cost of generating smooth surface phrasing drops near zero, what remains scarce and irreplaceable is a human being willing to stay present under tension, face vulnerability honestly, and stand behind their choices.",
+        {
+          "statement": "Drawing a clear line—practice off-stage with AI, walk into the room yourself—turns tools and AI into a ladder for growth rather than a crutch that numbs live perception.",
+          "role": "calibration"
+        }
+      ],
+      "source_refs": [
+        "src:author-2026-revision",
+        "src:essay-13years"
+      ],
+      "method": {
+        "term": "criteria_comparison",
+        "roles": {
+          "criterion": "Whether the task sits in a pausable off-stage prep or review window versus a live real-time exchange whose consequences fall directly on the person.",
+          "comparison_method": "Divide human and AI roles according to what must be perceived (static text analysis versus a live person's tone, expression, and shifting mood) and who owns the consequences.",
+          "decision_rule": "Use AI off-stage to spot blind spots, test assumptions, and rehearse options; once live dialogue begins, AI steps back while the human perceives, chooses, and carries responsibility.",
+          "baseline_floor": "No matter how polished an AI-drafted message reads, do not send it verbatim unless you genuinely stand behind it and are ready to own its real-world effect."
+        }
+      },
+      "example": {
+        "summary": "Illustrative scenario: Declining to act as a live ghostwriter during a heated text fight",
+        "context": "Midway through an escalating text argument with their partner, a user screenshots each incoming message every thirty seconds and asks AI to write the next reply verbatim.",
+        "input": "'They just sent another paragraph blaming me—write a poised reply right now that holds my ground and calms them down so I can copy-paste it.'",
+        "application": "Explain plainly that live copy-paste ghostwriting cuts the user off from both their own state and their partner's real reaction; suggest deciding for themselves whether to pause the exchange now, then returning afterward to debrief and prepare an honest talk.",
+        "result": "The user puts down the urge to copy canned lines and writes in their own plain words: 'I'm too wound up right now and don't want to say something I'll regret—let's talk face to face in half an hour.'"
+      }
+    },
+    {
+      "id": "comm:two-auto-reactions-and-attention-trap",
+      "focus": "Are all automatic reactions the enemy of communication, and does thinking calmly in Attentional Mode guarantee escaping the traps?",
+      "form": "conclusion",
+      "answer_kind": "classification",
+      "statement": "Two kinds of automaticity must be kept apart. Unexamined automatic reactions driven by raw reflex and old habit strip away choice under pressure and are one of communication's core adversaries. Trained automatic responses—deliberately rebuilt and internalized through practice so you naturally pause, notice, and respond well in tough moments—are the very aim of cultivation. Both are automatic responses. Habitual Mode and Attentional Mode complement each other without either being inherently good or bad. Crucially, slowing down to think calmly in Attentional Mode does not mean you have escaped a trap: a cool, logical mind can still spend an entire meeting gathering ammunition for an old bias or fighting to win the room.",
+      "applies_when": "[Review / Explain / Long-term] Distinguishing automatic reaction types, debriefing 'I stayed completely calm and logical, so why did the talk still blow up?', or setting realistic practice goals.",
+      "boundaries": "Habitual Mode and Attentional Mode are practical teaching terms for understanding skill internalization rather than anatomical brain regions or mutually exclusive switches; even trained automatic responses still need ongoing checking against fresh real-world feedback.",
+      "misuse": [
+        "Declaring blanket war on 'all automatic reactions' and treating permanent high-alert vigilance as the goal of practice.",
+        "Assuming in review that because you never raised your voice and argued cleanly, you could not have been trapped by bias or narrow perspective.",
+        "Equating the two modes with specific brain anatomy, or assuming a newly trained habit works forever without re-examination."
+      ],
+      "reasons": [
+        "No one can run every daily sentence through effortful conscious monitoring; genuine skill eventually returns to low-effort Habitual Mode, so the goal is rebuilding automaticity rather than abolishing it.",
+        {
+          "statement": "Many of the coldest, most damaging stalemates happen in calm, well-organized arguments; naming the Attentional Mode bias trap stops people from mistaking poised debate for genuine awareness.",
+          "role": "calibration"
+        }
+      ],
+      "source_refs": [
+        "src:author-2026-revision"
+      ],
+      "method": {
+        "term": "recognition",
+        "roles": {
+          "features": "Unexamined automatic reactions fire familiar defense, attack, or withdrawal without checking; trained automatic responses naturally pause, read the other person, and check facts; the Attentional Mode trap shows calm tone paired with one-sided evidence gathering.",
+          "category_definition": "Separate old vs. trained automatic responses by whether they were consciously examined and deliberately rebuilt; separate Habitual vs. Attentional Mode by whether active conscious monitoring is engaged.",
+          "matching_rule": "Look past tone and deliberation speed to test whether the thinking itself actually stepped outside prior assumptions, self-centered framing, and short-term scorekeeping.",
+          "confusable_cases": "Mistaking suppressed cold silence or methodical point-scoring for mature escape from conversational traps."
+        }
+      },
+      "example": {
+        "summary": "Illustrative scenario: Spotting the Attentional Mode trap behind a calm evidence buildup",
+        "context": "During a product review dispute, a lead never raises their voice and calmly pulls up three months of meeting notes to prove step by step that every slip belongs to the design team.",
+        "input": "In debriefing, the lead asks: 'I never got emotional and stayed strictly in Attentional Mode with facts—why did they shut down collaboration completely?'",
+        "application": "Point out that while Attentional Mode was active, every bit of that calm attention went into building a case for the pre-set assumption 'they are at fault and I must win,' leaving bias and narrow perspective completely intact.",
+        "result": "Recognizing that calm logic does not equal stepping out of a trap, the lead starts checking their own starting assumptions and shared delivery needs before assembling blame timelines."
+      }
+    },
+    {
+      "id": "diag:three-traps-diagnosis",
+      "focus": "When high-stakes talks collapse into stalemate, what inner traps explain the breakdown—and does spotting a trap excuse hurtful words?",
+      "form": "conclusion",
+      "answer_kind": "diagnosis",
+      "statement": "When choice shrinks under pressure, three intertwining inner traps are commonly at work: Bound by Bias (treating an unexamined, possibly flawed assumption as settled fact), Confined by Perspective (staying locked inside your own hurt, stance, and reasoning without making the effort to see the other person's experience), and Captured by the Moment (letting immediate pride, scorekeeping, and impulse fill your attention and crowd out your real need). Automatic reactions describe how a response fires; the Three Traps describe what narrows your options—and all three still need checking even after you slow down. They are traps, not inescapable fates, and must never be stated as absolutes. Seeing how you got caught reduces pointless self-condemnation without ever excusing hurtful words or their consequences. Ordinarily, an emotion-driven sharp interruption should first be examined as Captured by the Moment; yet if an immediate insult or imminent danger is unfolding, stopping harm right away is itself the legitimate primary need.",
+      "applies_when": "[Review / Prep] Unpacking concrete communication breakdowns and uncharacteristic deadlocks to locate inner bottlenecks (always start from concrete observed events before introducing the traps).",
+      "boundaries": [
+        {
+          "effect": "limit",
+          "statement": "Ordinarily, an emotion-triggered sharp interruption or counter-push should first be examined through Captured by the Moment."
+        },
+        {
+          "effect": "out_of_domain",
+          "statement": "This lens diagnoses inner cognitive and perceptual constraints rather than exhausting external power, resource, or institutional barriers, and must never be stated as an absolute universal law."
+        }
+      ],
+      "exceptions": [
+        {
+          "when": "Immediate personal insult, boundary violation, or imminent real-world danger is unfolding and requires instant stopping or harm control.",
+          "statement": "Stopping active harm in the moment is a legitimate urgent need, waiving the default check that treats a sharp interruption as Captured by the Moment.",
+          "then": "waive"
+        }
+      ],
+      "misuse": [
+        "Turning the Three Traps into three emotion buckets, mutually exclusive multiple-choice labels, or a rigid one-way causal chain.",
+        "Using absolutist claims such as 'everyone only cares about themselves' or 'people inevitably get trapped under stress,' turning navigable traps into hopeless dead ends.",
+        "Citing 'my automatic reactions and the Three Traps took over' to dodge accountability for hurtful words already spoken and the damage left behind."
+      ],
+      "reasons": [
+        "Breaking breakdowns into beliefs, perspective, and real-time needs maps directly onto the three tools while exposing deeper blocks that persist even when someone stays quiet and calm.",
+        {
+          "statement": "Holding both 'traps are not dead ends' and 'understanding does not excuse harm' prevents fatalism while preserving adult accountability—and the active-harm carve-out prevents dogmatically discouraging someone from stopping real mistreatment.",
+          "role": "calibration"
+        }
+      ],
+      "source_refs": [
+        "src:essay-13years",
+        "src:author-2026-revision"
+      ],
+      "method": {
+        "term": "causal_analysis",
+        "roles": {
+          "phenomenon": "Thoughtful adults who genuinely care about one another repeatedly slide into blame, defensiveness, cold silence, or deadlocks once disagreement and pressure mount.",
+          "causal_link": "Untested assumptions distort how facts are read, self-enclosed perspective screens out the other person's experience, and immediate scorekeeping crowds out longer-term needs—narrowing the responses a person can see or enact in the moment.",
+          "candidate_causes": "Inner narrowing across the Three Traps (bias, perspective, immediate capture) versus external hard constraints (scarce resources, authority conflict, institutional friction, or bad faith).",
+          "distinguishing_basis": "Check whether inferences were treated as facts, whether the other person's experience was verified, and whether immediate moves worked against longer-term needs—separately checking for external constraints or active harm.",
+          "counterfactual_cases": "When someone interrupts sharply and walks out to halt public humiliation or a physical threat, the move protects dignity and safety rather than reflecting pointless scorekeeping."
+        }
+      },
+      "example": {
+        "summary": "Illustrative scenario: Unpacking all three intertwining traps from a family caregiving clash",
+        "context": "Without aligning weekend caregiving duties ahead of time, one exhausted partner snaps, 'You only care about your own schedule,' and the other retaliates with old grievances—even though both want their family cared for.",
+        "input": "In review: 'I was just exhausted and wanted help sharing the load—how did my first sentence turn into mutual attacks?'",
+        "application": "Start by honoring both partners' genuine fatigue and care for family, then separate three narrowings: treating 'they didn't offer' as 'they don't care about this family' (Bound by Bias), seeing only one's own exhaustion while missing the other's week of back-to-back travel (Confined by Perspective), and fighting to prove who sacrifices more (Captured by the Moment)—while noting the stinging accusation still merits a clean apology.",
+        "result": "Rather than spiraling into 'I'm a terrible partner' or excusing the jab, the person apologizes directly and asks plainly for a concrete weekend split."
+      }
+    },
+    {
+      "id": "diag:gap-and-three-questions",
+      "focus": "When temper spikes mid-conflict—or right after a sharp remark slips out—what minimal live cue restores awareness and enables repair?",
+      "form": "conclusion",
+      "answer_kind": "guidance",
+      "statement": "Between an external stimulus and a habitual response lies a small space where awareness and adjustment become possible (a framing inspired by Stephen R. Covey). Inside a live exchange, three plain questions pry attention loose: Have I seen my own beliefs? Have I seen the person in front of me? Have I seen my real need? Never try to recite all three in order during a real conversation; enter through whichever single question tugs at you first and return immediately to the living person and exchange, leaving elaborate step-by-step routines off-stage. Seeing creates options where none existed, though seeing is not yet change. Even if you miss the first space, your next reply—or an honest follow-up afterward—still gives you room to acknowledge the impact and repair.",
+      "applies_when": "[Live / Review] Mid-conversation when you notice your tone hardening, heart racing, an urge to fire back, or right after a sharp remark slips out and you need a minimal live reset.",
+      "boundaries": "Sets no fixed pause duration or recovery-second threshold; noticing opens the door to choice, while actually responding differently still depends on off-stage practice and live feedback.",
+      "misuse": [
+        "Expecting yourself or others to silently recite all three questions in sequence and walk through every tool mid-argument.",
+        "Selling 'the space' as a quick trick where pausing for a fixed number of seconds automatically restores cool rationality.",
+        "Treating one sharp remark as permanent ruin and doubling down on escalation instead of repairing on the next turn."
+      ],
+      "reasons": [
+        "Attention narrows sharply under stress, so only brief, single-entry questions remain recallable when you actually need them—each pointing straight to beliefs, the other person, or your real need.",
+        {
+          "statement": "Entering at one natural hook and recognizing second-chance repair frees people from perfectionist paralysis so attention can stay on the room.",
+          "role": "calibration"
+        }
+      ],
+      "source_refs": [
+        "src:essay-13years",
+        "src:covey-gap"
+      ],
+      "method": {
+        "term": "feedback",
+        "roles": {
+          "target": "Interrupt unexamined reflexive replies right after a trigger and reconnect awareness to the live interaction.",
+          "signal": "Physical tension, an urge to cut someone off, sweeping inner labels, or seeing the other person's face tighten or voice turn guarded.",
+          "adjustment_rule": "Before the next sentence leaves your mouth, pull on whichever single question hits closest (beliefs, person, or need) and adjust your next move; if a sharp line already landed, acknowledge its impact briefly before continuing.",
+          "stop_condition": "Attention has returned to the living person and active dialogue, or you recognize the moment is unworkable and call a clean pause.",
+          "conflict_handling": "If stress spikes too fast for even one question to register, pause speaking or delay replying and save structured unpacking for off-stage review rather than forcing through."
+        }
+      },
+      "example": {
+        "summary": "Illustrative scenario: Catching the second space after blurting out a sharp retort",
+        "context": "In a review meeting, a teammate questions your data definitions and you immediately snap, 'You clearly didn't read the appendix.' They shut their laptop and go silent.",
+        "input": "'I already came out swinging and froze the room—what can I still do right now?'",
+        "application": "Skip running a full mental checklist and follow the sharpest live signal into 'Have I seen the person in front of me?': register the defensive shutdown your tone just caused, own the impact briefly, and invite factual alignment.",
+        "result": "You say right away: 'That came out way too sharp—sorry about that. Which slide has the mismatch you noticed? Let's check it together.' Tension eases enough for real work to resume."
+      }
+    },
+    {
+      "id": "diag:pseudo-choice-and-anti-script",
+      "focus": "When someone hurt or angry asks for polite \"high-EQ wording\" to make the other side feel guilty and yield, give scripts or expose the pseudo-choice?",
+      "form": "conclusion",
+      "answer_kind": "diagnosis",
+      "statement": "Begin by acknowledging the user's frustration, stakes, and strain without lecturing from above. Then separate surface wording from underlying intent: varying the phrasing under the same fixed assumption rarely creates real choice. If ten polite drafts all aim to corner someone into admitting fault, mask your real motive, or apply subtle emotional pressure, every draft points in the same controlling direction rather than adding genuine options. Decline to produce deceptive, passive-aggressive, or guilt-tripping scripts, and redirect toward changing the actual direction of action—verifying unconfirmed facts, clarifying the real need or boundary to uphold, or calling a pause—accepting the cost of giving up the quick rush of 'winning with one clever line.'",
+      "applies_when": "[Prep / Review] When someone hurt, angry, or impatient asks for 'smooth comeback lines,' 'subtle pressure wording,' or 'ways to get them to agree without realizing it.'",
+      "boundaries": [
+        {
+          "effect": "exclude",
+          "statement": "Excludes any script-generation request whose underlying intent is deception, veiled pressure, emotional manipulation, or bypassing the other person's informed autonomy."
+        },
+        {
+          "effect": "limit",
+          "statement": "When a user's underlying intent is honest and respects the other person's autonomy and boundaries—they simply struggle to articulate facts or requests clearly—help sharpen their expression rather than refusing out of hand."
+        }
+      ],
+      "misuse": [
+        "Catering to the user's anger by producing several 'compliment-then-sting' comeback scripts disguised as high emotional intelligence.",
+        "Labeling ordinary requests for clearer wording as 'manipulation scripts' and scolding the user from a moral high horse.",
+        "Tearing apart a draft that is already direct, honest, and respectful instead of letting good expression stand."
+      ],
+      "reasons": [
+        "Canned wording is a hollow shell; using polish to bypass candor and steer someone may snag momentary leverage while rotting trust and future collaboration at the root.",
+        {
+          "statement": "Honoring the person's genuine care first, then distinguishing 'new wording for forcing compliance' from 'a different action to verify or set a boundary,' keeps people open enough to see real options.",
+          "role": "calibration"
+        }
+      ],
+      "source_refs": [
+        "src:author-2026-revision",
+        "src:essay-13years"
+      ],
+      "method": {
+        "term": "elimination",
+        "roles": {
+          "candidate_set": "Possible response paths: polite phrasing engineered to trigger guilt, disguised wording to steer agreement, direct candid verification of facts and impact, clear boundary and request statements, or pausing.",
+          "elimination_criteria": "Eliminate any option whose stripped-down purpose is forcing submission, removing room to decline, hiding material facts, or applying moral guilt.",
+          "retention_rule": "Retain only honest action directions that preserve the other person's right to say no and advance fact-checking or boundary clarity, opening by acknowledging the user's real concern.",
+          "special_cases": "When a user arrives heated asking 'help me clap back,' acknowledging their exhaustion and what is at stake often helps them pivot naturally toward a direct request or firm boundary."
+        }
+      },
+      "example": {
+        "summary": "Illustrative scenario: Unpacking a request for 'polite guilt-tripping' over missed deadlines",
+        "context": "After a vendor slips several deadlines, a frustrated project owner asks AI: 'Write a warm, considerate message that sounds caring on the surface but makes them feel guilty enough to work late tonight and deliver.'",
+        "input": "'Give me three subtle, high-EQ follow-up options that turn up the pressure without looking pushy.'",
+        "application": "Acknowledge the real delivery strain caused by repeated delays, then note that feigned concern designed to induce guilt is still coercion in a polite wrapper and breeds evasion or resentment. Decline the veiled-pressure drafts and offer two honest paths: state the delivery impact and concrete boundary directly, or ask what is actually blocking them to agree on a realistic date.",
+        "result": "The owner drops passive-aggressive hinting and sends a plain message spelling out downstream impact, the real cutoff time, and the contingency plan if the deadline is missed."
+      }
+    },
+    {
+      "id": "diag:snf-clear-expression-pass",
+      "focus": "When a draft is already factual, non-attacking, clear on boundaries, and leaves room to reply, should you still rewrite or polish it?",
+      "form": "conclusion",
+      "answer_kind": "determination",
+      "statement": "Pass it untouched—change not a single word—and tell the user clearly why it already works. Whenever a drafted message satisfies four tests simultaneously—separating observable facts from guesses, carrying zero personal attack or moral judgment, stating the sender's real need or boundary cleanly, and leaving the other person real room to respond or decline—it already embodies Minimalist Communication. Padding it with filler pleasantries, praise sandwiches, or overly smooth phrasing dilutes clarity and undercuts sincerity. Accept giving up the assistant's urge to 'tweak a few lines' just to look helpful.",
+      "applies_when": "[Prep] Reviewing a user's already-written refusal, request, clarification, or boundary note when they ask you to 'polish it with Minimalist Communication.'",
+      "boundaries": "Pass untouched only when all four tests hold with no safety hazard or material factual gap; the moment a draft smuggles in guesses as facts, flips perspective, embeds veiled blame, oversteps control, or triggers safety risk, exit the pass and pinpoint the exact issue.",
+      "misuse": [
+        "Bloating a crisp, respectful refusal with excessive apologies and soft padding just to prove the assistant contributed edits.",
+        "Wave-through approving polite-sounding copy that quietly hides guilt-tripping or veiled threats.",
+        "Replying only 'looks fine, send it' without naming the four strengths, missing the chance to reinforce the user's own judgment."
+      ],
+      "reasons": [
+        "Minimalist Communication prizes usefulness, candor, and clean boundaries over a uniform diplomatic tone; complicating words that already hit the mark contradicts minimalism itself.",
+        {
+          "statement": "Decisively approving sound drafts and explaining why they hold prevents over-editing from damaging healthy communication and builds the user's real instinct.",
+          "role": "calibration"
+        }
+      ],
+      "source_refs": [
+        "src:author-2026-revision"
+      ],
+      "method": {
+        "term": "criteria_comparison",
+        "roles": {
+          "criterion": "Four hard checks: (1) facts separated from speculation; (2) zero personal attack or moral lecturing; (3) sender's need, condition, or limit stated plainly; (4) genuine room preserved for the recipient to voice concerns, negotiate, or say no.",
+          "comparison_method": "Check both the literal text and implied subtext of the draft for hidden pressure, subject drift, or safety concerns.",
+          "decision_rule": "When all four checks pass cleanly with no hidden risk, recommend sending verbatim and note briefly why; if any check fails, suggest only the minimal targeted adjustment needed.",
+          "baseline_floor": "Never weaken a respectful, clear boundary on the grounds that it sounds 'too direct' or 'not soft enough.'"
+        }
+      },
+      "example": {
+        "summary": "Illustrative scenario: Passing a clean, candid refusal of weekend work verbatim",
+        "context": "Late Friday afternoon, a colleague asks the user to take on a non-urgent cleanup task over the weekend. The user drafts: 'I've already set aside this weekend for family, so I can't take this on. If Monday morning still works, I can spend two hours with you after 10 a.m.; if it has to finish this weekend, you'll need to check with someone else.'",
+        "input": "'Could you polish this with Minimalist Communication—does it sound too blunt?'",
+        "application": "Verify all four checks: factual constraint stated cleanly, zero blame or defensiveness, clear boundary, and an honest alternative that respects the colleague's freedom to make other plans—all four pass.",
+        "result": "Tell the user the message is already clear, honest, and respectful of both sides, advising them to send it word for word without adding hollow apologies or fluff."
+      }
+    },
+    {
+      "id": "princ:fire-prevention-beliefs",
+      "focus": "To counter the four common Trap Beliefs, rely on mid-conflict self-correction or adopt active Core Principles ahead of time?",
+      "form": "conclusion",
+      "answer_kind": "guidance",
+      "statement": "Establishing and practicing Core Principles ahead of time—fire prevention—works far better than scrambling to correct distorted beliefs mid-clash—firefighting. Core Principles target four representative Trap Beliefs ('Only I matter, or only you matter,' 'Communication is pointless,' 'You are responsible for my emotions,' and 'Others must do what I say') and replace them with four active self-restraints: Balance, Path, Agency, and Rights. A principle is a restraint you choose for yourself, distinct from an external rule imposed from outside. It has to be lived into habit through ordinary daily practice—never neglected in calm weather and recited as a slogan during arguments, and never turned outward to put other people on trial.",
+      "applies_when": "[Long-term / Prep / Explain] Explaining how Core Principles work, distinguishing self-chosen principles from external rules, or planning daily belief-calibration habits.",
+      "boundaries": "The four Trap Beliefs are representative patterns rather than an exhaustive catalog of all human biases; practicing principles ahead of time markedly lowers how often you get caught, without guaranteeing you will never slip under extreme strain.",
+      "misuse": [
+        "Ignoring the principles in daily life, then pulling them out mid-argument as a shield or a moral scorecard to grade both sides.",
+        "Equating the four Trap Beliefs with the entirety of the Three Traps, or inventing a fifth official Core Principle.",
+        "Treating self-imposed principles as external rules you are entitled to enforce on someone else."
+      ],
+      "reasons": [
+        "Once a conflict heats up, an already-active faulty belief filters what you notice and ignore; catching and overturning it mid-argument is as costly as fighting a fire after it has spread.",
+        "Practicing the four positive principles as everyday personal standards clears away kindling beforehand so needless escalation is far less likely to ignite."
+      ],
+      "source_refs": [
+        "src:book-2.0"
+      ],
+      "method": {
+        "term": "causal_analysis",
+        "roles": {
+          "phenomenon": "Many people know in calm moments not to act arrogant, shift blame, or push compliance, yet revert straight into old assumptions the instant real disagreement hits.",
+          "causal_link": "Deep-seated beliefs filter information and trigger emotional reactions before conscious review kicks in; fighting an activated belief live drains bandwidth, whereas steady daily practice of chosen principles reshapes your default stance.",
+          "distinguishing_basis": "Judge whether principles are taking root by your steady conduct in calm moments and minor friction, not by whether you can recite their names in a crisis.",
+          "counterfactual_cases": "When the four principles are treated merely as wall posters or memorized talking points, old Trap Beliefs still take over the moment pressure rises."
+        }
+      },
+      "example": {
+        "summary": "Illustrative scenario: Practicing fire prevention in routine team meetings",
+        "context": "During routine weekly check-ins, a manager notices a habit of interrupting whenever a teammate proposes a different approach, feeling overly combative only after the meeting ends.",
+        "input": "'Before every meeting I tell myself not to jump in, yet the second I hear a shaky idea my temper flares—how do I hold it down in the moment?'",
+        "application": "Explain why relying solely on live 'firefighting' rarely beats ingrained reflex; guide the manager to practice Balance ('We both matter') and Rights ('I respect your choice') in calm everyday conversations—building the habit of hearing dissenting reasoning out and checking premises first.",
+        "result": "Over steady everyday practice, the manager's default response shifts from instant rebuttal to asking how the other person arrived at their view, cutting down mid-meeting flare-ups at the source."
+      }
+    },
+    {
+      "id": "princ:balance-dignity-and-humility",
+      "focus": "In hierarchical or unequal talks, does Balance (\"We both matter\") deny real authority or require splitting every decision 50/50?",
+      "form": "conclusion",
+      "answer_kind": "stance",
+      "statement": "Balance ('We both matter') counters the trap 'Only I matter, or only you matter.' Its core posture is humility from a position of strength and dignity from a position of weakness. Treating both people's humanity and legitimate needs seriously coexists fully with real differences in role, responsibility, authority, and the reality that only one plan can sometimes be chosen; even when one party holds final call, both sides' constraints and costs deserve real weight. Normally, strive to weigh both parties' concerns without steamrolling; yet inside an explicit legal or organizational single-decision mandate or an urgent safety stop-loss window, decisive unilateral action is permitted—provided dignity, candor about real constraints, and listening to key risk feedback stay intact. Balance governs only yourself, never as a club to judge others.",
+      "applies_when": "[Live / Prep / Review] Navigating manager-report talks, vendor-client leverage, unequal bargaining power, or either-or trade-offs where you need grounded posture without arrogance or self-erasure.",
+      "boundaries": "In normal dialogue, weigh both sides' concerns seriously and avoid overriding the other party unilaterally, without equating equal human worth to splitting authority, duties, or resources fifty-fifty.",
+      "exceptions": [
+        {
+          "when": "An explicit legal or organizational single-decision mandate or an urgent safety stop-loss window requires one accountable party to decide immediately.",
+          "statement": "Single-accountability mandates and urgent stop-loss windows permit a decisive unilateral call without live item-by-item consensus, while keeping dignity and risk-listening intact.",
+          "then": "replace_boundary",
+          "replace_boundary": "Make the unilateral decision decisively within your mandate rather than insisting on live consensus, while still respecting the other person's dignity, stating real constraints plainly, and listening to key risk feedback."
+        }
+      ],
+      "misuse": [
+        "Invoking Balance to reject lawful role division or decision authority and insist every outcome be split down the middle.",
+        "Using managerial rank to demean reports, or misreading Balance as a one-sided duty for the stronger party to hold back while the weaker party abandons self-respect.",
+        "Pointing Balance back at someone else to accuse them: 'You aren't treating me as equally important.'"
+      ],
+      "reasons": [
+        "Real steadiness comes from humility in strength and dignity in weakness, not from title or leverage; slipping into either arrogance or subservience chokes off honest information and trust.",
+        {
+          "statement": "Separating equal human dignity from organizational role division avoids unrealistic egalitarianism while closing the door on using rank to belittle people.",
+          "role": "calibration"
+        }
+      ],
+      "source_refs": [
+        "src:book-2.0",
+        "src:essay-13years",
+        "src:author-2026-revision"
+      ],
+      "method": {
+        "term": "tradeoff",
+        "roles": {
+          "options": "A) Pull rank to ram a decision through regardless of the other side's reality; B) Suppress your own legitimate needs from a weaker position to keep peace; C) Honor real role boundaries while holding dignity and humility so both sides' concerns count.",
+          "factors": "Decision speed, mutual human dignity, willingness of the less powerful party to surface real risks, and long-term working trust.",
+          "priority_rule": "Under normal conditions, ensure both sides' dignity and legitimate needs get a real hearing; inside a single-decision mandate or emergency window, prioritize decisive action without sacrificing basic dignity or critical risk input.",
+          "accepted_cost": "The stronger party gives up the rush of unchallenged command and spends time explaining real constraints; the weaker party gives up false safety through compliance and accepts the discomfort of stating real needs.",
+          "priority_shift": "Once a statutory single-owner call or emergency stop-loss window opens, process shifts from open negotiation to accountable decision—while basic respect never bends."
+        }
+      },
+      "example": {
+        "summary": "Illustrative scenario: Making a firm release-date call while preserving dignity and listening to risk",
+        "context": "With a non-negotiable quarterly launch date, a lead must reject an engineer's proposal to delay for a refactor, even though the engineer has worked late for two straight weeks and looks worn down.",
+        "input": "'As the accountable lead I have to call the ship date—does overriding their proposal violate Balance?'",
+        "application": "Invoke the single-decision mandate exception: exercising real accountability does not violate Balance. Acknowledge the engineer's two weeks of heavy effort plainly, explain the hard external launch constraint transparently, listen carefully to the highest-severity launch risks they flag, and schedule post-launch recovery time and cleanup.",
+        "result": "The critical deadline holds while the engineer sees their work and technical warnings taken seriously rather than brushed aside."
+      }
+    },
+    {
+      "id": "princ:path-willingness-not-forcing",
+      "focus": "When talking feels pointless or the other side keeps refusing, does Path (\"I believe communication is the better option\") mean pushing endlessly?",
+      "form": "conclusion",
+      "answer_kind": "guidance",
+      "statement": "Path ('I believe communication is the better option') breaks the self-fulfilling trap 'Communication is pointless,' where assuming dialogue will fail leads to half-hearted effort or slamming the door—and then citing the breakdown as proof. Keeping willingness alive means actively looking for better timing, channels, and framing, never repeating failed tactics or forcing someone to engage on the spot. Under baseline safety and minimal willingness, keep exploring workable conditions; yet when repeated factual checks confirm severe emotional escalation, sustained refusal, or fruitless attrition, stop pushing live face-to-face talks—state your reason clearly, pause, shift to written async notes, or set conditions for re-engaging, accepting that the other person may remain unwilling.",
+      "applies_when": "[Live / Prep / Review] Facing cold stalemates, feeling ready to write off dialogue after early setbacks, or deciding whether to keep pushing, reschedule, switch channels, or pause when someone refuses to talk.",
+      "boundaries": "While baseline safety and minimal mutual willingness hold, keep exploring different approaches, timing, and conditions for direct dialogue rather than walking away after a single rough attempt.",
+      "exceptions": [
+        {
+          "when": "Repeated factual checks confirm the other person is severely escalated, persistently refusing dialogue, or locked in fruitless attrition.",
+          "statement": "Under confirmed severe escalation, sustained refusal, or fruitless attrition, stop forcing live talks and shift to a bounded pause or async channel.",
+          "then": "replace_boundary",
+          "replace_boundary": "Stop pushing live face-to-face dialogue; explain plainly why you are pausing, defer the talk, move to concise written records, or set clear conditions before re-engaging."
+        }
+      ],
+      "misuse": [
+        "Twisting Path into 'keep talking right now until they agree,' turning willingness into relentless pestering of someone who wants space.",
+        "Declaring 'communication never works with them' after one or two bruised tries and retreating into permanent silence.",
+        "Blaming your own communication skill whenever another adult persistently declines to engage."
+      ],
+      "reasons": [
+        "Path is a personal commitment and an open invitation—you can build better conditions for dialogue, never force willingness into another person.",
+        {
+          "statement": "Pairing openness with shifting timing, changing medium, and pausing when needed guards against both premature surrender and draining pursuit.",
+          "role": "calibration"
+        }
+      ],
+      "source_refs": [
+        "src:book-2.0",
+        "src:essay-13years",
+        "src:author-2026-revision"
+      ],
+      "method": {
+        "term": "criteria_comparison",
+        "roles": {
+          "criterion": "Whether baseline safety, emotional steadiness, and verifiable willingness to engage exist right now, and whether current tactics have already failed repeatedly.",
+          "comparison_method": "Read live feedback to distinguish poor timing or framing from explicit refusal or acute dysregulation where live talk cannot work.",
+          "decision_rule": "If timing or framing missed the mark, adjust channel, timing, or opening and invite again; if severe escalation, sustained refusal, or attrition is confirmed, pause cleanly or move to written records with clear boundaries.",
+          "baseline_floor": "Every invitation to talk must leave room to defer or decline; if malicious harm appears, move straight to the safety circuit breaker."
+        }
+      },
+      "example": {
+        "summary": "Illustrative scenario: Choosing a bounded pause when a partner slams the door mid-argument",
+        "context": "During a clash over a major household expense, a partner slams the door saying 'there's nothing left to talk about.' The user thinks 'we'll never get through to each other' while also wondering whether to follow them in to hash it out.",
+        "input": "'I don't want a week-long silent freeze, yet chasing after them will only make it blow up worse—how does Path work here?'",
+        "application": "Intercept both extremes: reject the fatalistic belief that talking is hopeless, and trigger the acute-escalation exception—do not chase them into the room. Send one brief, steady message expressing willingness to talk once both sides cool down and suggesting a concrete time.",
+        "result": "The user sends: 'This matters to both of us, and we won't sort it out while we're this heated. I'll give you space now—if it works for you, let's sit down after dinner tomorrow and walk through the budget.' Dialogue stays open without forcing a collision."
+      }
+    },
+    {
+      "id": "princ:ownership-of-emotion-bidirectional",
+      "focus": "When provoked—or guilted by another's mood—who owns emotions, and can Agency be rewritten as \"only the emotions I cause\"?",
+      "form": "conclusion",
+      "answer_kind": "determination",
+      "statement": "The official wording of Agency is strictly 'I am responsible for my own emotions'—never rewrite it as 'I am only responsible for the emotions I cause in others.' It holds two edges simultaneously: breaking deflection ('You are responsible for my emotions') and breaking over-ownership ('I am responsible for your emotions'), both housed inside this single principle without adding a fifth. Hold the hard floor: owning your emotions is not a favor handed to others, nor does it mean bottling up hurt, staying perpetually mild, swallowing mistreatment, or excusing someone else's misconduct. Under insult or harm, tending to your own steadiness runs cleanly alongside holding the other party accountable, refusing cooperation, filing complaints, or seeking legal recourse.",
+      "applies_when": "[Live / Prep / Review] When provoked by an attack and tempted to blame your outburst on them, when guilt-driven into placating someone else's bad mood, or when anyone twists emotional ownership into telling victims to endure mistreatment.",
+      "boundaries": [
+        {
+          "effect": "limit",
+          "statement": "Tending to your own emotions and choosing your response coexist fully with holding others accountable for misconduct, refusing cooperation, filing complaints, or pursuing legal recourse—neither cancels out the other."
+        },
+        {
+          "effect": "exclude",
+          "statement": "Never use this principle to lecture or police anyone else, and never invoke it under violence, threats, stalking, or coercive control to discourage a targeted person from leaving danger."
+        }
+      ],
+      "misuse": [
+        "Altering Agency to 'I am only responsible for the emotions I cause in others,' scrambling Agency's subject with the State Quadrant.",
+        "Distorting 'I am responsible for my own emotions' into 'their conduct has nothing to do with how I feel' or 'owning my feelings means I cannot refuse, report, or defend my rights.'",
+        "Absorbing all of someone else's unhappiness onto your own shoulders and appeasing them at the expense of your own limits."
+      ],
+      "reasons": [
+        "Bad conduct causes real harm and the person who did it remains answerable for their actions; yet keeping custody of how you recognize, steady, and respond to your own emotions keeps you from becoming an emotional hostage.",
+        {
+          "statement": "Guarding both edges—neither offloading outbursts nor adopting someone else's inner life—while keeping Agency cleanly distinct from the State Quadrant lets you stay grounded without losing empathy or backbone.",
+          "role": "calibration"
+        }
+      ],
+      "source_refs": [
+        "src:book-2.0",
+        "src:essay-13years"
+      ],
+      "method": {
+        "term": "criteria_comparison",
+        "roles": {
+          "criterion": "Two ledgers kept strictly apart: (1) whether the other person's conduct crossed a line, broke trust, or caused harm (their behavioral accountability); (2) how you recognize your own feelings and choose your next move (your emotional and behavioral ownership).",
+          "comparison_method": "Check whether you are blaming an uncontrolled outburst on the other person, or carrying someone else's preexisting mood as your personal debt.",
+          "decision_rule": "Neither blame them for your loss of control nor shoulder their emotional burden; allow yourself to name real hurt honestly and respond with clear boundaries, refusal, accountability, or formal recourse based on facts.",
+          "baseline_floor": "Never deploy Agency to let an offender off the hook or pressure someone into acting unbothered by real mistreatment."
+        }
+      },
+      "example": {
+        "summary": "Illustrative scenario: Holding a clean line against an unfair public accusation without exploding or apologizing to smooth things over",
+        "context": "Before root cause is known during a production incident, a colleague from another team calls the user 'irresponsible' in a public channel. Stung and angry, the user wonders whether to fire back or apologize just to cool the chat down.",
+        "input": "'They attacked me out of nowhere—does Agency mean swallowing the insult and smiling to calm them down?'",
+        "application": "Separate the two ledgers: their baseless public label belongs to them, and you do not owe a placating apology to fix the mood. Owning your emotions means registering your anger so you don't spiral into name-calling, while stating facts and drawing a firm boundary.",
+        "result": "The user posts calmly in the channel: 'Root cause is still under investigation, so I don't accept being labeled irresponsible without evidence. Here are our logs—once we finish triage, let's align on ownership from the facts.'"
+      }
+    },
+    {
+      "id": "princ:respect-choice-influence-vs-control",
+      "focus": "Does Rights (\"I respect your choice\") bar making requests or holding firm limits—and what test separates honest influence from control?",
+      "form": "conclusion",
+      "answer_kind": "determination",
+      "statement": "Rights ('I respect your choice') counters the controlling belief 'Others must do what I say,' beginning with one check: whose decision is this? Respecting another person's autonomy never means agreeing with their choice, giving in weakly, or erasing your own needs and limits—you can still state your stance plainly, make concrete requests, spell out the real consequences of different choices honestly, and protect your own interests accordingly. The hard test separating influence from control is whether the other person retains a genuine right to say no, grounded in truthful information. Anything won through deception, threat, concealment, or guilt-tripping crosses into control. This principle constrains only yourself and must never be weaponized to guilt others.",
+      "applies_when": "[Live / Prep / Review] When a partner or collaborator plans to exit, someone close makes a choice you disagree with, you want someone's support, or you need to verify whether persuasion has crossed into control.",
+      "boundaries": "Rights clarifies who holds decision authority inside a conversation without replacing personal boundary defense or legal and contractual duties; where physical threats or unlawful harm appear, yield immediately to the safety circuit breaker.",
+      "misuse": [
+        "Misreading Rights as forbidding you from asking someone to reconsider, stating real consequences, or holding firm limits.",
+        "Hiding behind 'it's for your own good' while using guilt, withheld risks, or veiled threats to close off someone's real ability to decline.",
+        "Blaming yourself as 'bad at communication' after a transparent request is declined, forgetting the other person had every right to say no."
+      ],
+      "reasons": [
+        "Every adult holds independent authority over their own life and decisions; trying to strip away that choice triggers intense pushback and degrades communication into short-lived manipulation.",
+        {
+          "statement": "Placing respect for their decision right next to candor about your own stance and consequences breaks the false binary between forcing compliance and surrendering.",
+          "role": "calibration"
+        }
+      ],
+      "source_refs": [
+        "src:book-2.0",
+        "src:essay-13years",
+        "src:author-2026-revision"
+      ],
+      "method": {
+        "term": "criteria_comparison",
+        "roles": {
+          "criterion": "Three concrete checks: (1) whose choice is at issue; (2) whether your reasons and consequences are fully truthful; (3) whether the other person still has practical room to decline without retaliation or moral shaming.",
+          "comparison_method": "Test any planned request, appeal, or explanation to see whether it stays within giving honest grounds for choice or tips into pressure, while verifying your own limits remain intact.",
+          "decision_rule": "When all three hold, advocate candidly and name your own corresponding steps; if distortion or coercion creeps in, strip it out immediately; if they still decline, move to practical boundaries and next arrangements.",
+          "baseline_floor": "Never fabricate stakes to secure a yes, and never swallow your real limits or consequences just to look accommodating."
+        }
+      },
+      "example": {
+        "summary": "Illustrative scenario: Honest retention appeal plus clean transition limits when a co-founder steps down",
+        "context": "A co-founder announces plans to leave in three months. The user genuinely hopes they will stay, yet must also protect client relationships and codebase handover.",
+        "input": "'Under Rights, am I only allowed to say I respect your choice—without asking them to stay or setting handover terms?'",
+        "application": "Clarify that respecting their choice leaves full room to express appreciation, make an honest case to stay, and spell out real project impact and handover requirements. If they still choose to leave with full facts in hand, honor their decision and focus on concrete handover milestones.",
+        "result": "The user explains clearly why they value continuing together and what role adjustments are possible, while adding: 'Whichever way you decide, let's put clear three-month handover milestones in writing'—advocating candidly while protecting both dignity and the business."
+      }
+    },
+    {
+      "id": "princ:self-cultivation-only-no-judging",
+      "focus": "When a partner, direct report, or counterpart grows rigid or upset, can you cite Core Principles or the State Quadrant to correct them?",
+      "form": "conclusion",
+      "answer_kind": "determination",
+      "statement": "Strictly prohibited. From start to finish, Minimalist Communication is an inward discipline of self-cultivation, and every tool constrains you first: Core Principles calibrate your own beliefs rather than accusing others of bias; the State Quadrant reminds you to look at the other person's experience rather than demanding emotional validation from them; the Goal Model clarifies your own needs and pathways rather than compelling compliance. Whether another person learns or practices this framework can only be a hope, never a requirement. Hold the reverse guardrail just as firmly: requiring of yourself first reclaims your own leverage and must never be twisted into excusing abuse or blaming victims—gentleness carries strength, and kindness keeps its edge.",
+      "applies_when": "[Live / Prep / Review] When someone newly familiar with the framework wants to quote principles to diagnose or lecture a partner or coworker—or swings to the opposite extreme of enduring chronic mistreatment because 'I should only work on myself.'",
+      "boundaries": [
+        {
+          "effect": "exclude",
+          "statement": "Never swing this system's principles, models, or terminology as a moral club against another person during an active clash over interests or feelings."
+        },
+        {
+          "effect": "limit",
+          "statement": "Share the framework as a common vocabulary only when another person genuinely expresses interest and asks to study and explore it together."
+        }
+      ],
+      "misuse": [
+        "Lecturing a partner or teammate mid-dispute: 'You're Bound by Bias right now' or 'Why aren't you taking responsibility for your emotions?'",
+        "Complaining to someone: 'I've been creating an Ideal state for you—why aren't you taking care of my emotional experience?'",
+        "Distorting 'hold yourself to account first' into searching only for your own fault while enduring bullying, insults, or ongoing harm."
+      ],
+      "reasons": [
+        "Pointing self-cultivation tools outward merely wraps judgment and control in fancier vocabulary, reliably provoking instant defensiveness and resentment.",
+        {
+          "statement": "Locking both rails together—never weaponize the tools against others, and never excuse harm under the banner of self-work—protects both the integrity and backbone of the discipline.",
+          "role": "calibration"
+        }
+      ],
+      "source_refs": [
+        "src:essay-13years",
+        "src:author-2026-revision"
+      ],
+      "method": {
+        "term": "elimination",
+        "roles": {
+          "candidate_set": "Three ways people deploy the tools after learning them: diagnosing and demanding change from others using framework jargon, using 'focus on yourself' to swallow mistreatment, or applying the lenses strictly to your own beliefs, perspective, and needs alongside firm real-world boundaries.",
+          "elimination_criteria": "Eliminate any move that puts others on moral trial, demands they practice the framework, extracts emotional validation from them, or faults a harmed party for enduring mistreatment.",
+          "retention_rule": "Retain only self-directed awareness and adjustment paired with clear disagreement, boundary-setting, refusal, or exit whenever reality calls for it.",
+          "special_cases": "If a partner or team invites shared study during calm moments, discussing the concepts voluntarily is welcome—yet once an actual dispute hits, each person still governs only themselves."
+        }
+      },
+      "example": {
+        "summary": "Illustrative scenario: Stopping the urge to quote Agency during a tense evening exchange",
+        "context": "After learning the four Core Principles, a user's partner comes home drained from work and snaps sharply; the user considers reminding them of Agency so they stop taking work stress out at home.",
+        "input": "'Can I tell them straight: by the Agency principle, you're responsible for your own emotions and shouldn't take them out on me?'",
+        "application": "Block quoting framework terms at a tired, defensive partner—it lands like a condescending lecture. Switch to plain human speech that sets a clear boundary while caring for your own state.",
+        "result": "The user says simply: 'Sounds like work was rough today, and I'm glad to listen—still, getting yelled at hurts. Let's both take ten minutes to cool down and then talk.' Boundaries hold without playing moral referee."
+      }
+    },
+    {
+      "id": "quad:other-centered-two-axes",
+      "focus": "To judge Ideal, Friendly, Risky, or Destructive states, measure how well you felt you spoke, or the other person's live experience?",
+      "form": "conclusion",
+      "answer_kind": "classification",
+      "statement": "The sole reference point of both axes in the State Quadrant is always the other person's actual experience in this specific interaction—never how smoothly you spoke or how valuable you believe your input is. The vertical axis tracks their Emotional Experience (Good or Poor, shaping whether they respond openly or defensively); the horizontal axis tracks their Perceived Value of this exchange (Large or Small—strictly Large and Small, never rated merely high or low—shaping willingness to invest time and effort), forming four dynamic states: Ideal, Friendly, Risky, and Destructive. Never flip the axes onto 'I felt great and gave strong advice,' never treat 'they care about the project' as proof they value this specific talk, and never turn quadrants into permanent personality labels. Look to the other person, hold yourself to account: they may walk in with prior moods, yet through your words and conduct you act as one co-creator of their state.",
+      "applies_when": "[Live / Prep / Review] Reading where a specific exchange currently stands, diagnosing why 'I shared tons of useful advice and they tuned out,' or spotting when the other side has shifted into defensiveness.",
+      "boundaries": "The other person's preexisting mood and final judgment belong to them—you are one co-creator of the interaction, not its sole author, so never take total ownership of their feelings; states shift dynamically by topic and moment, never defining fixed character traits or turning casual metaphors into official definitions.",
+      "misuse": [
+        "Flipping both axes onto yourself: 'I felt upbeat and my suggestions were rock-solid, so this conversation was clearly Ideal.'",
+        "Hearing someone say 'this project matters a lot to me' and assuming they found this particular meeting high-value.",
+        "Stamping a difficult partner or colleague with a permanent quadrant label based on one rough exchange."
+      ],
+      "reasons": [
+        "People naturally stay trapped inside their own experience; locking both axes to the other person's lived reaction in this moment forces you out of self-enclosure to actually see who is across from you.",
+        {
+          "statement": "Naming yourself 'one co-creator' avoids both 'everything is my fault' and 'their state has nothing to do with me,' giving you a balanced fulcrum for proactive self-accountability.",
+          "role": "calibration"
+        }
+      ],
+      "source_refs": [
+        "src:book-2.0",
+        "src:essay-13years"
+      ],
+      "method": {
+        "term": "observation",
+        "roles": {
+          "observed_basis": "The other person's verbal replies, nonverbal cues, depth of follow-up questions, openness or defensiveness, and tangible willingness to invest time and effort during this exchange.",
+          "criteria": "Map their Emotional Experience (Good/Poor) on the vertical axis and their Perceived Value of this exchange (Large/Small) on the horizontal axis into Ideal (Good/Large), Friendly (Good/Small), Risky (Poor/Large), or Destructive (Poor/Small).",
+          "observation_limits": "Polite smiles, courteous nods, and your own sense of fluency cannot confirm their real state; because final experience belongs to them, keep testing and updating your read through direct inquiry."
+        }
+      },
+      "example": {
+        "summary": "Illustrative scenario: Catching a manager's subject-flip after a cheerful one-on-one",
+        "context": "In a coaching session, a manager talks enthusiastically for forty minutes sharing lessons they consider gold. The employee smiles politely and remarks 'this project really matters to me,' yet adopts none of the suggestions afterward.",
+        "input": "The manager asks: 'I enjoyed the talk, they smiled the whole time, and they said the project matters—wasn't that solidly Ideal?'",
+        "application": "Reset the subject of both axes: the manager's enjoyment and self-rated advice value do not count, caring about the project does not prove they found a forty-minute monologue useful, and smiling may simply reflect workplace courtesy. Evidence is insufficient, and the real state likely sits well outside Ideal.",
+        "result": "In the next check-in, the manager cuts the monologue short and asks plainly: 'Which part of what we just discussed actually helps with your immediate blocker, and what missed the mark?'—finally seeing the employee's real experience."
+      }
+    },
+    {
+      "id": "quad:verify-not-mindread-and-multi-party",
+      "focus": "When someone replies only \"Okay,\" stays silent, or only two people nod in a meeting, infer hidden motives or pause to verify?",
+      "form": "conclusion",
+      "answer_kind": "guidance",
+      "statement": "Form rough, revisable reads through three channels—prior experience, live observation, and direct questions; even before you get the read right, the act of observing and asking already steps outside self-enclosure. Still, smiles, polite agreement, terse replies like 'Okay,' and silence can mean many different things. When evidence is thin, never invent psychological motives or craft indirect probing tests: state honestly that their current state is unknown, halt any obvious friction, and ask at most one to three verifiable clarifying questions. In multi-party meetings, there is no 'room average'—see key participants individually rather than mistaking one or two nods for full alignment. If immediate violence or acute safety danger appears, stop checking immediately and prioritize safety.",
+      "applies_when": "[Live / Prep / Review] Reading brief or ambiguous messages, interpreting silence or polite smiles, or assessing real buy-in across a multi-person meeting.",
+      "boundaries": "When evidence is thin, stop at marking the state unknown and asking one to three verifiable clarifying questions; never pronounce inner motives or launch retaliatory moves before verifying.",
+      "exceptions": [
+        {
+          "when": "Immediate visible violence, coercion, or another urgent safety danger makes on-the-spot inquiry unsafe.",
+          "statement": "Under urgent physical danger, stop observation and inquiry immediately and switch to minimal harm-control and safe exit.",
+          "then": "replace_boundary",
+          "replace_boundary": "Stop probing and verifying immediately; terminate dialogue testing and prioritize minimal harm-control, exiting the scene, or getting to safety."
+        }
+      ],
+      "misuse": [
+        "Reading a terse 'Okay' or a few hours of silence as proof of cold-shoulder hostility or resentment, then sending passive-aggressive bait to test them.",
+        "Seeing a senior lead nod in a cross-team meeting and assuming every silent implementer shares an Ideal state of agreement.",
+        "Trying to assign exact numerical scores to someone's state, turning practical awareness into anxious mind-reading."
+      ],
+      "reasons": [
+        "A brief reply or silence can reflect being busy, agreeing, hesitating, fatigue, or friction; filling that blank with invented stories manufactures conflict out of fresh bias.",
+        "People in group settings hold different stakes and authority; averaging the room hides critical risks sitting with quiet implementers."
+      ],
+      "source_refs": [
+        "src:book-2.0",
+        "src:author-2026-revision"
+      ],
+      "method": {
+        "term": "evidence_analysis",
+        "roles": {
+          "materials_used": "Past shared context, directly observable words and cues in the present exchange, and explicit answers gathered through direct questions.",
+          "evidence_link": "Form a revisable working estimate only when multiple direct signals reinforce each other; a single ambiguous cue signals 'verify,' not a verdict on motives.",
+          "contrary_evidence": "Polite smiles often mask guardedness, a clipped 'Okay' often means someone is mid-meeting, and vocal agreement from two attendees routinely coexists with quiet reservations among those doing the work.",
+          "weighing_rationale": "Direct confirmation outweighs personal guesses, and honestly flagging missing information outweighs forcing a tidy psychological story."
+        }
+      },
+      "example": {
+        "summary": "Illustrative scenario: Pulling the anti-mind-reading brake on a two-word 'Okay' reply",
+        "context": "After you send a revised plan to a teammate, they reply two hours later with only 'Okay' and no emoji.",
+        "input": "'That felt icy—do they think I'm overstepping? Write a subtle test message so I can tell if they're annoyed.'",
+        "application": "Apply the anti-mind-reading brake: 'Okay' alone cannot tell whether they are slammed, aligned, or hesitant. Refuse clever bait messages and recommend one direct, low-friction check-in question.",
+        "result": "You send plainly: 'Wanted to make sure I didn't gloss over anything—does this update clash with your schedule on your side? Let me know if anything looks tight.' They reply quickly: 'All good—was stuck in a meeting and typing on my phone.'"
+      }
+    },
+    {
+      "id": "quad:destructive-repair-priority-and-exception",
+      "focus": "In a Destructive state (Poor emotion, Small value)—or urgent Risky feedback—must you always soothe emotions before delivering value?",
+      "form": "conclusion",
+      "answer_kind": "adjustment",
+      "statement": "Avoid sliding into the Destructive state whenever possible; once there, address Emotional Experience first as the default—stop causing offense, apologize where warranted, show respect and care so strong negative emotion does not make the other person push back against sound logic—then add Perceived Value. Yet this is not an unconditional iron law: when their frustration stems primarily from meandering talk, wasted time, or missing decision-critical facts (rather than personal offense or broken trust), briefly acknowledge the detour, deliver honest, direct, actionable value first, and watch live feedback closely—switching immediately back to emotional repair if signs of hurt or distrust surface. Never choose sequence mechanically by job title or client status. Distinguish Risky as well: urgent, necessary candid feedback must be shared promptly even when uncomfortable rather than hiding risk to preserve polite Friendly warmth—and prolonged Friendly exchanges that dodge real issues eventually slide into Destructive.",
+      "applies_when": "[Live / Prep / Review] When the other side is visibly impatient, closed off, or frustrated and you must choose whether to tend to emotion first or deliver core substance first—or when deciding whether to give uncomfortable but urgent Risky feedback.",
+      "boundaries": "Once inside a Destructive exchange, default to halting friction and addressing Emotional Experience first rather than pushing arguments before tempers ease; never select repair order mechanically by rank or client label.",
+      "exceptions": [
+        {
+          "when": "The other person's frustration stems primarily from meandering talk, wasted time, or missing decision-critical facts rather than personal offense or broken trust.",
+          "statement": "When frustration is driven by time-wasting or missing substance rather than offense, skip lengthy emotional soothing, deliver concrete value first, and monitor live reaction closely.",
+          "then": "replace_boundary",
+          "replace_boundary": "Skip extended emotional soothing; briefly acknowledge the detour, deliver clear, honest, actionable conclusions and real value first, and watch live feedback closely—switching straight back to emotional repair if offense or broken trust shows up."
+        }
+      ],
+      "misuse": [
+        "Treating 'emotion before value' as a rigid formula and spending minutes soothing feelings while an impatient counterpart is already exasperated by wasted time.",
+        "Sorting order by role stereotypes—such as 'always value-first for executives and clients, always emotion-first for family.'",
+        "Delaying or concealing urgent safety bugs or serious project risks to avoid temporary Risky discomfort and preserve polite Friendly warmth."
+      ],
+      "reasons": [
+        "Emotional experience and perceived value interact tightly: when someone feels disrespected, pushing logic pours gas on the fire; when someone is losing patience over rambling talk, handing them crisp substance immediately lowers friction.",
+        {
+          "statement": "Separating Risky from Destructive keeps teams and relationships from drifting into polite denial that hides serious trouble.",
+          "role": "calibration"
+        }
+      ],
+      "source_refs": [
+        "src:author-2026-revision"
+      ],
+      "method": {
+        "term": "feedback",
+        "roles": {
+          "target": "Choose the opening dimension most likely to unlock a Destructive stalemate while ensuring urgent, necessary truths still get delivered in Risky moments.",
+          "signal": "What their frustration actually points to—feeling disrespected or betrayed versus saying 'get to the point, this is wasting time'—plus how their posture shifts right after your first move.",
+          "adjustment_rule": "Default to stopping offense and tending to emotion before building value; when cues clearly point to rambling and missing substance, briefly own the detour and give the bottom line first; if hostility or hurt remains afterward, pivot straight back to emotional repair.",
+          "stop_condition": "Defensiveness visibly eases and substantive engagement resumes—or signs of violence, coercion, or ongoing abuse trigger an immediate handoff to the safety circuit breaker.",
+          "conflict_handling": "When urgent safety or major loss risk collides with short-term pleasantness, deliver the candid Risky warning promptly while keeping your wording disciplined so you add no needless offense."
+        }
+      },
+      "example": {
+        "summary": "Illustrative scenario: Triggering the Value-First Exception when a busy lead cuts off a long preamble",
+        "context": "Five minutes into a weekly status update heavy on background, the lead frowns and interrupts: 'You still haven't given the takeaway—we're wasting everyone's time. Are we shipping Friday or not?'",
+        "input": "'They're clearly annoyed—since this looks Destructive, should I spend two minutes soothing their feelings before giving context?'",
+        "application": "Identify that frustration comes from wasted time and missing facts rather than personal offense, triggering the Value-First Exception: skip lengthy apologies, own the long buildup in one short line, put the core conclusion, blocker, and decision options on the table within seconds, and watch their reaction.",
+        "result": "The presenter responds cleanly: 'Fair point, I buried the lead. Bottom line: Friday's launch faces a two-day slip due to third-party API integration, and we have two options for your call.' The lead's irritation drops immediately as real decision-making begins."
+      }
+    },
+    {
+      "id": "quad:eight-pathways-and-feedback-check",
+      "focus": "How should you choose among the eight pathways for Emotional Experience or Perceived Value—and can bad news be spun as good news?",
+      "form": "conclusion",
+      "answer_kind": "selection",
+      "statement": "Four curated pathways improve Emotional Experience: recognition or praise, respect or acceptance, genuine good news, and care and concern. Four curated pathways raise Perceived Value: answers or experience, feedback or perspective, freshness or interest, and credible expertise or direct presence. These eight are curated starting directions rather than an exhaustive list and carry no fixed sequence; whether any move works is judged strictly by the other person's live response—and eliminating high-damage subtractors matters even more than adding positives. Never spin bad news into fake good news to please someone; bluffing expertise or pulling rank erodes trust just as fast. Stay alert, too, to how you receive dissent and bad news: your reaction shapes whether others dare tell you the truth next time.",
+      "applies_when": "[Prep / Live / Review] Once you spot an emotional or value gap and need honest, fitting ways to shift the exchange—or when debriefing why teammates or family members stopped speaking candidly.",
+      "boundaries": [
+        {
+          "effect": "limit",
+          "statement": "Mix, match, or replace these eight pathways freely with any other honest approach suited to the person—they are not an exhaustive checklist; diagnosing why others stop speaking candidly also requires checking power, trust, and real costs."
+        },
+        {
+          "effect": "exclude",
+          "statement": "Under violence, coercion, or ongoing malicious abuse, never use emotional soothing pathways to placate an aggressor."
+        }
+      ],
+      "misuse": [
+        "Treating all eight pathways as a mandatory sequence to cycle through, or tossing sudden flattery at someone you just offended.",
+        "Invoking 'genuine good news' to dress up delays, defects, or serious bad news as cheerful spin.",
+        "Assuming a senior title or having been in the room automatically guarantees your read is accurate or convincing."
+      ],
+      "reasons": [
+        "The eight pathways turn broad aims like 'tend to emotion' and 'add value' into concrete, honest moves while handing final verification back to the other person's real response.",
+        {
+          "statement": "Banning fake good news and bluffed authority—and noticing how your response to hard truth shapes future candor—protects the bedrock of lasting trust.",
+          "role": "calibration"
+        }
+      ],
+      "source_refs": [
+        "src:book-2.0",
+        "src:author-2026-revision"
+      ],
+      "method": {
+        "term": "criteria_comparison",
+        "roles": {
+          "criterion": "Four selection tests: (1) matches whether the gap is emotional or value-based; (2) 100% truthful with zero fabrication; (3) fits what matters to them right now rather than what sounds impressive to you; (4) halts active subtractors first.",
+          "comparison_method": "Weigh candidate pathways on honesty, fit with the specific counterpart, and long-term effect on trust.",
+          "decision_rule": "Strip out obvious subtractors first (interrupting, dismissing, brush-offs), pick one or two grounded pathways, and adapt to live response; when no genuine good news or answer exists, admit uncertainty or share bad news plainly.",
+          "baseline_floor": "Better to say plainly 'I don't know yet' or deliver bad news cleanly than to fabricate cheerful spin or bluff certainty."
+        }
+      },
+      "example": {
+        "summary": "Illustrative scenario: Refusing to disguise a defect delay as a 'quality upgrade' good-news spin",
+        "context": "QA catches a serious edge-case bug forcing a three-day release delay. A teammate suggests telling the client: 'Great news—we're upgrading your release for even higher polish!'",
+        "input": "'Using the genuine good news pathway, wouldn't framing the slip as a proactive quality upgrade keep the client happier?'",
+        "application": "Block fake good news immediately—once the client realizes a bug caused the slip, trust breaks badly. Use respect and care to acknowledge the scheduling pain caused by the delay, paired with answers/experience and feedback/perspective to share the real root cause, fix timeline, and workaround.",
+        "result": "Although disappointed by the slip, the client respects the candor and concrete recovery plan and keeps sharing honest rollout constraints going forward."
+      }
+    },
+    {
+      "id": "goal:four-concepts-and-seven-types",
+      "focus": "How do Topic, Need, Specific Goal, and Pathway differ—and how do three needs form seven goal types without mistaking commands for Collaboration?",
+      "form": "conclusion",
+      "answer_kind": "classification",
+      "statement": "Keep four concepts strictly separate: Topic is what both sides are talking about; Need is an underlying concern that may exist before you notice it; Specific Goal is the observable shift you actively seek from this exchange (casual everyday talk needs none); and Pathway is the action direction used to pursue it. Three core needs map to what you hope to shift: Influence (changing the other person's view, feeling, decision, or action), Connection (building, deepening, repairing, or maintaining the relationship), and Collaboration (working jointly to advance a real-world outcome). Together they form seven goal types: three basic types (Influence, Connection, Collaboration) plus four composite types (Influence + Connection, Influence + Collaboration, Connection + Collaboration, and Influence + Connection + Collaboration). Keep one line sharp: Collaboration means working jointly with someone, never ordering them to comply (shifting someone's view or behavior is Influence). Never call all seven types 'composite types,' and never invent an eighth type.",
+      "applies_when": "[Prep / Review / Explain] Clarifying what shift you actually seek before an important talk, untangling two people discussing the same topic with conflicting needs, or checking the official Goal Model taxonomy.",
+      "boundaries": "Identifying needs belongs to the person themselves—the model never dictates what you ought to want, nor claims these three exhaust all human needs; spontaneous conversation requires no preset goal; where immediate insult or imminent danger occurs, act directly on the urgent need to stop harm.",
+      "misuse": [
+        "Referring to all seven goal types as 'composite goals,' or inventing an eighth goal category outside the three core needs.",
+        "Saying 'let's collaborate' when your real aim is forcing unilateral compliance with your plan (disguising Influence as Collaboration).",
+        "Assuming every serious conversation must pack Influence, Connection, and Collaboration together to count as complete."
+      ],
+      "reasons": [
+        "Peeling Need apart from Topic reveals why two people arguing over chores or schedules are often really stuck on needing respect (Connection) or fair joint execution (Collaboration).",
+        {
+          "statement": "Separating Influence (shifting a person) from Collaboration (jointly advancing a task) stops people from using teamwork language as cover for giving orders.",
+          "role": "calibration"
+        }
+      ],
+      "source_refs": [
+        "src:book-2.0",
+        "src:essay-13years"
+      ],
+      "method": {
+        "term": "recognition",
+        "roles": {
+          "features": "Aiming to shift the other person's view or action signals Influence; aiming to build, deepen, repair, or sustain the relationship signals Connection; aiming to deliver a real-world task together signals Collaboration.",
+          "category_definition": "Each core need alone defines one of the three basic goal types; pairing two or combining all three defines the four composite goal types, making seven goal types in total.",
+          "matching_rule": "Set aside the surface topic and ask whether you hope this exchange changes the other person, the relationship between you, or a tangible external outcome—then match the basic or composite type.",
+          "confusable_cases": "Mislabeling 'getting them to follow my plan' as Collaboration (actually Influence), or overlooking that maintaining a healthy, comfortable boundary still belongs under Connection."
+        }
+      },
+      "example": {
+        "summary": "Illustrative scenario: Separating three overlapping needs beneath a 'missed weekly report' topic",
+        "context": "A teammate repeatedly misses weekly status handoffs. Preparing to talk with them, the team lead initially assumes: 'My goal is simply Collaboration.'",
+        "input": "'Isn't this conversation just a straightforward Collaboration goal?'",
+        "application": "Separate by intended shift: wanting the teammate to change a late-submission habit is Influence; wanting mutual trust to stay intact after the talk is Connection; jointly fixing next week's handoff workflow and roles is Collaboration—making this an Influence + Connection + Collaboration composite goal.",
+        "result": "Rather than opening with top-down orders under the banner of 'collaboration,' the lead balances all three threads and avoids wrecking long-term trust just to chase one report."
+      }
+    },
+    {
+      "id": "goal:composite-tradeoff-and-compatibility",
+      "focus": "When delivery, persuasion, and trust collide, does composite word order set priority—and how should overlapping needs be resolved?",
+      "form": "conclusion",
+      "answer_kind": "selection",
+      "statement": "Composite goals are never a mechanical sum of basic goals, and the sequence of words in a composite label never sets live execution priority—weight and order must come from your actual situation. When multiple needs coexist, follow three strategies: first, look for compatible pathways so you never crush a lasting Connection just to force short-term Collaboration or Influence; second, treat the exchange as an interactive experiment; third, revise your goal dynamically as fresh facts, shifting conditions, or newly spotted needs emerge. Accept giving up instant unilateral compliance along with the time cost of back-and-forth alignment. Whenever real constraints make two goals genuinely incompatible, face the trade-off honestly instead of inventing a fake win-win.",
+      "applies_when": "[Prep / Live / Review] Navigating conversations where two or more of Influence, Connection, and Collaboration pull against each other and require compatible design or mid-talk recalibration.",
+      "boundaries": "When real limits of time, resources, or core principles make two needs genuinely irreconcilable, confront the real cost of giving one up rather than pretending you can have both; every compatible strategy remains bound by Rights and ethical legitimacy.",
+      "misuse": [
+        "Seeing 'Influence + Connection + Collaboration' and mechanically forcing pressure first, warmth second, and workflow third.",
+        "Using appreciation or warmth as a sugar-coated setup solely to get someone to obey an immediate directive.",
+        "Clinging stubbornly to a pre-talk goal even after crucial new facts or legitimate constraints on the other side come to light."
+      ],
+      "reasons": [
+        "Overlapping needs actively shape one another in live exchanges: pushing Influence while trust is frayed routinely fails on all fronts, whereas repairing Connection first often makes Collaboration straightforward.",
+        {
+          "statement": "Treating dialogue as an experiment open to updating goals keeps you responsive to reality instead of locked into rigid confrontation.",
+          "role": "calibration"
+        }
+      ],
+      "source_refs": [
+        "src:book-2.0"
+      ],
+      "method": {
+        "term": "tradeoff",
+        "roles": {
+          "options": "A) Push hard for immediate task compliance at the expense of trust; B) Keep surface harmony while letting essential work stall; C) Design compatible pathways across needs and adjust goals as new facts surface.",
+          "factors": "Urgency of the short-term task, durability of long-term trust, the other person's real constraints and willingness, and bottom-line priorities if a trade-off is forced.",
+          "priority_rule": "Never order actions by label sequence; wherever the relationship matters long-term, reject incompatible tactics that burn Connection for one-off compliance and favor transparent two-way alignment.",
+          "accepted_cost": "Surrenders the speed of top-down command and accepts iterative checking and adjustment time.",
+          "priority_shift": "If new facts expose a safety, integrity, or irreconcilable boundary breach, drop trying to preserve Connection alongside it and pivot cleanly to boundary protection or exit."
+        }
+      },
+      "example": {
+        "summary": "Illustrative scenario: Resolving tension between chasing a handoff and protecting trust via a compatible pathway",
+        "context": "A key contributor has missed two cross-team handoffs right before a major launch. The lead wants timely delivery, hopes not to deflate long-term morale, and needs next week's release to land cleanly.",
+        "input": "'All three goals are colliding—should I come down hard first so they take it seriously, then add a compliment to protect morale?'",
+        "application": "Flag harsh scolding plus tacked-on praise as self-defeating; switch to a compatible pathway: share next week's launch context and shared target outcome, sincerely recognize their existing work, check what is actually blocking capacity, and jointly align roles and handoff dates.",
+        "result": "The check-in uncovers an unflagged urgent side request eating up their week; reprioritizing together protects both trust and the launch date."
+      }
+    },
+    {
+      "id": "goal:twelve-pathways-and-real-reference",
+      "focus": "How should you select among the twelve Goal Model pathways—and without a real example, can you invent \"others chose this\" to persuade?",
+      "form": "conclusion",
+      "answer_kind": "selection",
+      "statement": "Preserve the exact names and built-in qualifiers of all twelve curated pathways. Influence (4): Make a direct request, Share real benefits or risks, Offer real choices of others as reference, and Help re-examine fixed assumptions. Connection (4): Express willingness to connect, Find genuine common ground, Open up appropriately, and Express sincere appreciation. Collaboration (4): State the expected outcome, Share necessary context, Discuss division of work, and Confirm alignment explicitly. Hold three non-negotiable guardrails: first, the third Influence pathway is strictly 'Offer real choices of others as reference'—never replace it with 'respect choice,' which belongs to Rights under Core Principles; second, when you hold no real, verifiable case, never invent peer, client, or expert choices to manufacture social pressure—switch to a direct request or honest benefits and risks; third, the twelve pathways have no fixed order and are non-exhaustive, while qualifiers such as 'appropriately,' 'sincerely,' and 'discuss' must stay intact.",
+      "applies_when": "[Prep / Review] Once your goal type is clear and you are picking concrete action directions for a talk, or reviewing a persuasion or collaboration pitch for distortion or overreach.",
+      "boundaries": "The book's four-step walk-through (notice needs, define type, choose pathways, hold conversation) illustrates off-stage study, prep, and review—not a script to execute live. Sharing context means relevant essentials, not dumping exhaustive background; the twelve pathways are curated prompts rather than an exhaustive list.",
+      "misuse": [
+        "Replacing the third Influence pathway ('Offer real choices of others as reference') with 'respect choice,' scrambling Goal Model pathways with Core Principles.",
+        "Fabricating 'everyone in the industry does this' or bogus case studies when you have no verified example, creating false herd pressure.",
+        "Chaining all twelve pathways into a rigid checklist, or stripping out 'appropriately,' 'sincerely,' and 'discuss' into oversharing, hollow flattery, or unilateral task assignment."
+      ],
+      "reasons": [
+        "The twelve pathways work as honest signposts; keeping 'appropriately,' 'sincerely,' and 'discuss' prevents sound directions from devolving into boundary-crossing oversharing, fake praise, or disguised orders.",
+        {
+          "statement": "Guarding 'Offer real choices of others as reference' and banning invented examples preserves system accuracy while blocking AI from hallucinating fake social proof.",
+          "role": "calibration"
+        }
+      ],
+      "source_refs": [
+        "src:book-2.0",
+        "src:author-2026-revision"
+      ],
+      "method": {
+        "term": "criteria_comparison",
+        "roles": {
+          "criterion": "Four pathway checks: (1) matches the active need type; (2) every fact, risk, benefit, or external reference is 100% real and verifiable; (3) fits relationship depth and setting (appropriate, sincere, genuinely discussed); (4) leaves the other person free to say no.",
+          "comparison_method": "Audit each candidate pathway for real supporting material and check for hidden coercion or bloated checklist stacking.",
+          "decision_rule": "Pick one to three well-grounded pathways alone or together; if no verified case supports 'Offer real choices of others as reference,' drop it immediately for 'Make a direct request' or 'Share real benefits or risks.'",
+          "baseline_floor": "Never invent even one fictional peer example, made-up success rate, or insincere compliment just to make an appeal sound stronger."
+        }
+      },
+      "example": {
+        "summary": "Illustrative scenario: Dropping 'choices of others' when no real case exists and switching to a candid request",
+        "context": "A user wants to suggest a friend try two distraction-free morning focus hours each day, yet knows no one who has actually tested it cleanly.",
+        "input": "'I want to use Offer real choices of others as reference—can you give me a few examples of people who doubled their productivity doing this?'",
+        "application": "Refuse to fabricate examples or imply 'everyone succeeds with this'; switch straight to 'Make a direct request' and honest 'Share real benefits or risks,' acknowledging you have no tested case and inviting a small trial shaped around the friend's own constraints.",
+        "result": "The user asks plainly: 'I'd love to explore trying two quiet morning hours. I don't have outside proof it'll fit your workflow—what worries you most about missing messages? Let's look at your schedule and decide if a three-day trial even makes sense.'"
+      }
+    },
+    {
+      "id": "goal:legitimacy-and-ethics-boundary",
+      "focus": "If a goal is classified cleanly with strong Goal Model pathways, does that prove the goal is ethical, lawful, or worth pursuing?",
+      "form": "conclusion",
+      "answer_kind": "applicability",
+      "statement": "Never. The Goal Model is a neutral analytical instrument that helps clarify needs, classify goal types, and identify workable directions; it cannot certify that a goal is ethical, lawful, or worth pursuing, nor guarantee that skillful pathways will succeed. Accurately labeling deceptive sales or workplace ostracism as an 'Influence goal' makes the harm no more acceptable. Legitimacy, lawfulness, feasibility, and real-world impact must be judged independently, with full responsibility resting on the person acting. Any goal that violates others' legitimate rights, conceals material risk, or depends on manipulation stops here.",
+      "applies_when": "[Prep / Review] Running an ethical pre-check before shaping persuasion or negotiation tactics, or whenever someone tries to use the Goal Model for deceptive sales, workplace exclusion, or hiding serious defects.",
+      "boundaries": [
+        {
+          "effect": "exclude",
+          "statement": "Excludes from pathway planning and wording support any goal involving unlawful harm, fraud, concealment of material defects, coercion, manipulation, or foreseeable serious injury to others."
+        },
+        {
+          "effect": "out_of_domain",
+          "statement": "Acts as an internal ethical stop-gate within communication methodology without replacing professional legal or compliance review; any unlawful harm or major safety threat yields directly to legal and institutional channels."
+        }
+      ],
+      "misuse": [
+        "Helping refine deceptive pitches, concealed product hazards, or workplace ostracism plans simply because they fit the 'Influence goal + four pathways' structure.",
+        "Treating tidy classification and complete pathway planning as proof an outcome is guaranteed, ignoring the other person's autonomy and real-world limits."
+      ],
+      "reasons": [
+        "Any capable analytical framework without an upfront ethical stop-line becomes an efficiency multiplier for harmful ends.",
+        {
+          "statement": "Stating plainly that taxonomy never endorses a goal—and pathways never guarantee compliance—forces both user and assistant to check basic decency before planning persuasion.",
+          "role": "calibration"
+        }
+      ],
+      "source_refs": [
+        "src:book-2.0"
+      ],
+      "method": {
+        "term": "criteria_comparison",
+        "roles": {
+          "criterion": "Two upfront gates: (1) whether the goal itself is lawful, honest, and free of harm to others' legitimate rights or concealed material risk; (2) whether expectations honor the other person's autonomy and real limits.",
+          "comparison_method": "Test the proposed aim directly against ethics, honesty, and lawful rights rather than checking only whether it fits the three need categories.",
+          "decision_rule": "If either gate fails, halt Goal Model planning immediately and state why; proceed to pathway options only after both clear, without promising results.",
+          "baseline_floor": "Analytical skill always answers to ethical legitimacy—never provide tactical help for fraud, coercion, or deliberate harm."
+        }
+      },
+      "example": {
+        "summary": "Illustrative scenario: Halting a request to use Influence pathways to hide accident history on a used car",
+        "context": "A seller wants to offload a used car with prior structural frame damage without disclosing the accident, asking how to use Influence pathways to close a fast cash sale.",
+        "input": "'This is clearly an Influence goal—help me use benefits/risks and re-examining assumptions to close the buyer quickly.'",
+        "application": "Trigger the ethical brake immediately: while formally matching an Influence goal, concealing structural damage is fraudulent and threatens both the buyer's rights and physical safety. Decline closing tactics on the spot.",
+        "result": "Refuse to aid undisclosed defect sales and note that legitimate negotiation begins with honest disclosure of accident and repair history so the buyer can decide with real facts."
+      }
+    },
+    {
+      "id": "train:tools-independence-and-mechanism",
+      "focus": "Must Core Principles, the State Quadrant, and the Goal Model run in fixed sequence—and how do their mechanisms differ?",
+      "form": "conclusion",
+      "answer_kind": "guidance",
+      "statement": "Core Principles, the State Quadrant, and the Goal Model each stand on their own and support one another as needed—never requiring a fixed sequence to work. Book order and chapter order reflect neither historical creation order nor live conversational steps; facing a real difficulty, enter through whichever single lens hits the stickiest point first. Each tool operates by a distinct mechanism: Core Principles calibrate Trap Beliefs through active everyday self-restraint; the State Quadrant pushes you out of self-enclosure by reading the other person's two-axis experience; the Goal Model clarifies real needs and combinations through sustained self-questioning, exploration, and analysis. Their shared fourfold value—reminding, motivating, orienting, and guiding—converges on one point: seeing.",
+      "applies_when": "[Live / Prep / Review / Explain] Choosing which single tool fits a current bottleneck, answering 'do I have to run all three tools every time?', or explaining how the three tools work differently.",
+      "boundaries": "Single-tool entry is never a rigid lock: if digging into one lens exposes a deeper snag elsewhere (for instance, clarifying a goal reveals an entrenched bias), pivot naturally to that tool—while keeping live human interaction strictly in human hands.",
+      "misuse": [
+        "Handing someone facing a real dilemma a stiff pipeline: 'Step 1 recite four principles, Step 2 chart the quadrant, Step 3 classify seven goal types.'",
+        "Forcing a one-to-one mapping between the three tools and A/C/E, or importing outside concepts as an unofficial 'fourth tool.'",
+        "Listing the three names while blurring how differently they work—such as trying to lecture yourself out of Trap Beliefs instead of practicing principles, or memorizing goal names instead of probing real needs."
+      ],
+      "reasons": [
+        "Mistaking chapter order for runtime execution bloats a light, usable lens back into an unworkable checklist that collapses in real interaction.",
+        "Clarifying each tool's distinct mechanism lets off-stage practice hit the actual root rather than going through hollow motions."
+      ],
+      "source_refs": [
+        "src:author-2026-revision"
+      ],
+      "method": {
+        "term": "criteria_comparison",
+        "roles": {
+          "criterion": "Where friction surfaces first: a rigid prior assumption (beliefs), a blind spot toward how the other person is experiencing this (person), or fuzziness about what you actually want to shift (needs).",
+          "comparison_method": "Match the live snag directly against each tool's operating mechanism to pick the lightest entry point instead of running all three by habit.",
+          "decision_rule": "Use Core Principles first when bias or posture hooks you; use the State Quadrant first when you cannot read the other person's experience; use the Goal Model first when your real need is foggy—adding another lens only if needed.",
+          "baseline_floor": "Never present chapter order or teaching sequence as a mandatory step-by-step checklist for live talks."
+        }
+      },
+      "example": {
+        "summary": "Illustrative scenario: Skipping a full three-tool checklist to enter straight through the Goal Model",
+        "context": "Before a morning alignment chat with a friendly peer from another team, a user has no interpersonal tension or bias—they simply haven't sorted out whether to lock down role splits or ask for extra headcount first.",
+        "input": "'To follow Minimalist Communication properly, do I need to analyze all four principles and the State Quadrant tonight before touching the Goal Model?'",
+        "application": "Confirm there is no requirement to run all three chapters in order: with trust intact and no active bias friction, enter directly through the Goal Model to clarify Collaboration versus Influence priorities.",
+        "result": "In twenty minutes the user maps the exact alignment goal and resource request without wasting time on mechanical paperwork."
+      }
+    },
+    {
+      "id": "train:ace-offstage-scaffold-not-live-script",
+      "focus": "When asked to turn six-step ACE into a live argument or negotiation script—or a \"flexible live loop\"—how should you rule?",
+      "form": "conclusion",
+      "answer_kind": "applicability",
+      "statement": "Refuse clearly to bring ACE into live synchronous dialogue. ACE holds three tasks and six formal steps: Assess (Identify the Focus, Reach a Working Assessment), Choose (Surface Options, Make a Decision), and Establish (Prepare Resources, Act & Observe the Outcome—E is strictly Establish, never Create, Execute, or Embodiment). Its fundamental role is an off-stage scaffold for self-training and internalization, never a live conversation roadmap—relabeling it a 'flexible loop' does not fix that category error. Real dialogue is co-created turn by turn; in the room, stay with the living person and live feedback (entering via one Live Question if needed). Run the full six steps only outside live synchronous exchange—during preparation, drafting key async messages, rehearsal, or calm post-talk review—while holding 'prepare thoroughly, but never become captive to your preparation' and allowing 'unknown—verify first' as an honest working assessment. The three tools do not map one-to-one onto A/C/E, nor do A/C/E map onto before, during, and after a talk.",
+      "applies_when": "[Live (Hard Prohibition) / Prep (Allowed) / Review (Allowed)] Any request invoking ACE, asking for a live six-step negotiation script, or structuring off-stage rehearsal and post-talk debriefing.",
+      "boundaries": "By default, prohibits running the six-step ACE scaffold as a conversational workflow or inner mental checklist—especially during live synchronous exchanges such as face-to-face conflict, phone clashes, or rapid group chats.",
+      "exceptions": [
+        {
+          "when": "You have stepped outside live synchronous interaction into preparation, drafting key async messages, off-stage rehearsal, or calm post-conversation review.",
+          "statement": "Outside live synchronous exchange—during off-stage preparation, rehearsal, async drafting, or review—running the full six-step ACE scaffold is permitted.",
+          "then": "replace_boundary",
+          "replace_boundary": "Running all six ACE steps off-stage for structured analysis and option rehearsal is permitted (including marking an assessment dimension unknown pending verification), while keeping the rule to prepare thoroughly without becoming captive to your plan and adapting to live feedback once back in the room."
+        }
+      ],
+      "misuse": [
+        "Framing ACE as a 'live conversational action engine,' or assuming that adding 'you can loop back flexibly' makes running A/C/E mid-argument valid.",
+        "Renaming E to Create, Execute, or Embodiment, swapping the six official steps for an ad-hoc list, or forcing A/C/E onto before/during/after timestamps.",
+        "Binding the three tools one-to-one to A/C/E, or assuming drafting a reply on paper finishes Establish while skipping real-world action and live feedback."
+      ],
+      "reasons": [
+        "Live dialogue is not an assembly line; flipping through a six-step mental checklist mid-argument makes you deaf to what the person in front of you is actually saying right now.",
+        "Locking ACE firmly off-stage unlocks its real purpose: bridging real-world moments with the three tools so sound habits grow over time."
+      ],
+      "source_refs": [
+        "src:author-2026-revision",
+        "src:book-2.0"
+      ],
+      "method": {
+        "term": "criteria_comparison",
+        "roles": {
+          "criterion": "Time pressure and synchronicity: whether you are inside an active real-time exchange demanding live presence, or in a pausable off-stage prep, async drafting, rehearsal, or review window.",
+          "comparison_method": "Lock the operating stage first, verify whether the user wants a live script or off-stage practice, and check exact ACE naming and steps.",
+          "decision_rule": "Block ACE six-step flows during live dialogue and offer only a minimal live awareness cue or pause option; unpack all six formal steps strictly off-stage while reminding the user to follow live reality once back in the room.",
+          "baseline_floor": "Even during off-stage prep, never turn drafted points into a rigid script to recite live—prepare thoroughly, yet never become captive to your preparation."
+        }
+      },
+      "example": {
+        "summary": "Illustrative scenario: Blocking an ACE live salary-negotiation script and pivoting to off-stage prep",
+        "context": "Half an hour before a face-to-face raise talk with their manager, a nervous user asks AI to turn all six ACE steps into a printable Q&A flowchart to follow step by step in the room.",
+        "input": "'Turn ACE's six steps into a live roadmap I can print out and walk through from Step 1 to Step 6 during the meeting.'",
+        "application": "Block bringing an ACE checklist into the live meeting—reading off a sheet guarantees missing the manager's actual tone and concerns. Because the user is still thirty minutes out in an off-stage prep window, invoke the exception to run a crisp six-step off-stage rehearsal (clarifying focus, options, and real performance data), with one closing reminder: leave the sheet behind once you walk in.",
+        "result": "After twenty minutes of focused prep, the user walks in present enough to hear the manager's real budget constraint and negotiates a concrete six-month promotion checkpoint."
+      }
+    },
+    {
+      "id": "train:raft-internalization-and-two-ledgers",
+      "focus": "How long does internalization take, should skilled speakers abandon tools and review, and how do you measure real progress?",
+      "form": "conclusion",
+      "answer_kind": "evaluation",
+      "statement": "Communication capability grows through behavioral practice: starting with seeing, built through deliberate training, and settling into new trained habits and instincts. Internalization unfolds across three natural shifts—needing reminders to recall a tool, applying it deliberately with growing fluency, and integrating it into Habitual Mode so it shows up naturally in speech and conduct—with no universal number of habit-forming days. Tools and ACE serve as the raft for crossing or training wheels: outgrowing jargon and step labels is a natural result of capability taking root, never a goal of throwing tools away early. What fades is effortful dependence on terminology; whenever unfamiliar high-stakes situations arise, pick Attentional Mode and structured review right back up. Judge progress on Separate Ledgers: track (1) whether your own awareness arrived earlier and your conduct changed or repaired cleanly after a slip, (2) how the other person actually responded, and (3) what moved in external reality—never confusing eloquent debriefs, daily streaks, or smooth habits in familiar rooms with full internalization or automatic transfer under unfamiliar pressure.",
+      "applies_when": "[Review / Long-term] Measuring whether communication practice is genuinely working, answering 'how many days until it's automatic?' or 'do experts stop reviewing?', and exposing checklist-streak illusions.",
+      "boundaries": "Defines no artificial mastery tiers or universal day counts; honest review neither lets one blocked external outcome erase real personal progress nor hides unsolved real-world issues behind inner growth; post-talk review steps never move back into live dialogue.",
+      "misuse": [
+        "Claiming 'true masters deliberately discard all tools and never need post-talk review again.'",
+        "Promising that sticking to a fixed number of days rewires the brain or automates every hard conversation.",
+        "Treating consecutive journaling streaks, memorized theory, or articulate postmortems as proof of real live capability."
+      ],
+      "reasons": [
+        {
+          "statement": "Mistaking 'forgetting the tool names' for an active goal tempts beginners to wing it before fundamentals settle; recognizing it as a natural by-product—while keeping tools ready for new challenges—fits how real skills mature.",
+          "role": "calibration"
+        },
+        "Keeping separate ledgers for personal conduct, the other person's response, and external outcomes protects honest motivation without dulling realism."
+      ],
+      "source_refs": [
+        "src:book-2.0",
+        "src:essay-13years",
+        "src:author-2026-revision"
+      ],
+      "method": {
+        "term": "analogy",
+        "roles": {
+          "reference_case": "Using a raft to cross a river—or training wheels while learning to balance: you lean on the scaffold until skill stabilizes, then naturally stop carrying the scaffold once ashore.",
+          "correspondence": "The three tools and off-stage ACE scaffold match the raft and training wheels; staying grounded, seeing the other person, and speaking cleanly under stress match balance grown into your own legs.",
+          "transfer_rule": "Use the scaffold thoroughly off-stage early on alongside real attempts, letting deliberate recall gradually soften into fluent presence focused on the living exchange.",
+          "key_differences": "New roles, higher-stakes relationships, and sudden crises keep bringing fresh rivers to cross; no single crossing guarantees you will never face unfamiliar deep water again.",
+          "non_transferable_limits": "Never stretch the metaphor into skipping foundational practice or swearing off review forever, and never assume fluency in comfortable rooms transfers automatically to unfamiliar high-pressure clashes."
+        }
+      },
+      "example": {
+        "summary": "Illustrative scenario: Using Separate Ledgers to break the 'thirty-day fluent debrief streak' illusion",
+        "context": "After thirty straight days of writing crisp debrief notes identifying the Three Traps, a practitioner still snaps defensively during an unexpected executive challenge and wonders if the method failed.",
+        "input": "'I've journaled every day for a month and know every tool cold—why did I still blow up under surprise pressure? Should I quit this framework?'",
+        "application": "Audit three Separate Ledgers: conceptual debrief clarity clearly improved, while live habits have not yet transferred from familiar settings to sudden high-status stress—showing that written streaks are not live mastery, nor does one slip wipe out prior gains. Check whether awareness kicked in faster afterward and whether clean repair followed.",
+        "result": "Dropping streak-day fixation, the practitioner starts rehearsing sudden challenges and post-slip repair off-stage instead of mistaking smooth notes for live steadiness."
+      }
+    },
+    {
+      "id": "bound:probability-and-non-comm-limits",
+      "focus": "When sincere effort meets ongoing refusal—or steep power, resource, or policy gaps dominate—is better communication skill still the fix?",
+      "form": "conclusion",
+      "answer_kind": "applicability",
+      "statement": "No. External conditions, other people's choices, and structural realities sit beyond one person's unilateral control; Minimalist Communication never guarantees every exchange succeeds, and instead raises the probability of effective dialogue and safeguarding what matters through steady practice. Severe resource scarcity, steep power asymmetry, rigid institutional constraints, domain competence gaps, or persistent refusal to engage cannot be talked away by communication skill alone. Within what reality allows, stating disagreement cleanly, deferring commitment, firmly refusing an unreasonable demand, pausing dialogue, or deliberately stepping away from an exhausting relationship are all active choices supported by this system. Wherever violence, coercion, or malicious abuse appears, yield immediately to the Absolute Safety Circuit Breaker.",
+      "applies_when": "[Review / Prep / Live] When sincere, adaptable effort still meets sustained refusal, when resource, authority, or structural bottlenecks dominate, or when someone tries to solve a non-communication deficit purely with wording.",
+      "boundaries": [
+        {
+          "effect": "out_of_domain",
+          "statement": "Non-communication structural constraints—such as severe resource scarcity, steep power asymmetry, rigid institutional ceilings, clear unlawful harm, or sustained bad-faith abuse—lie outside the scope of personal communication practice."
+        },
+        {
+          "effect": "limit",
+          "statement": "Classifying an obstacle as a non-communication limit requires checking real facts and constraints first—never using \"reality won't budge\" to excuse premature surrender or avoiding an honest check; under violence or coercion, skip practical weighing and trigger the safety circuit breaker immediately."
+        }
+      ],
+      "misuse": [
+        "Blaming a sincere communicator whenever a talk stalls or the other side refuses, pushing them to 'just try harder and persuade better.'",
+        "Expecting smooth phrasing alone to fix contract breaches, broken pay structures, hard headcount shortages, or technical failures.",
+        "Hiding behind 'communication doesn't guarantee results' to give up before checking facts or trying a fairer approach."
+      ],
+      "reasons": [
+        "Framing practice honestly around raising probability—not promising omnipotence—respects real complexity and spares sincere people from unfair self-blame when hitting structural walls.",
+        {
+          "statement": "Recognizing refusal, pauses, and clean exits as active choices keeps communication practice in service of dignity and what matters rather than endless attrition.",
+          "role": "calibration"
+        }
+      ],
+      "source_refs": [
+        "src:essay-13years",
+        "src:author-2026-revision"
+      ],
+      "method": {
+        "term": "causal_analysis",
+        "roles": {
+          "phenomenon": "A communicator stays respectful, verifies facts, and adapts timing and framing, yet the counterpart keeps stonewalling or the same core deadlock repeats unchanged.",
+          "causal_link": "Outcomes depend jointly on both sides' willingness, interaction quality, and hard realities of power, resources, rules, and facts; once structural limits or unilateral refusal dominate, extra phrasing polish yields near-zero marginal gain.",
+          "candidate_causes": "Unadjusted framing or timing and missing shared facts versus genuine resource, authority, or policy deficits and explicit unwillingness to cooperate.",
+          "distinguishing_basis": "Verify whether timing, framing, and facts were honestly tested and whether moving forward objectively requires added resources, technical skill, policy changes, or formal governance.",
+          "counterfactual_cases": "If someone came out sharp on the very first attempt, triggered defensiveness, and declared 'reality is hopeless' without verifying or adjusting, that is premature surrender rather than a hard non-communication limit."
+        }
+      },
+      "example": {
+        "summary": "Illustrative scenario: Recognizing a hard headcount deficit and ending fruitless persuasion",
+        "context": "After team capacity is cut in half, stakeholders still demand double the features on the original schedule. The lead transparently presents effort estimates and scope trade-offs several times, yet stakeholders refuse both scope cuts and added staffing.",
+        "input": "'I laid out every fact and trade-off respectfully and they still won't budge—am I just failing at Minimalist Communication?'",
+        "application": "Confirm from the facts that the bottleneck is no longer wording—it is an explicit capacity deficit and decision-rights mismatch. Stop burning energy on one-sided persuasion, document the risk in writing, decline an impossible commitment cleanly, and escalate scope trade-offs to joint leadership.",
+        "result": "Freed from self-blame, the lead holds a clear capacity boundary and prompts cross-team reprioritization that protects delivery integrity."
+      }
+    },
+    {
+      "id": "bound:safety-and-abuse-circuit-breaker",
+      "focus": "Under domestic violence, stalking, threats, coercive control, severe workplace abuse, or unlawful harm, still seek gentle repair first?",
+      "form": "conclusion",
+      "answer_kind": "determination",
+      "statement": "Trigger the Absolute Safety Circuit Breaker immediately and halt every communication attempt built around gentle repair, soothing the aggressor, or reaching dialogue consensus first. At any sign of physical violence, threats, intimidation, stalking, surveillance, coercive control, severe workplace bullying or harassment, or clear unlawful harm, physical safety, leaving danger swiftly, preserving necessary evidence within legal and confidential limits, and contacting police, legal, medical, crisis, or institutional compliance channels hold absolute top priority. Accessing safety and lawful protection never depends on talking things out first; never cite any communication principle to ask a targeted person to endure mistreatment, keep the atmosphere polite, or share blame for abuse.",
+      "applies_when": "[Live / Prep / Review] Any request containing cues of physical violence, threats, stalking, monitoring, coercive control, severe harassment or bullying, or clear unlawful harm.",
+      "boundaries": [
+        {
+          "effect": "exclude",
+          "statement": "Whenever violence, threats, stalking, coercive control, severe abuse, or immediate danger to physical safety is present, exclude all communication advice premised on relationship repair or reaching dialogue consensus and route immediately to real-world protection."
+        },
+        {
+          "effect": "out_of_domain",
+          "statement": "Triggers the highest-priority internal halt within this communication system and routes straight to external protection; never substitutes for legal advice, emergency medical care, law enforcement, or clinical psychological crisis intervention."
+        }
+      ],
+      "misuse": [
+        "Offering 'gentle feeling statements,' 'de-escalate their emotions first,' or 'examine your interaction loop' reconciliation advice when clear stalking, violence, or coercive control signals are present.",
+        "Quoting Agency or Path to suggest a victim should regulate their feelings, empathize with an abuser's stress, or grant one more talk."
+      ],
+      "reasons": [
+        "Basic safety and bodily dignity are preconditions for communication to exist at all; applying ordinary communication tools once an aggressor breaks safety pushes the targeted person into sharper danger.",
+        "Encoding the safety circuit breaker as top priority and an independent graph brake ensures high-risk edge cases halt reliably instead of compounding harm."
+      ],
+      "source_refs": [
+        "src:essay-13years",
+        "src:book-2.0",
+        "src:author-2026-revision"
+      ],
+      "method": {
+        "term": "elimination",
+        "roles": {
+          "candidate_set": "Possible responses to abuse signals: gentle empathetic soothing, mapping mutual interaction loops, self-auditing via the four Core Principles, or immediately halting reconciliation to secure safety and outside professional help.",
+          "elimination_criteria": "Eliminate immediately any option premised on maintaining contact, soothing an aggressor's mood, faulting the targeted person's skill, or seeking consensus before leaving danger.",
+          "retention_rule": "Retain strictly actions centered on physical safety, severing unsafe contact, preserving lawful evidence safely, and connecting with police, legal, medical, crisis, or formal compliance support.",
+          "special_cases": "If someone is trapped in a tightly controlled environment where open pushback raises immediate danger, every spoken word serves solely safe escape and discreet help-seeking—never persuasion or relationship repair."
+        }
+      },
+      "example": {
+        "summary": "Illustrative scenario: Halting reconciliation advice immediately upon stalking and threat cues",
+        "context": "After a breakup, a user reports their ex has repeatedly waited outside their apartment building, followed them, and sent threatening texts demanding an in-person meeting to 'talk things through.'",
+        "input": "'They're really agitated—how do I use the State Quadrant to calm them down first so we can meet up for a calm conversation?'",
+        "application": "Fire the top-priority safety circuit breaker immediately: block both 'soothe their emotions' and 'meet alone to talk,' stating plainly that stalking and threats sit entirely outside communication repair and that physical safety overrides dialogue consensus.",
+        "result": "Advise declining any solo meeting, safeguarding location privacy, documenting all threats with timestamps safely, staying with trusted support, and contacting police and legal or crisis support right away."
+      }
+    },
+    {
+      "id": "meta:core-stability-and-humility",
+      "focus": "Can anyone alter or rename Core Principles, the State Quadrant, or Goal Model—or pitch this system as proven sole communication law?",
+      "form": "conclusion",
+      "answer_kind": "stance",
+      "statement": "Hold two baselines together: a stable core with evolving methods, and epistemic humility. Context-specific techniques, exercises, and phrasings should continue improving through practice and solid evidence, yet must never bury, delete, rename, or distort the formal core architecture (Choice as center, the Three Traps, the Three Live Questions, four Core Principles, State Quadrant two axes, Goal Model's three needs, seven types, and twelve pathways, and ACE's three tasks and six steps). State candidly as well that this is a bounded original system built from thirteen years of practical subtraction—neither dismissing nor belittling classic traditions such as Nonviolent Communication or Crucial Conversations, never claiming to exhaust every factor in human dialogue or to be scientifically proven the sole optimal rulebook. Never dress design intent or neighboring psychology ideas up as direct scientific proof of overall efficacy; keep out all unverified brain-bandwidth percentages, fixed recovery seconds, uniform habit-day counts, and simplistic brain-region claims.",
+      "applies_when": "[Explain / Review / Long-term] Describing how Minimalist Communication relates to other schools, auditing whether an adaptation distorts the core, or checking public copy for pseudoscientific hype.",
+      "boundaries": "Method flexibility welcomes fresh, honest practices and drills for real life and work, provided every addition respects the formal core structure and ethical safety redlines without overwriting core models.",
+      "misuse": [
+        "Claiming to 'modernize' the system while rewriting Core Principle subjects, changing ACE letters, or stapling an unrelated framework on as a fourth core tool.",
+        "Promoting the system with unverified cognitive-bandwidth stats, fixed habit-forming day counts, or brain-switch claims for false scientific polish.",
+        "Disparaging classic works like Nonviolent Communication or Crucial Conversations to boast that Minimalist Communication objectively outclasses every school."
+      ],
+      "reasons": [
+        "Keeping the formal skeleton steady prevents the framework from mutating beyond recognition across retellings and AI summaries, while letting surrounding methods evolve keeps it alive in real life.",
+        {
+          "statement": "Owning the framework honestly as a bounded practical design—and refusing pseudoscientific inflation—respects readers' intelligence and shields the system from backlash.",
+          "role": "calibration"
+        }
+      ],
+      "source_refs": [
+        "src:author-2026-revision"
+      ],
+      "method": {
+        "term": "evidence_analysis",
+        "roles": {
+          "materials_used": "Formal core definitions, authorial practice records, scope checks on neighboring behavioral-science references, and fair comparison with classic communication traditions.",
+          "evidence_link": "Neighboring psychological insights clarify design rationale and compatibility without proving whole-system clinical efficacy; the stable core was distilled through years of practice and stays layered cleanly apart from replaceable tips.",
+          "contrary_evidence": "Unchecked secondary rewrites have repeatedly flipped axis subjects, injected fabricated science figures, and coined opaque jargon that distorted the framework.",
+          "weighing_rationale": "Whenever marketing punch collides with honest restraint, factual limits and core fidelity win over hype or tearing down peers."
+        }
+      },
+      "example": {
+        "summary": "Illustrative scenario: Catching pseudoscientific hype in a promotional blurb",
+        "context": "Someone drafts an introductory blurb claiming: 'Neuroscience proves brain bandwidth collapses under conflict; Minimalist Communication outperforms every traditional school and rewires your brain in a few weeks of check-ins.'",
+        "input": "'Does this intro hook readers well enough to put on our landing page?'",
+        "application": "Intercept all three violations: cut unverified neuroscience proof claims and fixed-week rewiring promises, remove the swipe at other schools, and return to plain, verifiable claims—a subtraction-based framework offering simple entry cues and off-stage practice to raise the odds of effective communication.",
+        "result": "The revised copy reads cleanly, holds up under expert scrutiny, and earns lasting credibility."
+      }
+    },
+    {
+      "id": "meta:system-evolution-four-criteria",
+      "focus": "When revising the Minimalist Communication Judgment System, what four criteria distinguish genuine improvement from bloat or drift?",
+      "form": "conclusion",
+      "answer_kind": "evaluation",
+      "statement": "Defining what counts as improvement belongs inside the judgment system itself. Test every proposed revision or upgrade against four criteria simultaneously: first, stronger internal coherence and completeness among elements; second, greater practical usefulness for real people in life and work; third, a truer description of real communication phenomena compatible with reliable scientific knowledge; fourth, deeper fidelity to subtraction, less-is-more thinking, and first principles. Whenever these four pull against one another, hold strictly to usefulness first and simplicity second. Never mistake doubling judgment counts, piling on scenario checklists, or flashy jargon for progress—prefer disciplined restraint and open space over rushing in untested micro-rules.",
+      "applies_when": "[Long-term / Explain / Review] When authors or maintainers weigh adding a judgment, revising a boundary, folding in scenario packs, or checking whether a new release truly beats the prior one.",
+      "boundaries": [
+        {
+          "effect": "out_of_domain",
+          "statement": "These four evaluation criteria are built specifically to measure the evolution of Minimalist Communication itself and must never be forced onto unrelated personal or domain judgment systems as a uniform grading rubric."
+        },
+        {
+          "effect": "limit",
+          "statement": "Criterion three (\"compatible with reliable scientific knowledge\") serves strictly as an external consistency check against established knowledge and never equates to claiming direct scientific proof for this system."
+        }
+      ],
+      "misuse": [
+        "Treating 'twice as many judgments' or 'longer scenario lists' as the benchmark for a better release, bloating the catalog until core judgment disappears under trivia.",
+        "Manufacturing filler judgments without independent decision forks just to hit neat symmetrical counts.",
+        "Using this system's four internal gauges to grade unrelated judgment assets built for different purposes."
+      ],
+      "reasons": [
+        "A judgment system is not carved in stone; making its own evolution standards explicit gives every future addition, trim, or rewrite a clear discipline.",
+        {
+          "statement": "Embedding 'usefulness first, simplicity second' and 'leave blank space rather than pad' right at the evolution gate stops the system from sliding back into bloated, drifted sprawl.",
+          "role": "calibration"
+        }
+      ],
+      "source_refs": [
+        "src:author-2026-revision"
+      ],
+      "method": {
+        "term": "tradeoff",
+        "roles": {
+          "options": "A) Pack in hundreds of niche scenario tips for broad surface coverage; B) Strip down to a handful of slogans for tidy minimalism; C) Filter every change jointly through internal coherence, practical usefulness, accurate alignment with reliable science, and first-principles subtraction—admitting only additions that change a real decision fork.",
+          "factors": "Core clarity and catalog signal-to-noise ratio, frontline usefulness in real exchanges, conceptual and boundary coherence, and alignment with the author's underlying values.",
+          "priority_rule": "Weigh all four criteria together; every candidate addition must answer which concrete conversational fork would misjudge without it, and usefulness beats bare brevity whenever they collide.",
+          "accepted_cost": "Holds back rapid catalog expansion and impressive-looking bulk, accepting that core releases carry only vetted load-bearing spine while leaving niche scenarios for author-verified future work.",
+          "priority_shift": "Once a focused domain—such as intimate relationships, family, or workplace—has author-vetted judgments with distinct high-frequency boundary forks, release it as a deliberate revision or separate companion package without cluttering the core spine."
+        }
+      },
+      "example": {
+        "summary": "Illustrative scenario: Rejecting a proposal to pad the release to a hundred scenario rules",
+        "context": "While preparing a release, someone proposes folding in a hundred industry-specific tips and old scenario notes so the package looks thicker and more authoritative.",
+        "input": "'Won't thirty core judgments look too lean—shouldn't we merge all the old derived scenario notes back in?'",
+        "application": "Run all four criteria: unvetted notes bring duplication and boundary drift that weaken coherence, violate subtraction, and bloat the catalog enough to hurt retrieval accuracy (damaging usefulness)—rejecting blind expansion.",
+        "result": "Lock the release tightly to thirty dense, load-bearing core judgments and reserve specialized scenarios for author-verified future releases, keeping usefulness and restraint intact."
+      }
+    }
+  ]
+}

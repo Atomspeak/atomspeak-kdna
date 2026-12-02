@@ -1,6 +1,6 @@
 # 安全、隐私与合规响应政策（SECURITY）
 
-本仓库（[`Atomspeak/atomspeak-kdna`](https://github.com/Atomspeak/atomspeak-kdna)）发布的是《极简沟通》开源 `.kdna` 判断资产、声明式单源与配套说明文档，不包含服务端运行程序或任何用户数据采集代码。
+本仓库（[`Atomspeak/atomspeak-kdna`](https://github.com/Atomspeak/atomspeak-kdna)）发布的是《极简沟通》公开 `.kdna` 判断资产、声明式单源与配套说明文档，不包含服务端运行程序或任何用户数据采集代码。
 
 为保障社区使用者的隐私安全、尊重原创知识产权并维护底层工具链可靠性，如你发现以下任意一类问题，请遵循本文件的负责任报告路径，**不要直接在公开 Issue 中披露未脱敏隐私或尚未修复的安全漏洞细节**。
 
@@ -19,7 +19,7 @@
 
 ### 2. 版权侵权、违反 `CC BY-NC-SA 4.0` 或恶意滥用
 
-本仓库《极简沟通》核心判断系统采用 **`CC BY-NC-SA 4.0`** 免费非商业开源，**著作权与独家商业版权归作者张零（Zhang Ling）独有**；同时，本资产在底层边界与反误用条款中明确禁止用作操控话术生成器或在暴力/胁迫情境下劝和忍让。
+本仓库《极简沟通》核心判断系统采用 **`CC BY-NC-SA 4.0`** 免费非商业署名共享许可公开发布，**著作权与独家商业版权归作者张零（Zhang Ling）独有**；同时，本资产在底层边界与反误用条款中明确禁止用作操控话术生成器或在暴力/胁迫情境下劝和忍让。
 
 如果你发现以下情形，欢迎向我们通报：
 - 未经作者书面授权的商业使用（例如将本 `.kdna` 资产、单源或改编版打包进付费课程、商业培训教材、付费咨询产品或商业 SaaS / 付费 AI 应用中售卖或内置）；
@@ -50,8 +50,8 @@ shasum -a 256 -c SHA256SUMS   # macOS
 sha256sum -c SHA256SUMS       # Linux
 
 # 2. 使用官方 CLI 核验中英双语容器完整性与图语义状态
-npx -y @aikdna/kdna-cli@0.47.0 validate minimalist-communication-system-1.0.1.zh-CN.kdna --system --format human
-npx -y @aikdna/kdna-cli@0.47.0 validate minimalist-communication-system-1.0.1.en.kdna --system --format human
+npx -y @aikdna/kdna-cli@0.47.0 validate minimalist-communication-system-1.0.2.zh-CN.kdna --system --format human
+npx -y @aikdna/kdna-cli@0.47.0 validate minimalist-communication-system-1.0.2.en.kdna --system --format human
 ```
 
 若校验和不匹配或容器报出格式/完整性异常，请立即停止使用并重新从本官方仓库获取原件。

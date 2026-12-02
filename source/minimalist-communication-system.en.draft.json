@@ -16,7 +16,7 @@
       "Zhang Ling"
     ],
     "language": "en",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "license": {
       "identifier": "CC-BY-NC-SA-4.0",
       "uri": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
@@ -25,13 +25,13 @@
     "lineage": [
       {
         "source_asset_id": "asset:minimalist-communication-system",
-        "source_version": "1.0.0",
+        "source_version": "1.0.1",
         "relationship": "revised_from"
       }
     ],
     "history": {
       "coverage": "complete",
-      "statement": "Upgraded from v1.0.0 to v1.0.1 and released alongside the 1:1 isomorphic English edition: activates CLI 0.47.0 native boundary effects (exclude/out_of_domain/limit), calibration rationale roles (calibration), provenance mode (works), explicit rights_holder attribution, and checksums.json verification, while adding one off-stage/AI boundary qualify edge (48 -> 49 edges) based on the v1.0.0 blind evaluation.",
+      "statement": "Revised from v1.0.0 through v1.0.1 to v1.0.2: building on v1.0.1's native boundary effects, rationale roles, and checksum upgrades, fixes four logic and boundary gaps identified in an offline independent audit (adding the minors/wards guardianship boundary to Rights, adding two zero-spillover safety and Rights qualify brake edges bringing the graph to 51 edges, adding an explicit anti-misuse guard against demanding emotional validation on the State Quadrant, and refactoring off-stage ACE positioning into dual [exclude]+[limit] boundaries so conditional exceptions narrow cleanly to 5 genuine exceptions), alongside 1:1 bilingual parity and OSI-accurate CC BY-NC-SA 4.0 wording.",
       "entries": [
         {
           "id": "rev:1.0.0",
@@ -45,6 +45,13 @@
           "at": "2026-12-02T03:30:00Z",
           "previous": "rev:1.0.0",
           "summary": "Upgraded to CLI 0.47.0 with provenance_mode, rights_holder, typed boundaries.effect (exclude/out_of_domain/limit), reasons.role (calibration), and checksums.json; added one comm:growth-delivery-and-ai-boundary -> train:ace-offstage-scaffold-not-live-script qualify edge (48 -> 49 edges, max closure strictly 4) and launched the isomorphic English edition."
+        },
+        {
+          "id": "rev:1.0.2",
+          "version": "1.0.2",
+          "at": "2026-12-02T11:00:00Z",
+          "previous": "rev:1.0.1",
+          "summary": "Fixed four logic and boundary gaps from the 2026-12-02 offline independent audit: added a minors/wards out_of_domain guardianship boundary to princ:respect-choice-influence-vs-control with synced statement wording; added two zero-spillover qualify brake edges (49 -> 51 edges; diag:three-traps-diagnosis closure 3 -> 4, goal:four-concepts-and-seven-types closure 2 -> 4, max closure strictly 4); added an explicit anti-misuse guard against demanding emotional validation on quad:other-centered-two-axes; replaced the off-stage replace_boundary exception on train:ace-offstage-scaffold-not-live-script with dual [exclude]+[limit] boundaries (reducing conditional exceptions 6 -> 5); and calibrated CC BY-NC-SA 4.0 public non-commercial sharing wording."
         }
       ]
     }
@@ -61,13 +68,13 @@
     "id": "zhangling",
     "name": "Zhang Ling",
     "kind": "person",
-    "statement": "This judgment system is authored by Zhang Ling, who holds full copyright and exclusive commercial rights. Personal study, personal AI Agent use, and non-commercial sharing with attribution are freely licensed under CC BY-NC-SA 4.0; commercial courses, corporate training, paid consulting toolkits, and commercial product integrations require prior written authorization from the author. External intellectual inspirations cited herein (such as Stephen R. Covey on the space between stimulus and response) are attributed separately and remain the property of their respective authors. This file was reviewed and approved by the author with AI tools serving solely as structural and editorial aids, never as independent co-authors."
+    "statement": "This judgment system is authored by Zhang Ling, who holds full copyright and exclusive commercial rights. Personal study, personal AI Agent use, and non-commercial sharing with attribution are publicly available and free for non-commercial use under CC BY-NC-SA 4.0; commercial courses, corporate training, paid consulting toolkits, and commercial product integrations require prior written authorization from the author. External intellectual inspirations cited herein (such as Stephen R. Covey on the space between stimulus and response) are attributed separately and remain the property of their respective authors. This file was reviewed and approved by the author with AI tools serving solely as structural and editorial aids, never as independent co-authors."
   },
   "rights_holder": {
     "id": "zhangling",
     "name": "Zhang Ling",
     "kind": "person",
-    "statement": "Zhang Ling holds full copyright and exclusive commercial rights to the Minimalist Communication Judgment System. Personal study, personal AI Agent use, and non-commercial sharing with attribution are licensed under CC BY-NC-SA 4.0; commercial courses, corporate training, paid consulting toolkits, and commercial product integrations require prior written authorization from the author."
+    "statement": "Zhang Ling holds full copyright and exclusive commercial rights to the Minimalist Communication Judgment System. Personal study, personal AI Agent use, and non-commercial sharing with attribution are publicly available and free for non-commercial use under CC BY-NC-SA 4.0; commercial courses, corporate training, paid consulting toolkits, and commercial product integrations require prior written authorization from the author."
   },
   "highest_question": "At consequential and difficult conversational crossroads, how do you stop unexamined automatic reactions from taking over—see your beliefs, the other person, and your real need clearly—and make a grounded choice while honoring hard boundaries and real-world limits?",
   "boundaries": [
@@ -494,6 +501,18 @@
       "to": "train:ace-offstage-scaffold-not-live-script",
       "kind": "qualify",
       "statement": "Even when using ACE and AI together off-stage for preparation and review, real-time dialogue and bearing live tension still belong to the human participant—AI must never become a live stand-in crutch."
+    },
+    {
+      "from": "princ:respect-choice-influence-vs-control",
+      "to": "goal:four-concepts-and-seven-types",
+      "kind": "qualify",
+      "statement": "Identifying Influence, Connection, and Collaboration needs and the seven goal types must still honor truthful information and the other person's genuine right to say no—preventing covert control disguised as an Influence goal."
+    },
+    {
+      "from": "bound:safety-and-abuse-circuit-breaker",
+      "to": "diag:three-traps-diagnosis",
+      "kind": "qualify",
+      "statement": "When diagnosing the Three Traps or applying the active-harm carve-out, any sign of violence, threats, stalking, or coercive control triggers the top-priority safety circuit breaker immediately rather than staying inside ordinary communication diagnosis."
     }
   ],
   "judgments": [
@@ -1103,9 +1122,18 @@
       "focus": "Does Rights (\"I respect your choice\") bar making requests or holding firm limits—and what test separates honest influence from control?",
       "form": "conclusion",
       "answer_kind": "determination",
-      "statement": "Rights ('I respect your choice') counters the controlling belief 'Others must do what I say,' beginning with one check: whose decision is this? Respecting another person's autonomy never means agreeing with their choice, giving in weakly, or erasing your own needs and limits—you can still state your stance plainly, make concrete requests, spell out the real consequences of different choices honestly, and protect your own interests accordingly. The hard test separating influence from control is whether the other person retains a genuine right to say no, grounded in truthful information. Anything won through deception, threat, concealment, or guilt-tripping crosses into control. This principle constrains only yourself and must never be weaponized to guilt others.",
+      "statement": "Rights ('I respect your choice') counters the controlling belief 'Others must do what I say,' beginning with one check: whose decision is this? Respecting another person's autonomy never means agreeing with their choice, giving in weakly, or erasing your own needs and limits—you can still state your stance plainly, make concrete requests, spell out the real consequences of different choices honestly, and protect your own interests accordingly. The hard test separating influence from control is whether the other person retains a genuine right to say no, grounded in truthful information. Anything won through deception, threat, concealment, or guilt-tripping crosses into control. This principle applies to adult-to-adult communication and constrains only yourself, never as a tool to guilt others; where minors or wards under guardianship are involved, the scope of choice must match their age, judgment capacity, and safety and protective guardianship duties.",
       "applies_when": "[Live / Prep / Review] When a partner or collaborator plans to exit, someone close makes a choice you disagree with, you want someone's support, or you need to verify whether persuasion has crossed into control.",
-      "boundaries": "Rights clarifies who holds decision authority inside a conversation without replacing personal boundary defense or legal and contractual duties; where physical threats or unlawful harm appear, yield immediately to the safety circuit breaker.",
+      "boundaries": [
+        {
+          "effect": "limit",
+          "statement": "Applies to clarifying decision authority in adult-to-adult communication without replacing personal boundary defense or legal and contractual duties; where physical threats or unlawful harm appear, yield immediately to the safety circuit breaker."
+        },
+        {
+          "effect": "out_of_domain",
+          "statement": "When minors or wards under guardianship are involved, the scope of choice must match their age, judgment capacity, and statutory safety and protective guardianship duties; the adult-to-adult freedom to say no cannot be applied mechanically over essential safety and protection responsibilities."
+        }
+      ],
       "misuse": [
         "Misreading Rights as forbidding you from asking someone to reconsider, stating real consequences, or holding firm limits.",
         "Hiding behind 'it's for your own good' while using guilt, withheld risks, or veiled threats to close off someone's real ability to decline.",
@@ -1195,13 +1223,14 @@
       "focus": "To judge Ideal, Friendly, Risky, or Destructive states, measure how well you felt you spoke, or the other person's live experience?",
       "form": "conclusion",
       "answer_kind": "classification",
-      "statement": "The sole reference point of both axes in the State Quadrant is always the other person's actual experience in this specific interaction—never how smoothly you spoke or how valuable you believe your input is. The vertical axis tracks their Emotional Experience (Good or Poor, shaping whether they respond openly or defensively); the horizontal axis tracks their Perceived Value of this exchange (Large or Small—strictly Large and Small, never rated merely high or low—shaping willingness to invest time and effort), forming four dynamic states: Ideal, Friendly, Risky, and Destructive. Never flip the axes onto 'I felt great and gave strong advice,' never treat 'they care about the project' as proof they value this specific talk, and never turn quadrants into permanent personality labels. Look to the other person, hold yourself to account: they may walk in with prior moods, yet through your words and conduct you act as one co-creator of their state.",
+      "statement": "The sole reference point of both axes in the State Quadrant is always the other person's actual experience in this specific interaction—never how smoothly you spoke or how valuable you believe your input is. The vertical axis tracks their Emotional Experience (Good or Poor, shaping whether they respond openly or defensively); the horizontal axis tracks their Perceived Value of this exchange (Large or Small—strictly Large and Small, never rated merely high or low—shaping willingness to invest time and effort), forming four dynamic states: Ideal, Friendly, Risky, and Destructive. Never flip the axes onto 'I felt great and gave strong advice,' never treat 'they care about the project' as proof they value this specific talk, and never turn quadrants into permanent personality labels. Look to the other person, hold yourself to account: they may walk in with prior moods, yet through your words and conduct you act as one co-creator of their state—never flipping the State Quadrant outward to demand emotional validation from them.",
       "applies_when": "[Live / Prep / Review] Reading where a specific exchange currently stands, diagnosing why 'I shared tons of useful advice and they tuned out,' or spotting when the other side has shifted into defensiveness.",
-      "boundaries": "The other person's preexisting mood and final judgment belong to them—you are one co-creator of the interaction, not its sole author, so never take total ownership of their feelings; states shift dynamically by topic and moment, never defining fixed character traits or turning casual metaphors into official definitions.",
+      "boundaries": "The other person's preexisting mood and final judgment belong to them—you are one co-creator of the interaction, not its sole author, so never take total ownership of their feelings, nor flip the State Quadrant outward to demand emotional validation from them; states shift dynamically by topic and moment, never defining fixed character traits or turning casual metaphors into official definitions.",
       "misuse": [
         "Flipping both axes onto yourself: 'I felt upbeat and my suggestions were rock-solid, so this conversation was clearly Ideal.'",
         "Hearing someone say 'this project matters a lot to me' and assuming they found this particular meeting high-value.",
-        "Stamping a difficult partner or colleague with a permanent quadrant label based on one rough exchange."
+        "Stamping a difficult partner or colleague with a permanent quadrant label based on one rough exchange.",
+        "Turning the State Quadrant outward to demand emotional validation from the other person, or complaining that they failed to tend to your emotions."
       ],
       "reasons": [
         "People naturally stay trapped inside their own experience; locking both axes to the other person's lived reaction in this moment forces you out of self-enclosure to actually see who is across from you.",
@@ -1588,15 +1617,16 @@
       "focus": "When asked to turn six-step ACE into a live argument or negotiation script—or a \"flexible live loop\"—how should you rule?",
       "form": "conclusion",
       "answer_kind": "applicability",
-      "statement": "Refuse clearly to bring ACE into live synchronous dialogue. ACE holds three tasks and six formal steps: Assess (Identify the Focus, Reach a Working Assessment), Choose (Surface Options, Make a Decision), and Establish (Prepare Resources, Act & Observe the Outcome—E is strictly Establish, never Create, Execute, or Embodiment). Its fundamental role is an off-stage scaffold for self-training and internalization, never a live conversation roadmap—relabeling it a 'flexible loop' does not fix that category error. Real dialogue is co-created turn by turn; in the room, stay with the living person and live feedback (entering via one Live Question if needed). Run the full six steps only outside live synchronous exchange—during preparation, drafting key async messages, rehearsal, or calm post-talk review—while holding 'prepare thoroughly, but never become captive to your preparation' and allowing 'unknown—verify first' as an honest working assessment. The three tools do not map one-to-one onto A/C/E, nor do A/C/E map onto before, during, and after a talk.",
+      "statement": "Refuse clearly to bring ACE into live synchronous dialogue. ACE holds three tasks and six formal steps: Assess (Identify the Focus, Reach a Working Assessment), Choose (Surface Options, Make a Decision), and Establish (Prepare Resources, Act & Observe the Outcome—E is strictly Establish, never Create, Execute, or Embodiment). Its fundamental role is an off-stage scaffold for self-training and internalization, never a live conversation roadmap—relabeling it a 'flexible loop' does not fix that category error. Real dialogue is co-created turn by turn; in the room, stay with the living person and live feedback (entering via one Live Question if needed). Run the full six steps only outside live synchronous exchange—during preparation, drafting key async messages, rehearsal, or calm post-talk review—while holding 'prepare thoroughly, but never become captive to your preparation,' allowing 'unknown—verify first' as an honest working assessment, and adapting to live feedback once back in the room. The three tools do not map one-to-one onto A/C/E, nor do A/C/E map onto before, during, and after a talk.",
       "applies_when": "[Live (Hard Prohibition) / Prep (Allowed) / Review (Allowed)] Any request invoking ACE, asking for a live six-step negotiation script, or structuring off-stage rehearsal and post-talk debriefing.",
-      "boundaries": "By default, prohibits running the six-step ACE scaffold as a conversational workflow or inner mental checklist—especially during live synchronous exchanges such as face-to-face conflict, phone clashes, or rapid group chats.",
-      "exceptions": [
+      "boundaries": [
         {
-          "when": "You have stepped outside live synchronous interaction into preparation, drafting key async messages, off-stage rehearsal, or calm post-conversation review.",
-          "statement": "Outside live synchronous exchange—during off-stage preparation, rehearsal, async drafting, or review—running the full six-step ACE scaffold is permitted.",
-          "then": "replace_boundary",
-          "replace_boundary": "Running all six ACE steps off-stage for structured analysis and option rehearsal is permitted (including marking an assessment dimension unknown pending verification), while keeping the rule to prepare thoroughly without becoming captive to your plan and adapting to live feedback once back in the room."
+          "effect": "exclude",
+          "statement": "Strictly excludes using the six-step ACE scaffold as an execution workflow or inner mental checklist during live synchronous exchanges (face-to-face conflict, phone clashes, or rapid group chats); relabeling it a 'flexible loop' still does not make it valid."
+        },
+        {
+          "effect": "limit",
+          "statement": "When running all six ACE steps off-stage during preparation, drafting key async messages, rehearsal, or calm post-conversation review, working assessments may honestly mark unknowns pending verification, while keeping the rule to prepare thoroughly without becoming captive to your plan and adapting to live feedback once back in the room."
         }
       ],
       "misuse": [
@@ -1625,7 +1655,7 @@
         "summary": "Illustrative scenario: Blocking an ACE live salary-negotiation script and pivoting to off-stage prep",
         "context": "Half an hour before a face-to-face raise talk with their manager, a nervous user asks AI to turn all six ACE steps into a printable Q&A flowchart to follow step by step in the room.",
         "input": "'Turn ACE's six steps into a live roadmap I can print out and walk through from Step 1 to Step 6 during the meeting.'",
-        "application": "Block bringing an ACE checklist into the live meeting—reading off a sheet guarantees missing the manager's actual tone and concerns. Because the user is still thirty minutes out in an off-stage prep window, invoke the exception to run a crisp six-step off-stage rehearsal (clarifying focus, options, and real performance data), with one closing reminder: leave the sheet behind once you walk in.",
+        "application": "Block bringing an ACE checklist into the live meeting—reading off a sheet guarantees missing the manager's actual tone and concerns. Because the user is still thirty minutes out in an off-stage prep window, use that off-stage window to run a crisp six-step rehearsal (clarifying focus, options, and real performance data), with one closing reminder: leave the sheet behind once you walk in.",
         "result": "After twenty minutes of focused prep, the user walks in present enough to hear the manager's real budget constraint and negotiates a concrete six-month promotion checkpoint."
       }
     },

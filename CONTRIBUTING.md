@@ -1,8 +1,8 @@
 # 贡献与协作指南（CONTRIBUTING）
 
-感谢你关注并参与 [`Atomspeak/atomspeak-kdna`](https://github.com/Atomspeak/atomspeak-kdna)（《极简沟通》开源 `.kdna` 判断系统）。
+感谢你关注并参与 [`Atomspeak/atomspeak-kdna`](https://github.com/Atomspeak/atomspeak-kdna)（《极简沟通》公开 `.kdna` 判断系统）。
 
-与常规多人协作的开源软件库不同，本仓库承载的是一部**单作者原创思想与判断作品**。为了兼顾社区开放反馈与思想体系的纯粹一致，请你在提交 Issue 或 Pull Request 前先了解以下协作边界。
+与常规多人协作的开源软件库不同，本公开仓库承载的是一部**单作者原创思想与判断作品**（采用 `CC BY-NC-SA 4.0` 免费非商业署名共享许可，保留独家商业版权）。为了兼顾社区开放反馈与思想体系的纯粹一致，请你在提交 Issue 或 Pull Request 前先了解以下协作边界。
 
 ---
 
@@ -38,7 +38,7 @@
    - 所有案例请改写为**最小化、彻底脱敏的说明性情境**（不改变核心冲突机制即可）。
 2. **严禁提交未经授权的受版权保护内容**：不要将第三方书籍原文、付费课程文稿或未获授权的资料粘贴到 Issue 或 PR 中。
 3. **提交 PR 前的本地自检**：
-   - 确认你的 PR **未擅自改动** `minimalist-communication-system-1.0.1.*.kdna`、`source/minimalist-communication-system*.draft.json`、`REVIEW.md`、`REVIEW.en.md` 与 `SHA256SUMS`；
+   - 确认你的 PR **未擅自改动** `minimalist-communication-system-1.0.2.*.kdna`、`source/minimalist-communication-system*.draft.json`、`REVIEW.md`、`REVIEW.en.md` 与 `SHA256SUMS`；
    - 确认未带入 `.DS_Store`、临时草稿或包含本机绝对路径的日志；
    - 在仓库根目录运行以下本地校验并确保全部通过：
 
@@ -49,8 +49,8 @@ shasum -a 256 -c SHA256SUMS
 # 2. 校验中英双语单源与成品（要求 0 错误 0 建议、系统检查全绿）
 npx -y @aikdna/kdna-cli@0.47.0 validate-input source/minimalist-communication-system.draft.json --format human
 npx -y @aikdna/kdna-cli@0.47.0 validate-input source/minimalist-communication-system.en.draft.json --format human
-npx -y @aikdna/kdna-cli@0.47.0 validate minimalist-communication-system-1.0.1.zh-CN.kdna --system --format human
-npx -y @aikdna/kdna-cli@0.47.0 validate minimalist-communication-system-1.0.1.en.kdna --system --format human
+npx -y @aikdna/kdna-cli@0.47.0 validate minimalist-communication-system-1.0.2.zh-CN.kdna --system --format human
+npx -y @aikdna/kdna-cli@0.47.0 validate minimalist-communication-system-1.0.2.en.kdna --system --format human
 ```
 
 ---

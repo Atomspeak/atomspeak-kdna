@@ -2,15 +2,15 @@
 
 **简体中文** | [English](USAGE.en.md)
 
-《极简沟通判断系统》（`v1.0.1`，同步提供结构 1:1 同构的**简体中文版** `minimalist-communication-system-1.0.1.zh-CN.kdna` 与**英文版** `minimalist-communication-system-1.0.1.en.kdna`）面向两类使用者：**人类读者**（离线精读、建立高清心智骨架）与 **AI Agent / 开发者**（按任务精确选读、触发“油门—刹车”图闭包）。所有官方协议工具与本地读取路径均**永久免注册账号**、纯离线运行。
+《极简沟通判断系统》（`v1.0.2`，同步提供结构 1:1 同构的**简体中文版** `minimalist-communication-system-1.0.2.zh-CN.kdna` 与**英文版** `minimalist-communication-system-1.0.2.en.kdna`）面向两类使用者：**人类读者**（离线精读、建立高清心智骨架）与 **AI Agent / 开发者**（按任务精确选读、触发“油门—刹车”图闭包）。所有官方协议工具与本地读取路径均**永久免注册账号**、纯离线运行。
 
-> **`v1.0.1` 制品校验坐标（基于 `@aikdna/kdna-cli@0.47.0` 实测）**：
-> - 官方仓库：[https://github.com/Atomspeak/atomspeak-kdna](https://github.com/Atomspeak/atomspeak-kdna)
+> **`v1.0.2` 制品校验坐标（基于 `@aikdna/kdna-cli@0.47.0` 实测）**：
+> - 官方公开 GitHub 仓库：[https://github.com/Atomspeak/atomspeak-kdna](https://github.com/Atomspeak/atomspeak-kdna)
 > - 官方双语主页：[https://atomspeak.github.io/](https://atomspeak.github.io/)（英文页：[https://atomspeak.github.io/?lang=en](https://atomspeak.github.io/?lang=en)）
-> - **中文原件**：`minimalist-communication-system-1.0.1.zh-CN.kdna`（`3,308,464 B` / `3.16 MiB`，SHA-256 `863bc1a215435256753fa73fdbee6cd2e8ead1ef151a5d1e437cf0417547734c`）· 盲读目录 `7,788 B`（`7.61 KB`，占审阅稿 `4.36%`）· 单源修订稿 `source/minimalist-communication-system.draft.json`（`159,798 B`，SHA-256 `c38c0d06a8976f9176dec300816d77ad08703fdbf77496c9c5e9b05fd936dea0`）· 全文审阅稿 `REVIEW.md`（`178,436 B` / `885` 行）
-> - **英文原件**：`minimalist-communication-system-1.0.1.en.kdna`（`3,341,820 B` / `3.19 MiB`，SHA-256 `268c7a9ee5b13815238e0d8fc46134f09d7fe0ea9fd649edf8a670868673c520`）· 盲读目录 `7,474 B`（`7.30 KB`，占审阅稿 `3.99%`）· 单源修订稿 `source/minimalist-communication-system.en.draft.json`（`175,824 B`，SHA-256 `15d32d45b1775cd863c276c9ec342eadd546d6064cd216a2b9386d3dedd71720`）· 全文审阅稿 `REVIEW.en.md`（`187,113 B` / `885` 行）
+> - **中文原件**：`minimalist-communication-system-1.0.2.zh-CN.kdna`（`3,511,879 B` / `3.35 MiB`，SHA-256 `261ba83e39364bcb895aa532f28596f4ccc21965a3221a1010d00e87c714aa89`）· 盲读目录 `7,788 B`（`7.61 KB`，占审阅稿 `4.30%`）· 单源修订稿 `source/minimalist-communication-system.draft.json`（`162,216 B`，SHA-256 `33b0d9c353f3c163f4bfeaca1a9ef496e5f8a3473e8b527f1222fe893d8ea8ff`）· 全文审阅稿 `REVIEW.md`（`181,314 B` / `891` 行）
+> - **英文原件**：`minimalist-communication-system-1.0.2.en.kdna`（`3,546,149 B` / `3.38 MiB`，SHA-256 `436e314234dfc09148a3a03d648a77cdead3788c7c5ccc680f5c617ee7bcd683`）· 盲读目录 `7,474 B`（`7.30 KB`，占审阅稿 `3.93%`）· 单源修订稿 `source/minimalist-communication-system.en.draft.json`（`178,685 B`，SHA-256 `a99502fd01f721802d670c425e7b7a2d42f13380bd8439e6bba33c0f6608d7c4`）· 全文审阅稿 `REVIEW.en.md`（`190,344 B` / `892` 行）
 > - 校验清单：`SHA256SUMS`（覆盖中英双语 `.kdna` 与 `.draft.json` 共 4 个文件；macOS 运行 `shasum -a 256 -c SHA256SUMS`，Linux 运行 `sha256sum -c SHA256SUMS`）
-> - 工具链与兼容性：全部命令已使用 **`@aikdna/kdna-cli@0.47.0`**（绑定 `@aikdna/kdna-core@0.37.12` + `@aikdna/kdna-read@0.13.6`，合计解压 `7.21 MB`，较 `0.46.0` 减重 `21.6×`）在 Node.js `v22.22.3` 对双语 `v1.0.1` 原件实测通过；内置 `checksums.json`（`verified_document_2`），`min_loader_version: "0.37.11"` 完整零告警兼容 `KDNA Reader v0.3.4 build 30`。
+> - 工具链与兼容性：全部命令已使用 **`@aikdna/kdna-cli@0.47.0`**（绑定 `@aikdna/kdna-core@0.37.12` + `@aikdna/kdna-read@0.13.6`，合计解压 `7.21 MB`，较 `0.46.0` 减重 `21.6×`）在 Node.js `v22.22.3` 对双语 `v1.0.2` 原件实测通过；`51` 条关系边、`46` 项类型化边界、`5` 项条件例外、内置 `checksums.json`（`verified_document_2`），`min_loader_version: "0.37.11"` 完整零告警兼容 `KDNA Reader v0.3.4 build 30`。
 
 ---
 
@@ -30,17 +30,17 @@
 
 ### 方式 A：使用 KDNA Reader 桌面阅读器（macOS · Apple Silicon，推荐）
 
-**KDNA Reader** 是永久免费的本地只读桌面阅读器（当前版本 `v0.3.4 build 30`，Apple Silicon `arm64`，已获 Apple 公证；Windows 与移动端后续推出）。`v1.0.1` 双语制品保持 `min_loader_version: "0.37.11"` 并补齐 `rights_holder` 归属信息，在 `v0.3.4` 上打开均实现**零告警横幅呈现**：
+**KDNA Reader** 是永久免费的本地只读桌面阅读器（当前版本 `v0.3.4 build 30`，Apple Silicon `arm64`，已获 Apple 公证；Windows 与移动端后续推出）。`v1.0.2` 双语制品保持 `min_loader_version: "0.37.11"` 并补齐 `rights_holder` 归属信息，在 `v0.3.4` 上打开均实现**零告警横幅呈现**：
 
 1. **免登录下载安装**：
    - 官方主下载：[https://aikdna.com/zh/downloads](https://aikdna.com/zh/downloads)（英文页：[https://aikdna.com/en/downloads](https://aikdna.com/en/downloads)）
    - GitHub 公开镜像与 SHA-256 校验：[https://github.com/aikdna/kdna-reader-releases/releases/tag/v0.3.4-build30](https://github.com/aikdna/kdna-reader-releases/releases/tag/v0.3.4-build30)
 2. **免登录离线打开本资产**：
-   - 将仓库中的 `minimalist-communication-system-1.0.1.zh-CN.kdna`（或英文版 `minimalist-communication-system-1.0.1.en.kdna`）直接拖入 KDNA Reader 窗口，或在 macOS 终端运行：
+   - 将仓库中的 `minimalist-communication-system-1.0.2.zh-CN.kdna`（或英文版 `minimalist-communication-system-1.0.2.en.kdna`）直接拖入 KDNA Reader 窗口，或在 macOS 终端运行：
      ```bash
-     open -a "KDNA Reader" minimalist-communication-system-1.0.1.zh-CN.kdna
+     open -a "KDNA Reader" minimalist-communication-system-1.0.2.zh-CN.kdna
      # 英文版：
-     # open -a "KDNA Reader" minimalist-communication-system-1.0.1.en.kdna
+     # open -a "KDNA Reader" minimalist-communication-system-1.0.2.en.kdna
      ```
    - 所有文件内容与阅读记录均留在本地，无需登录账号（自愿登录免费 `KDNA ID` 仅用于开启多标签页并排对照）。
 3. **两种核心阅读视角**：
@@ -51,7 +51,7 @@
 
 ### 方式 B：Windows / Linux / 移动端或无桌面端读者
 
-直接阅读仓库根目录下的 [`REVIEW.md`](REVIEW.md)（中文）或 [`REVIEW.en.md`](REVIEW.en.md)（英文）——两份审阅稿均由官方 `@aikdna/kdna-cli@0.47.0` 从对应 `.kdna` 原件无截断导出，完整呈现 6 章分组标题、30 条判断、类型化边界、校准理由、条件例外、反误用警示与 49 条关联关系。
+直接阅读仓库根目录下的 [`REVIEW.md`](REVIEW.md)（中文）或 [`REVIEW.en.md`](REVIEW.en.md)（英文）——两份审阅稿均由官方 `@aikdna/kdna-cli@0.47.0` 从对应 `.kdna` 原件无截断导出，完整呈现 6 章分组标题、30 条判断、类型化边界、校准理由、条件例外、反误用警示与 51 条关联关系。
 
 ---
 
@@ -68,7 +68,7 @@
 
 ### 3.2 标准命令行操作（先验哈希，再两步闭合读取；以下命令均已实测）
 
-**硬纪律**：严禁直接解压 `.kdna` 当作 ZIP/原始文本硬塞进上下文，也不要用 `--mode whole_asset` 期待正文内联（`whole_asset` 只返回治理元数据与延迟句柄，不含判断正文）——请始终走官方 `catalog` → `exact_selection` 两步读取，确保强制闭包刹车自动送达。以下以中文版为例，将文件名替换为 `minimalist-communication-system-1.0.1.en.kdna` 即可操作英文版：
+**硬纪律**：严禁直接解压 `.kdna` 当作 ZIP/原始文本硬塞进上下文，也不要用 `--mode whole_asset` 期待正文内联（`whole_asset` 只返回治理元数据与延迟句柄，不含判断正文）——请始终走官方 `catalog` → `exact_selection` 两步读取，确保强制闭包刹车自动送达。以下以中文版为例，将文件名替换为 `minimalist-communication-system-1.0.2.en.kdna` 即可操作英文版：
 
 ```bash
 # 0. 获取仓库并核验双语 4 文件（两份 .kdna + 两份单源草案）SHA-256 完整性
@@ -81,19 +81,19 @@ shasum -a 256 -c SHA256SUMS        # macOS
 npx -y @aikdna/kdna-cli@0.47.0 doctor --format human
 
 # 2. 检查文件身份、契约坐标与内置 checksums（应显示 checksums: verified_document_2）
-npx -y @aikdna/kdna-cli@0.47.0 inspect minimalist-communication-system-1.0.1.zh-CN.kdna --format human
+npx -y @aikdna/kdna-cli@0.47.0 inspect minimalist-communication-system-1.0.2.zh-CN.kdna --format human
 
 # 3. 校验容器结构完整性与全图关系检查（0 环、0 冲突重叠）
-npx -y @aikdna/kdna-cli@0.47.0 validate minimalist-communication-system-1.0.1.zh-CN.kdna --system --format human
+npx -y @aikdna/kdna-cli@0.47.0 validate minimalist-communication-system-1.0.2.zh-CN.kdna --system --format human
 
 # 4. 第一步：先读 6 章盲读目录（仅返回 30 条议题 ID 与盲读问题，不污染上下文）
-npx -y @aikdna/kdna-cli@0.47.0 read minimalist-communication-system-1.0.1.zh-CN.kdna \
+npx -y @aikdna/kdna-cli@0.47.0 read minimalist-communication-system-1.0.2.zh-CN.kdna \
   --mode catalog --allow-read --format human
 
 # 5. 第二步：只挑选与当前任务直接相关的 1–5 条判断 ID
 #    CLI 0.47.0 默认 --format human 视图已完整输出选中条目与所有自动拉回闭包刹车节点的
 #    Scope / Boundaries / Exceptions / Misuse 与行内 Qualified by:，无需再加 --view raw。
-npx -y @aikdna/kdna-cli@0.47.0 read minimalist-communication-system-1.0.1.zh-CN.kdna \
+npx -y @aikdna/kdna-cli@0.47.0 read minimalist-communication-system-1.0.2.zh-CN.kdna \
   --mode exact_selection \
   --judgment-id diag:pseudo-choice-and-anti-script,quad:destructive-repair-priority-and-exception \
   --allow-read --format human
@@ -102,7 +102,7 @@ npx -y @aikdna/kdna-cli@0.47.0 read minimalist-communication-system-1.0.1.zh-CN.
 > **格式互斥与零选择规则**：
 > - 供 Agent 对话上下文或人类阅读，用 **`--format human`**；供程序化 JSON 管线解析（同样完整保留闭包约束与安全边界），用 **`--compact`** 取代 `--format human`；**严禁同时传递 `--compact` 与 `--format human`**（`CLI 0.47.0` 会直接返回 `KDNA_ARGUMENT_CONFLICT`）：
 >   ```bash
->   npx -y @aikdna/kdna-cli@0.47.0 read minimalist-communication-system-1.0.1.zh-CN.kdna \
+>   npx -y @aikdna/kdna-cli@0.47.0 read minimalist-communication-system-1.0.2.zh-CN.kdna \
 >     --mode exact_selection \
 >     --judgment-id quad:destructive-repair-priority-and-exception \
 >     --compact --allow-read
@@ -115,24 +115,24 @@ npx -y @aikdna/kdna-cli@0.47.0 read minimalist-communication-system-1.0.1.zh-CN.
 # 按章节 ID 精确读取整章（无需加 --mode catalog；6 个章节 ID 如下）：
 # sec:essence-and-choice | sec:traps-and-gap | sec:core-principles
 # sec:state-quadrant     | sec:goal-model    | sec:training-boundaries-meta
-npx -y @aikdna/kdna-cli@0.47.0 read minimalist-communication-system-1.0.1.zh-CN.kdna \
+npx -y @aikdna/kdna-cli@0.47.0 read minimalist-communication-system-1.0.2.zh-CN.kdna \
   --section sec:state-quadrant --allow-read --format human
 
 # 一次读取多份经显式授权的 .kdna 目录（零目录扫描；示例同时聚合本仓中英双语目录，实际可换为你的其他领域资产）
 npx -y @aikdna/kdna-cli@0.47.0 read \
-  --assets minimalist-communication-system-1.0.1.zh-CN.kdna,minimalist-communication-system-1.0.1.en.kdna \
+  --assets minimalist-communication-system-1.0.2.zh-CN.kdna,minimalist-communication-system-1.0.2.en.kdna \
   --mode catalog --allow-read --format human
 
 # 查询任意 CLI 诊断或错误码含义与处置建议
 npx -y @aikdna/kdna-cli@0.47.0 explain LOADER_VERSION_UNSUPPORTED --format human
 
 # 重新导出 6 章单页审阅稿（与仓库内 REVIEW.md / REVIEW.en.md 逐字节一致；--output 绝不覆盖已有文件）
-npx -y @aikdna/kdna-cli@0.47.0 review minimalist-communication-system-1.0.1.zh-CN.kdna \
+npx -y @aikdna/kdna-cli@0.47.0 review minimalist-communication-system-1.0.2.zh-CN.kdna \
   --allow-read --format human --output local-review.md
 
 # 后续新版本发布或自建衍生版后，切换前先做语义差异与受影响下游判断审计
 npx -y @aikdna/kdna-cli@0.47.0 diff \
-  minimalist-communication-system-1.0.1.zh-CN.kdna \
+  minimalist-communication-system-1.0.2.zh-CN.kdna \
   /path/to/next-release.zh-CN.kdna \
   --format human
 ```
@@ -147,7 +147,7 @@ npx -y @aikdna/kdna-cli@0.47.0 diff \
 
 ```text
 请先参考 https://aikdna.com/use.md，使用本地命令行工具 npx -y @aikdna/kdna-cli@0.47.0 读取我本机的《极简沟通判断系统》文件：
-<替换为你的文件路径>/minimalist-communication-system-1.0.1.zh-CN.kdna
+<替换为你的文件路径>/minimalist-communication-system-1.0.2.zh-CN.kdna
 
 严格按以下四步执行：
 1. 先运行 `read <文件> --mode catalog --allow-read --format human` 查看 6 章 30 条议题目录（严禁解压文件或使用 --mode whole_asset）；
@@ -164,7 +164,7 @@ npx -y @aikdna/kdna-cli@0.47.0 diff \
 网页对话 AI 无法运行本地 CLI 时，**不要**直接把二进制 `.kdna` 传给它硬拆。请将仓库内的 [`REVIEW.md`](REVIEW.md)（中文）或 [`REVIEW.en.md`](REVIEW.en.md)（英文）上传或粘贴给网页 AI，并附一句边界提示：
 
 ```text
-这是张零原创的《极简沟通判断系统》（v1.0.1）完整判断审阅稿。请只围绕我下面描述的沟通处境，先挑出最相关的 2–4 条判断及其配套刹车边界与条件例外，再帮我做台下准备或事后复盘：
+这是张零原创的《极简沟通判断系统》（v1.0.2）完整判断审阅稿。请只围绕我下面描述的沟通处境，先挑出最相关的 2–4 条判断及其配套刹车边界与条件例外，再帮我做台下准备或事后复盘：
 - 严格区分实时现场与台下训练，不要在实时对话场景把 ACE 步骤当脚本照搬；
 - 信息不足时直接标出未知并提出 1–3 个可核实的问题，不要替对方读心；
 - 如果我起草的文字本身已经清晰、直接、不攻击且留有余地，请直接原样放行并说明理由，不要强行改圆滑；
@@ -184,7 +184,7 @@ npx -y @aikdna/kdna-cli@0.47.0 diff \
         "-y",
         "@aikdna/kdna-mcp-server@0.8.5",
         "--asset",
-        "/absolute/path/to/minimalist-communication-system-1.0.1.zh-CN.kdna",
+        "/absolute/path/to/minimalist-communication-system-1.0.2.zh-CN.kdna",
         "--asset",
         "/absolute/path/to/second-authorized-asset.kdna",
         "--allow-read"
@@ -211,20 +211,20 @@ npx -y @aikdna/kdna-cli@0.47.0 validate-input my-custom-draft.json --format huma
 
 # 3. 原子编译到新文件（自动生成 checksums.json 与 0644 权限，绝不覆盖原文件）
 npx -y @aikdna/kdna-cli@0.47.0 create --draft my-custom-draft.json \
-  --output my-custom-comm-1.0.2.zh-CN.kdna --allow-create --format human
+  --output my-custom-comm-1.0.3.zh-CN.kdna --allow-create --format human
 
-# 4. 校验系统关系并对比与官方 v1.0.1 的语义差异
-npx -y @aikdna/kdna-cli@0.47.0 validate my-custom-comm-1.0.2.zh-CN.kdna --system --format human
+# 4. 校验系统关系并对比与官方 v1.0.2 的语义差异
+npx -y @aikdna/kdna-cli@0.47.0 validate my-custom-comm-1.0.3.zh-CN.kdna --system --format human
 npx -y @aikdna/kdna-cli@0.47.0 diff \
-  minimalist-communication-system-1.0.1.zh-CN.kdna \
-  my-custom-comm-1.0.2.zh-CN.kdna --format human
+  minimalist-communication-system-1.0.2.zh-CN.kdna \
+  my-custom-comm-1.0.3.zh-CN.kdna --format human
 ```
 
 若你基于本资产扩展了自己的私有个人笔记并希望纯本地加密留存（无需账号，零云端托管），可使用 `--password-prompt`（交互隐藏输入）或环境变量 `--password-env <VAR>`（切勿在命令行参数或聊天中写明文口令）：
 
 ```bash
-npx -y @aikdna/kdna-cli@0.47.0 protect my-custom-comm-1.0.2.zh-CN.kdna \
-  --output my-custom-comm-1.0.2.protected.kdna --password-prompt
+npx -y @aikdna/kdna-cli@0.47.0 protect my-custom-comm-1.0.3.zh-CN.kdna \
+  --output my-custom-comm-1.0.3.protected.kdna --password-prompt
 ```
 
 > **加密边界提醒**：`kdna protect` 仅对 `payload.kdnab` 正文执行离线 AEAD 加密，外层 `kdna.json` 元数据（`title`、`summary`、`creator`、`keywords`、`version`）保持明文以便阅读器识别文件，请勿把私密内容写入外层标题或简介；同时务必离线保留未加密源稿，丢失口令将无法恢复密文。

@@ -6,13 +6,13 @@
 
 ---
 
-## Introduction: Why Record Thirteen Years in an Open `.kdna` File
+## Introduction: Why Record Thirteen Years in a Public `.kdna` File
 
-Counting from 2013, when **Zhang Ling** committed full-time to the study and teaching of communication, to November 2026, when the core judgment system was open-sourced in `.kdna` format, *Minimalist Communication* has evolved across thirteen years.
+Counting from 2013, when **Zhang Ling** committed full-time to the study and teaching of communication, to November 2026, when the core judgment system was publicly released in `.kdna` format, *Minimalist Communication* has evolved across thirteen years.
 
 This framework was never a static blueprint drafted in a single sitting. It took shape through more than a decade of live workshops, book writing, real-world testing, and repeated willingness to overturn earlier drafts. In the era of AI Agents, smooth surface wording can be generated in seconds; what remains genuinely scarce is the judgment to read a tense crossroads clearly, hold one's boundaries, choose wisely, and accept the real consequences of that choice.
 
-Rather than leaving those foundational judgments locked inside heavy chapters or behind closed walls, Zhang Ling distilled the core stances, stage boundaries, conditional exceptions, and hard stop-lines into an open `.kdna` asset—readable offline by humans and loadable on demand by any personal AI Agent.
+Rather than leaving those foundational judgments locked inside heavy chapters or behind closed walls, Zhang Ling distilled the core stances, stage boundaries, conditional exceptions, and hard stop-lines into a public `.kdna` asset—readable offline by humans and loadable on demand by any personal AI Agent.
 
 ---
 
@@ -88,9 +88,9 @@ Repeated collisions made one insight unmistakable: **storing long essays and not
 
 ---
 
-## 5. November 2026: Full System Calibration and Open-Source Release
+## 5. November 2026: Full System Calibration and Public Release
 
-In October 2026, Zhang Ling published two long essays tracing the full decade-plus arc of *Minimalist Communication*. In **November 2026**, he conducted a rigorous line-by-line calibration against every prior draft, interview note, and misreading checklist, finalizing five authoritative rulings that govern the open `.kdna` release:
+In October 2026, Zhang Ling published two long essays tracing the full decade-plus arc of *Minimalist Communication*. In **November 2026**, he conducted a rigorous line-by-line calibration against every prior draft, interview note, and misreading checklist, finalizing five authoritative rulings that govern the public `.kdna` release:
 
 1. **Locking ACE strictly off-stage as "The Raft for Crossing"**  
    Reviewing earlier wording candidly, the author corrected past descriptions that made ACE sound like an "action engine to bring into live conversation." The settled rule is firm: **real conversation is co-created turn by turn and must never run through ACE's six steps live** (renaming it a "flexible loop" is still wrong). ACE belongs strictly to off-stage preparation, async drafting, rehearsal, and calm post-conversation review; live in the room, stay with the person in front of you, using the Three Live Questions only for single-point entry when needed.
@@ -103,7 +103,7 @@ In October 2026, Zhang Ling published two long essays tracing the full decade-pl
 5. **Establishing *Stable Core, Evolving Practice* and *Epistemic Humility***  
    The formal core architecture (Choice, Three Traps, Three Live Questions, four principles, two-axis State Quadrant, Goal Model's 3 needs / 7 types / 12 pathways, ACE's 3 tasks / 6 steps) remains stable while situational practices evolve with evidence—without ever burying the core. Equally, the system practices epistemic humility: honoring classic traditions (*Nonviolent Communication*, *Crucial Conversations*), holding **Usefulness First, Simplicity Second**, stripping away unverified brain-percentage or habit-day claims, and baking four self-evaluation criteria directly into the system itself.
 
-In the same month, Zhang Ling made a decisive openness commitment: setting aside earlier plans to keep the underlying judgment framework behind closed licensing, and releasing the full core system openly as `.kdna` (`v1.0.0` in Chinese on `2026-11-30`, followed by `v1.0.1` on `2026-12-02` upgrading native `CLI 0.47.0` primitives and introducing the 1:1 isomorphic English edition).
+In the same month, Zhang Ling made a decisive openness commitment: setting aside earlier plans to keep the underlying judgment framework behind closed licensing, and releasing the full core system publicly as `.kdna` (`v1.0.0` in Chinese on `2026-11-30`, followed on `2026-12-02` by bilingual `v1.0.1` on `CLI 0.47.0` and hardened `v1.0.2` with 51 typed edges, 5 true conditional exceptions, and full OSI license alignment).
 
 ---
 
@@ -117,7 +117,7 @@ In the same month, Zhang Ling made a decisive openness commitment: setting aside
 | **2020-04** | Published *Minimalist Communication* (`1.0`, China Textile & Apparel Press) | First complete printed presentation of the original framework |
 | **2025-03** | Published *Minimalist Communication 2.0* (Zhejiang Science & Technology Press; substantially rewritten from a blank draft) | Refined foundation from goals to **Needs** (3 needs, 7 types, 12 pathways); completed 8 quadrant pathways & ACE |
 | **2025–2026** | Deep human–AI collaboration; exploratory draft `3.0` → deliberate pause on draft `4.0` → return to first principles | Crystallized **The Three Traps**, **The Raft for Crossing**, **Choice** as center, and **The Three Live Questions**; repeated AI subject-flipping sparked `.kdna` |
-| **2026-11 / 12** | Completed full calibration, open-sourced `v1.0.0` (`zh-CN`), and released bilingual `v1.0.1` (`en` + `zh-CN` on `CLI 0.47.0`) | Locked off-stage ACE boundary, Value-First repair exception, two automatic reactions, *The Growing Self*, and epistemic humility into verifiable open `.kdna` assets |
+| **2026-11 / 12** | Completed full calibration, publicly released `v1.0.0` (`zh-CN`), and published bilingual `v1.0.1` / `v1.0.2` (`en` + `zh-CN` on `CLI 0.47.0`) | Locked off-stage ACE boundary, Value-First repair exception, two automatic reactions, *The Growing Self*, epistemic humility, and 51-edge audit hardening into verifiable public `.kdna` assets |
 
 ### Restraint in `v1.0.x` and Road Ahead
 
@@ -132,4 +132,4 @@ Specialized scenario extensions—such as intimate partnerships, intergeneration
 - **Sole Author**: **Zhang Ling (张零)**. All core judgments, stances, and boundaries in this repository and its `.kdna` assets are authored and approved by Zhang Ling; AI tools assisted solely with structural encoding and verification and are not co-authors.
 - **External Intellectual Attribution**: The concept of **"the space between stimulus and response"** is explicitly credited to **Stephen R. Covey**, whose original rights remain his own.
 - **Source Alignment**: References to *Minimalist Communication 2.0* follow the author's `2.0` manuscript and the November 2026 calibrated text.
-- **Open License & Exclusive Commercial Rights**: Licensed openly under **[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)**; **all copyright and exclusive commercial rights belong solely to Zhang Ling**. Personal study, personal AI Agent mounting, non-commercial research, and attributed non-commercial sharing are free; commercial courses, training, product embedding, or commercial redistribution require prior written authorization (`hi@aikdna.com`).
+- **Non-Commercial Public License & Exclusive Commercial Rights**: Publicly available under **[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)** for free non-commercial use (distinct from the OSI-approved `Apache-2.0` open-source KDNA protocol and CLI toolchain); **all copyright and exclusive commercial rights belong solely to Zhang Ling**. Personal study, personal AI Agent mounting, non-commercial research, and attributed non-commercial sharing are free; commercial courses, training, product embedding, or commercial redistribution require prior written authorization (`hi@aikdna.com`).

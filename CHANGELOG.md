@@ -4,6 +4,62 @@
 
 ---
 
+## [1.0.2] - 2026-12-02
+
+### 定位与发布亮点
+- **基于独立离线审计完成 4 项判断逻辑与图闭包加固 + OSI 许可口径全面校准**：在保持 6 章 30 条核心主干判断立场稳定的前提下，针对离线独立审计识别出的 4 处真实逻辑与边界缺口，在中文版（`minimalist-communication-system-1.0.2.zh-CN.kdna`）与英文版（`minimalist-communication-system-1.0.2.en.kdna`）上同步完成 **1:1 精确结构同构**修复并由 `@aikdna/kdna-cli@0.47.0` 重新编译发布；同步校准内容侧授权表述，明确区分 **底层 `Apache-2.0` 开源的 KDNA 协议与工具链** 与 **采用 `CC BY-NC-SA 4.0` 免费非商业公开共享（商业版权归张零独有）的《极简沟通》内容判断资产**。
+- **双代内核零告警兼容延续**：维持 `min_loader_version: "0.37.11"`、容器内置 `checksums.json`（`checksums: verified_document_2`）与 `semantics: verified_whole_graph`，双语制品均通过 `@aikdna/kdna-cli@0.47.0`（`Core 0.37.12`）与冻结版桌面阅读器 `KDNA Reader v0.3.4 (build 30)` 同源内核（`Core 0.37.11`）冷重开全绿验证。
+
+### 核心语义与图闭包修复（经真实 `kdna diff` 核验）
+1. **补齐权益原则未成年人与受监护对象边界（`princ:respect-choice-influence-vs-control`）**：将 `boundaries` 升级为原生双元素 `[limit, out_of_domain]`——首条 `limit` 明确限定于成年人之间沟通中的选择权归属，新增 `out_of_domain` 条款明确涉及未成年人或受监护对象时，选择权范围须与其年龄、判断能力及法定安全监护保护义务相配，不能机械套用成年人自由说「不」原则；同步修订主陈述尾句保持正反双写一致。
+2. **新增 2 条零外溢 `qualify` 刹车边（`49 → 51` 边，全图闭包严格保持 `≤ 4`）**：
+   - `+ [qualify] princ:respect-choice-influence-vs-control -> goal:four-concepts-and-seven-types`（辨认影响、连接、协作三需求与七类目标时同步拉回对方说「不」的真实余地与信息真实防线，闭包 `2 → 4`）；
+   - `+ [qualify] bound:safety-and-abuse-circuit-breaker -> diag:three-traps-diagnosis`（归因三大困局与适用即时伤害豁免时，遇暴力、威胁、跟踪或胁迫控制立即拉回最高优先级人身安全熔断，闭包 `3 → 4`）；
+   - 更新后关系网络为 **`51` 条类型化边**（`conflict` 5 / `qualify` 28 / `support` 4 / `complement` 14，平均度数 `3.40`，`30/30` 全连通，`0` `support` 环、`0` 冲突重叠，其余 28 节点闭包不变，传递闭包分布 `size 1: 7 / size 2: 4 / size 3: 3 / size 4: 16`）。
+3. **补防状态象限反向索取情绪价值误用（`quad:other-centered-two-axes`）**：为严格守住全图传递闭包 `≤ 4` 上限不增跨章边，在 `misuse` 新增第 4 条（“反手拿状态象限向对方索取情绪价值，或抱怨对方没有照顾好自己的情绪”），并同步校对主陈述与 `boundaries` 保持双写一致。
+4. **消除 ACE 台下支架概念极性倒挂（`train:ace-offstage-scaffold-not-live-script`）**：移除原将台下本职用途写成 `replace_boundary` 豁免的倒置例外块（全资产条件例外由 6 条收敛为 **5 条真正条件例外**：`1 waive` + `4 replace_boundary`），改写为原生双边界 `[0] exclude`（严禁将 ACE 六步骤用作实时同步对话执行步骤或内心运行流程，改称“灵活循环”仍不成立）+ `[1] limit`（台下准备、异步写稿、演练或冷静复盘展开六步时允许评估先认未知，仍须守住“全力准备但不依赖于准备”及回到现场后依实时反馈调整），并同步校对主陈述。
+5. **边界总数与谱系更新**：类型化边界升至 **`46` 项**（顶层 3 + 30 判断 43 = `9 exclude / 9 out_of_domain / 28 limit`），`60` 条理由保持 `25 calibration / 35 support`；`lineage` 升级为 `revised_from 1.0.1`，`history` 追加 `rev:1.0.2`；资产内归属声明同步校准为 `CC BY-NC-SA 4.0` 免费非商业公开共享。
+
+### 真实 `kdna diff` 摘要（`1.0.1 → 1.0.2`，`@aikdna/kdna-cli@0.47.0`）
+- **中文版总计**：`judgments: +0 -0 ~3 =27; conditions: +0 -1 ~0 =12; relations: +2 -0 ~0 =49; other declarations: +1 -0 ~0 =185`（`Digests differ: digests.A, digests.C, digests.E, ir_digest`）
+  - **清单与身份（`Manifest / identity: 10 changed`）**：版本升至 `1.0.2`、`lineage[0].source_version` 升至 `1.0.1`、`creator` / `rights_holder` 声明同步校准为 `CC BY-NC-SA 4.0` 免费非商业公开共享、更新 `history.statement`。
+  - **判断条目（`~3 changed, 27 unchanged`）**：精准修订 `princ:respect-choice-influence-vs-control`、`quad:other-centered-two-axes`、`train:ace-offstage-scaffold-not-live-script`（`15` 个受影响下游语义邻居已全量冷重开复核）。
+  - **条件（`Conditions: +0 -1 ~0, 12 unchanged`）**：移除原 `condition:train:ace-offstage-scaffold-not-live-script:exception:1`。
+  - **关系边（`Relations: +2 -0 ~0, 49 unchanged`）**：新增上述 2 条零外溢 `qualify` 刹车边。
+  - **其他声明（`Other declarations: +1 -0 ~0, 185 unchanged`）**：新增 `rev:1.0.2` 修订记录。
+- **英文版总计**：`judgments: +0 -0 ~3 =27; conditions: +0 -1 ~0 =12; relations: +2 -0 ~0 =49; other declarations: +1 -0 ~1 =184`（与中文版 1:1 精确同构，并同步清理 `train:ace-offstage-scaffold-not-live-script` 示例旧措辞）。
+
+### 双语制品与校验摘要（双代内核 `CLI 0.47.0 / Core 0.37.12` & `CLI 0.46.0 / Core 0.37.11` 冷重开实测）
+- **编译与协议坐标**：
+  - 工具链：`@aikdna/kdna-cli@0.47.0`（绑定 `@aikdna/kdna-core@0.37.12` / `@aikdna/kdna-read@0.13.6`）· 配套只读 MCP：`@aikdna/kdna-mcp-server@0.8.5`
+  - 协议元组：Container `0.6.0` · `kdna.core/0.8.2` · `kdna.payload.judgment 0.5.1` · `kdna.canonical-ir/0.6.1` · `kdna.read/0.7.0-candidate` · `kdna.read.model-view/0.2.0`
+  - 兼容与校验状态：`min_loader_version: "0.37.11"` · `checksums: verified_document_2` · `semantics: verified_whole_graph` · `interpretation: complete` · `System checks: clean`
+- **简体中文版（`zh-CN`）**：
+  - 制品文件：`minimalist-communication-system-1.0.2.zh-CN.kdna`（`3,511,879 B` / `3.35 MiB`）
+  - 容器整包 SHA-256（`A`）：`261ba83e39364bcb895aa532f28596f4ccc21965a3221a1010d00e87c714aa89`
+  - 内容树摘要（`C`）：`sha256:2b4d39715c4593ed7b2761ddf65073c5ebdab35f8e612644e0454f83b540f42c`
+  - 运行时条目摘要（`E`）：`sha256:a85dbf410c47c007adab0dff0045de033d07aecda09bfbfe54182b80df8bc65e`（`[matched]`）
+  - Canonical IR 摘要（`IR`）：`sha256:017c1f72e3123562ac6f4a52df5a6e3096a64a6eb9a2965f4c24326a91215720`
+  - 盲读目录体积（`read --mode catalog --allow-read --format human`）：`7,788 B`（`7.61 KB`，含 6 章分组标题，严格 `≤ 8,192 B`，占 `REVIEW.md` `4.30%`）
+  - 30× 全量冷重开按需选读：`30/30` 零误差命中，返回 `7,821 B – 20,713 B`（均 `15,505 B`，占 `REVIEW.md` `8.55%`），主例外 `5/5`，`58/58` 闭包关联块默认完整输出 `Scope`/`Boundaries`/`Misuse` 与 `5/5` 闭包 `Exceptions`，`23/30` 含行内 `Qualified by:`
+  - 单源草案：`source/minimalist-communication-system.draft.json`（`162,216 B`，SHA-256 `33b0d9c353f3c163f4bfeaca1a9ef496e5f8a3473e8b527f1222fe893d8ea8ff`，`validate-input` 0 错误 / 0 建议）
+  - 单页审阅稿：[`REVIEW.md`](./REVIEW.md)（`181,314 B` / `891` 行，SHA-256 `31752230eb236e83daa333af250a34c1ba91e83432bbb8ba305083605c93e9ca`，与 `kdna review` 输出逐字节一致）
+- **原生英文版（`en`）**：
+  - 制品文件：`minimalist-communication-system-1.0.2.en.kdna`（`3,546,149 B` / `3.38 MiB`）
+  - 容器整包 SHA-256（`A`）：`436e314234dfc09148a3a03d648a77cdead3788c7c5ccc680f5c617ee7bcd683`
+  - 内容树摘要（`C`）：`sha256:ac877722795445a7bbb14e389c506d19a06728810f1287776007050bc275df70`
+  - 运行时条目摘要（`E`）：`sha256:9daacc7a79838691abe131b592a206dfc4d877f280d8a11b4788efdaf48c0fb8`（`[matched]`）
+  - Canonical IR 摘要（`IR`）：`sha256:3590e85d79840d7694c8ca1a92b5a9f70781df5558da1f8ce03bc4865be8e12b`
+  - 盲读目录体积（`read --mode catalog --allow-read --format human`）：`7,474 B`（`7.30 KB`，含 6 章分组标题，严格 `≤ 8,192 B`，占 `REVIEW.en.md` `3.93%`）
+  - 30× 全量冷重开按需选读：`30/30` 零误差命中，返回 `9,314 B – 23,569 B`（均 `17,774 B`，占 `REVIEW.en.md` `9.34%`），主例外 `5/5`，`58/58` 闭包关联块默认完整输出 `Scope`/`Boundaries`/`Misuse` 与 `5/5` 闭包 `Exceptions`，`23/30` 含行内 `Qualified by:`
+  - 单源草案：`source/minimalist-communication-system.en.draft.json`（`178,685 B`，SHA-256 `a99502fd01f721802d670c425e7b7a2d42f13380bd8439e6bba33c0f6608d7c4`，`validate-input` 0 错误 / 0 建议）
+  - 单页审阅稿：[`REVIEW.en.md`](./REVIEW.en.md)（`190,344 B` / `892` 行，SHA-256 `b2d1bede3e6706371aef9e2197058751384abcb9fcb1f968d87db1e8181e8c9b`，与 `kdna review` 输出逐字节一致）
+- **校验清单与实证归属说明**：
+  - 校验清单：[`SHA256SUMS`](./SHA256SUMS)（覆盖 `v1.0.2` 中英双语 `.kdna` 与双语 `.draft.json` 共 4 个文件）
+  - 评测归属说明：[`EVIDENCE.md`](./EVIDENCE.md) / [`EVIDENCE.en.md`](./EVIDENCE.en.md) 中归档的 96 次零历史对照盲测数据为 `v1.0.0（zh-CN）+ @aikdna/kdna-cli@0.46.0` 先导实测结果，保持原始版本与工具链归属不变；`v1.0.2` 双语制品已完成全量 30×2 节点双代内核结构与闭包回归验证。
+
+---
+
 ## [1.0.1] - 2026-12-02
 
 ### 定位与发布亮点
@@ -50,7 +106,7 @@
   - 单源草案：`source/minimalist-communication-system.en.draft.json`（`175,824 B`，SHA-256 `15d32d45b1775cd863c276c9ec342eadd546d6064cd216a2b9386d3dedd71720`，`validate-input` 0 错误 / 0 建议）
   - 单页审阅稿：[`REVIEW.en.md`](./REVIEW.en.md)（`187,113 B` / `885` 行，6 章分组标题，与 `kdna review` 输出逐字节一致）
 - **校验清单与实证归属说明**：
-  - 校验清单：[`SHA256SUMS`](./SHA256SUMS)（覆盖中英双语 `.kdna` 与双语 `.draft.json` 共 4 个文件）
+  - 校验清单：[`SHA256SUMS`](./SHA256SUMS)（归档于 `v1.0.1` Release，覆盖中英双语 `.kdna` 与双语 `.draft.json` 共 4 个文件）
   - 评测归属说明：[`EVIDENCE.md`](./EVIDENCE.md) / [`EVIDENCE.en.md`](./EVIDENCE.en.md) 中归档的 96 次零历史对照盲测数据为 `v1.0.0（zh-CN）+ @aikdna/kdna-cli@0.46.0` 先导实测结果，保持原始版本与工具链归属不变；`v1.0.1` 双语制品已完成全量 30×2 节点双代内核结构与闭包回归验证。
 
 ---
@@ -58,8 +114,8 @@
 ## [1.0.0] - 2026-11-30
 
 ### 定位与发布说明
-- **首个正式公开开源版本**：由原作者 **张零（Zhang Ling）** 基于 13 年《极简沟通》研究与实践提炼定稿，以原生 KDNA `Container 0.6.0` 判断资产形式免费开源发布。
-- **许可与权属**：采用 `CC BY-NC-SA 4.0` 开源许可，任何人可免费用于非商业学习、个人 AI 挂载与署名共享；完整著作权与独家商业版权归张零独有（详见 [`LICENSE`](./LICENSE)）。
+- **首个正式公开发布版本**：由原作者 **张零（Zhang Ling）** 基于 13 年《极简沟通》研究与实践提炼定稿，以原生 KDNA `Container 0.6.0` 公开判断资产形式面向公众免费非商业开放。
+- **许可与权属**：采用 `CC BY-NC-SA 4.0` 非商业署名共享许可（区别于底层 `Apache-2.0` 开源的 KDNA 协议与工具链），任何人可免费用于非商业学习、个人 AI 挂载与署名共享；完整著作权与独家商业版权归张零独有（详见 [`LICENSE`](./LICENSE)）。
 
 ### 核心体系结构（6 章 × 30 条核心主干判断）
 - **第 1 章 · 沟通本质与「选择」核心（5 条）**：确立沟通交互本体与生命价值锚点、「极简」压缩高压注意力变量定义、「选择」核心与严禁改称「选择成功」、最终交付「成长中的自己」与 AI 协作边界、两类自动反应区分与「进入注意力模式 ≠ 脱困」。
@@ -96,5 +152,5 @@
 ## [Unreleased / 演进规划]
 
 ### 计划纳入 `v1.1.0`（待作者逐条审定）
-- **高频场景延伸（45 条候选待审）**：围绕亲密关系、代际家庭与职场协作三类高频具体情境，经作者张零逐条审阅采纳后以 `v1.1.0` 增量版本或独立专题子包形式发布，并附完整 `kdna diff minimalist-communication-system-1.0.1.zh-CN.kdna minimalist-communication-system-1.1.0.zh-CN.kdna --format human` 语义变更审计记录。
+- **高频场景延伸（45 条候选待审）**：围绕亲密关系、代际家庭与职场协作三类高频具体情境，经作者张零逐条审阅采纳后以 `v1.1.0` 增量版本或独立专题子包形式发布，并附完整 `kdna diff minimalist-communication-system-1.0.2.zh-CN.kdna minimalist-communication-system-1.1.0.zh-CN.kdna --format human` 语义变更审计记录。
 - **后续生态版本跟进**：随新版 `KDNA Reader` 完整渲染支持 `form: "rule"` 与未决开放问题标记，按需评估是否将部分规则型条款或作者开放演进议题以更丰富协议形态表达。

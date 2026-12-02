@@ -16,7 +16,7 @@ Copyright (c) 2026 张零 (Zhang Ling). All rights reserved.
    `README.md`、`README.en.md` 及相关原创文字与结构编排）的全部著作权与**独家商业版权**归原作者
    **张零（Zhang Ling）** 独有。
 
-2. 免费非商业开源授权（CC BY-NC-SA 4.0）
+2. 免费非商业公开共享许可（CC BY-NC-SA 4.0，非 OSI 商业开源许可）
    除另有明确注明外，本作品依据《知识共享 署名-非商业性使用-相同方式共享 4.0 国际许可协议》
    （Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International，简称
    `CC BY-NC-SA 4.0`）向公众免费开放：
@@ -47,9 +47,11 @@ Copyright (c) 2026 张零 (Zhang Ling). All rights reserved.
 4. 第三方归功与边界说明
    - 本判断系统中提及的外部思想启发（例如斯蒂芬·柯维 Stephen R. Covey 关于“刺激与回应之间的间隙”
      的表述）其原作著作权归各自原作者所有，本许可不覆盖亦不转让任何第三方权利；
-   - `.kdna` 开放文件格式规范与 AIKDNA 开源工具链（如 `@aikdna/kdna-cli`、`@aikdna/kdna-core`、
-     `@aikdna/kdna-read`）由各自独立开源仓库按其所载许可（Apache-2.0 等）另行治理；`AIKDNA` 与
-     `KDNA` 相关品牌与标识权利归其权利人保留；
+   - 协议开源与内容非商业共享的明确区隔：`.kdna` 开放文件格式规范与 AIKDNA 开源工具链（如
+     `@aikdna/kdna-cli`、`@aikdna/kdna-core`、`@aikdna/kdna-read`、`@aikdna/kdna-mcp-server`）
+     由各自独立开源仓库按 OSI 认可的 Apache-2.0 开源许可另行治理；而本仓库所载《极简沟通》判断
+     资产正文与配套文档采用 `CC BY-NC-SA 4.0` 免费非商业署名共享许可（保留独家商业版权，不称作
+     OSI 定义下的商业开源许可）。`AIKDNA` 与 `KDNA` 相关品牌与标识权利归其权利人保留；
    - 本作品为作者原创的沟通方法论与判断系统，按“现状（AS IS）”提供，不构成法律意见、医疗建议、
      心理危机干预或任何效果保证。
 
@@ -68,8 +70,8 @@ English Copyright & License Notice
    `README.md`, `README.en.md`, and original prose/structure—belong solely to the author,
    **Zhang Ling (张零)**.
 
-2. Free Non-Commercial Open License (CC BY-NC-SA 4.0)
-   Unless otherwise noted, this work is licensed to the public under the **Creative Commons
+2. Free Non-Commercial Public License (CC BY-NC-SA 4.0 — Not an OSI Open-Source License)
+   Unless otherwise noted, this work is publicly available under the **Creative Commons
    Attribution-NonCommercial-ShareAlike 4.0 International License (`CC BY-NC-SA 4.0`)**:
    - **You are free to** copy, redistribute, mount in personal AI Agents, study, and adapt
      this work for **non-commercial purposes**;
@@ -91,9 +93,13 @@ English Copyright & License Notice
    - External intellectual inspirations referenced in the work (such as Stephen R. Covey's
      framing of "the space between stimulus and response") remain the property of their
      respective authors and are not sublicensed herein.
-   - The open `.kdna` file format and AIKDNA reference tools (`@aikdna/kdna-cli`,
-     `@aikdna/kdna-core`, `@aikdna/kdna-read`) are governed separately by their own
-     repositories and licenses (Apache-2.0).
+   - Open-Source Protocol vs. Non-Commercial Content Distinction: The underlying `.kdna`
+     container specification and AIKDNA reference tools (`@aikdna/kdna-cli`, `@aikdna/kdna-core`,
+     `@aikdna/kdna-read`, `@aikdna/kdna-mcp-server`) are governed separately by their own
+     repositories under the OSI-approved Apache-2.0 open-source license. By contrast, the
+     *Minimalist Communication* judgment content in this repository is publicly available under
+     `CC BY-NC-SA 4.0` for free non-commercial use with exclusive commercial rights reserved
+     (and is intentionally not described as an OSI commercial open-source license).
    - Provided "AS IS" without warranty of any kind; this work does not constitute legal,
      medical, or clinical psychological advice.
 

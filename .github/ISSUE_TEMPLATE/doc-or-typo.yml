@@ -8,7 +8,7 @@ body:
     attributes:
       value: |
         欢迎帮助我们把本仓库的公开文档打磨得更清晰、准确、易读。
-        若涉及底层 `.kdna` 协议、CLI 或桌面阅读器自身的问题，请直接向对应开源上游仓库（`aikdna/kdna`、`aikdna/kdna-cli`、`aikdna/kdna-skills`、`aikdna/kdna-reader-releases`）或 `hi@aikdna.com` 反馈。
+        若涉及底层 `.kdna` 协议、CLI 或桌面阅读器自身的问题，请直接向对应公开上游仓库（`aikdna/kdna`、`aikdna/kdna-cli`、`aikdna/kdna-skills`、`aikdna/kdna-reader-releases`）或 `hi@aikdna.com` 反馈。
 
   - type: dropdown
     id: doc_file

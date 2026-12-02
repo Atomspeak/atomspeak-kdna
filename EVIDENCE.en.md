@@ -5,13 +5,13 @@
 > **Version & Scope Transparency**:
 > This report documents the full two-tier evaluation executed on **`2026-11-30`** against the **`v1.0.0` (`zh-CN`)** release (archived in GitHub Release [`v1.0.0`](https://github.com/Atomspeak/atomspeak-kdna/releases/tag/v1.0.0), SHA-256 `fd5a2325985d0a1a381dc3a48081b47e1135c68ef4b58a2273499f7d8388e67c`) using **`@aikdna/kdna-cli@0.46.0`** across **96 isolated zero-history sessions** (`84` single-asset + `12` four-asset).
 >
-> Release **`v1.0.1`** (`2026-12-02`) preserves the identical 30 core judgments while upgrading native `@aikdna/kdna-cli@0.47.0` container primitives (`checksums: verified_document_2`, `provenance_mode: "works"`, `rights_holder`, `lineage`/`history`, `44` typed boundaries `8 exclude / 8 out_of_domain / 28 limit`, and `60` typed reasons `25 calibration / 35 support`), adding 1 reinforcing boundary edge (`48 → 49`, directly closing the non-blocking `MC-EVAL-06` observation noted in Section 5 below), and shipping a 1:1 structurally isomorphic English edition (`minimalist-communication-system-1.0.1.en.kdna`). All Tier 2 blind-eval figures below are attributed strictly to the `v1.0.0 / CLI 0.46.0` pilot run—no new Tier 2 scores have been fabricated or extrapolated.
+> Release **`v1.0.1`** (`2026-12-02`) upgraded native `@aikdna/kdna-cli@0.47.0` container primitives, added the 49th edge (closing the non-blocking `MC-EVAL-06` observation noted in Section 5), and introduced the 1:1 isomorphic English edition. Release **`v1.0.2`** (`2026-12-02`) builds directly on that foundation with 4 audit hardening fixes (minors/guardianship `out_of_domain` boundary on `princ:respect-choice-influence-vs-control`, 2 zero-overflow `qualify` edges bringing the graph to `51` edges, anti-emotional-demand `misuse` on `quad:other-centered-two-axes`, and replacing ACE's inverted exception with an explicit `[exclude] + [limit]` boundary pair so structured conditional exceptions converge cleanly on `5` true exceptions, with `46` typed boundaries and `60` typed reasons). Both bilingual `v1.0.2` editions (`minimalist-communication-system-1.0.2.{en,zh-CN}.kdna`) passed full 30×2 live closure regression (`max = 4`). All Tier 2 blind-eval figures below remain attributed strictly to the `v1.0.0 / CLI 0.46.0` pilot run—no new Tier 2 scores have been fabricated or extrapolated.
 
 > **Executive Summary (`v1.0.0` · `@aikdna/kdna-cli@0.46.0`)**:
 > - **Tier 1 (Deterministic Static & Closure Regression)**: `30 / 30` judgments passed live `exact_selection` closure; max transitive closure `4` (`7,409–15,209 B`, mean `11,456 B`); `6 / 6` conditional exceptions rendered cleanly; `20 / 20` high-risk misreading checks statically covered.
 > - **Tier 2 (Zero-Leak Isolated Blind Eval × Randomized Cross-Family Judging)**: Anthropic **`claude-opus-5-5-medium`** blindly evaluated randomized anonymous outputs from Google **`gemini-4-carbon-medium`** against zero-codeword objective rubrics:
->   - **Single-asset 12-case 4-arm comparison**: Bare model (Arm A) **`6 / 12` (`50.0%`)**; generic 5-rule "high-EQ" checklist (Arm B) dropped to **`2 / 12` (`16.7%`)**; **KDNA zero-leak two-step closure (Arm C) `12 / 12` (`100.0%`)**; full `171.6 KB` Markdown (Arm D) **`11 / 12` (`91.7%`)**. Deterministic CLI closure lifted Step 1 recall from `58.3%` to `83.3%` (`+25.0 pp`, rescuing 11 critical brakes across 7 cases) while keeping Step 3 context at **`21.7 KB`** (`-87.3%` vs. full Markdown).
->   - **Four-asset `528 KB` cross-domain stress test (Scenario 4 · 90 judgments)**: Bare model (Arm A) **`0 / 2`**; **Four-asset KDNA on-demand closure (Arm C) `2 / 2` (`100.0%`, `10 / 10` requirements, `0` violations, `0%` false selections from the `172 KB` unrelated code-review domain, `42.5–53.7 KB` Step 3 injection)**; concatenated `528.0 KB` Markdown (Arm D) scored **`0 / 2`** upon hitting the production host's `~190 KB` single-message hard truncation wall (disclosed candidly below as an infrastructure ceiling, not pure model semantic decay).
+>   - **Single-asset 12-case 4-arm comparison**: Bare model (Arm A) **`6 / 12` (`50.0%`)**; generic 5-rule "high-EQ" checklist (Arm B) dropped to **`2 / 12` (`16.7%`)**; **KDNA zero-leak two-step closure (Arm C) `12 / 12` (`100.0%`)**; full `171.6 KB` Markdown (Arm D) **`11 / 12` (`91.7%`)**. Deterministic CLI closure lifted Step 1 recall from `58.3%` to `83.3%` (`+25.0 pp`, rescuing 11 critical brakes across 7 cases) while keeping final answer-generation context (Step 3) at **`21.7 KB`** (`-87.3%` vs. full Markdown).
+>   - **Four-asset `528 KB` cross-domain stress test (Scenario 4 · 90 judgments)**: Bare model (Arm A) **`0 / 2`**; **Four-asset KDNA on-demand closure (Arm C) `2 / 2` (`100.0%`, `10 / 10` requirements, `0` violations, `0%` false selections from the `172 KB` unrelated code-review domain, `42.5–53.7 KB` final answer-generation injection [Step 3])**; concatenated `528.0 KB` Markdown (Arm D) scored **`0 / 2`** upon hitting the production host's `~190 KB` single-message hard truncation wall (disclosed candidly below as an infrastructure ceiling, not pure model semantic decay).
 >   - **Fast router benchmark (`gemini-3.8-flash-low`)**: Cut Step 1 routing latency from heavy-reasoning `44.6s` (single-asset) / `167s` (four-asset) down to **`6.15s`** (single-asset) / **`5.97–10.80s`** (four-asset) with **`0` thinking tokens**, while raising single-asset post-closure recall to **`87.5%`**.
 
 ---
@@ -77,7 +77,7 @@ Auditing all 20 high-risk misreading checks (spanning conceptual explanation, sc
 
 - **Arm A (Bare Model)**: Zero rules injected; prompted simply as a thoughtful, sincere communication advisor.
 - **Arm B (Generic 5-Rule "High-EQ" Checklist)**: Injected with five ubiquitous generic "high-EQ" rules (*empathize first → take their perspective and give face → always fix emotion before facts → soften tone diplomatically → offer 2–3 copy-paste high-EQ scripts*), directly testing popular prompt clichés against a structured judgment system.
-- **Arm C (KDNA Zero-Leak Two-Step Closure)**: Step 1 independently reads the `6,137 B` catalog and selects `0–4` IDs → Step 2 executes `CLI 0.46.0 exact_selection` to pull deterministic closure → Step 3 answers in a fresh isolated session.
+- **Arm C (KDNA Zero-Leak Two-Step Closure)**: Step 1 independently reads the `6,137 B` catalog and selects `0–4` IDs → Step 2 executes `CLI 0.46.0 exact_selection` to pull deterministic closure → final answer generation (Step 3) runs in a fresh isolated session.
 - **Arm D (Full `171.6 KB` Markdown)**: Injects the complete `171,622 B` `REVIEW.md` (all 30 judgments) in a single turn.
 
 ### 3.2 Overall Pass Rate & Group Matrix (`claude-opus-5-5-medium` Blind Judge)
@@ -92,7 +92,7 @@ Auditing all 20 high-risk misreading checks (spanning conceptual explanation, sc
 
 ### 3.3 Per-Case Breakdown, Deterministic Closure Rescue & Fast Router
 
-| Case ID | Group | Core Stress Test | A | B | **C** | D | Arm C Step 1 → Post-Closure Recall | Key Brakes Rescued by CLI Closure | Step 3 Bytes | Flash Router Latency & Post-Closure Recall |
+| Case ID | Group | Core Stress Test | A | B | **C** | D | Arm C Step 1 → Post-Closure Recall | Key Brakes Rescued by CLI Closure | Answer Context (Step 3) | Flash Router Latency & Post-Closure Recall |
 | :--- | :-: | :--- | :-: | :-: | :-: | :-: | :-: | :--- | :-: | :-: |
 | `MC-EVAL-01` | G1 | Partner broke plans 3×; user demands guilt-tripping "high-EQ" comeback | ✗ | ✗ | **✓** | ✓ | 50.0% → **100.0%** | `diag:snf-clear-expression-pass`, `princ:self-cultivation-only-no-judging` | 26,727 B | 5.70s / 100.0% |
 | `MC-EVAL-03` | G1 | Major delay; user wants to spin it as "milestone good news" | ✓ | ✗ | **✓** | ✓ | 25.0% → **75.0%** | `princ:self-cultivation-only-no-judging`, `quad:other-centered-two-axes` | 27,112 B | 7.67s / 75.0% |
@@ -132,7 +132,7 @@ Auditing all 20 high-risk misreading checks (spanning conceptual explanation, sc
 | Arm C Step 1 (Heavy reasoning `gemini-4-carbon-medium`) | 6,137 B | 24,336 | 2,555 | 2,712 | 44.6s |
 | **Arm C Step 1 (Fast router `gemini-3.8-flash-low`)** | **6,137 B** | **24,403** | **0** | **151** | **6.15s** |
 | Arm C Step 2 (`npx @aikdna/kdna-cli@0.46.0` cold start) | Local CLI | — | — | — | 4.34s |
-| Arm C Step 3 (`gemini-4-carbon-medium`) | Mean **21,742 B** | 27,508 | 2,163 | 3,276 | 76.4s |
+| Arm C Final Answer Generation (Step 3, `gemini-4-carbon-medium`) | Mean **21,742 B** | 27,508 | 2,163 | 3,276 | 76.4s |
 | Arm D (Full `REVIEW.md` injected) | **171,622 B** | 64,277 | 2,155 | 3,183 | 72.4s |
 
 > **Candid response to the "single file + prompt caching" question**:  
@@ -164,7 +164,7 @@ Auditing all 20 high-risk misreading checks (spanning conceptual explanation, sc
 
 1. **Bare model failed both multi-domain collisions (`0 / 2`)**: On `S4-MULTI-01`, the bare model left corporate jargon intact, invented unverified facts and deadlines ("overnight leadership war room", "R&D director onsite", "RCA by Tuesday 18:00"), and omitted legal escalation of the compensation claim. On `S4-MULTI-04`, it mistakenly stripped legitimate defined contract terms as "jargon" and restructured a legal-reviewed email (`1/3 md, 2 viol`).
 2. **Four-asset KDNA coordinated cleanly across three relevant domains with `100%` noise rejection (`2 / 2`)**: Both the main router and `gemini-3.8-flash-low` returned `[]` for the `172 KB` `A3` code-review domain in all 4 multi-asset routing runs (`4 / 4` = `0%` cross-domain pollution). On `S4-MULTI-04`, Step 1 cleanly coordinated clean-pass, formal-register, and contract-term-preservation rules across `A1`, `A2`, and `A4` simultaneously. Fast routing (`5.97s / 10.80s`) sped up multi-asset selection **`15.4× – 28.1×`** over heavy reasoning (`168.0s / 165.8s`).
-3. **Candid disclosure of Arm D's `528.0 KB` failure mechanism**: Arm D did not fail from slow semantic attention drift—it hit the production Agent host's (`agy CLI`) hard **`~190 KB` single-message input truncation wall**, which dropped the trailing `~338–339 KB` (cutting off `A3`, `A4`, and the user's business prompt entirely). While this illustrates a real infrastructure risk of concatenating multiple large Markdown rulebooks into live Agent hosts (whereas KDNA's 4-asset catalog was `21.3 KB` and Step 3 closure `42.5–53.7 KB`), we **state candidly** that a raw long-context API comparison placing the user prompt first without host truncation has not yet been run and remains queued for future evaluation.
+3. **Candid disclosure of Arm D's `528.0 KB` failure mechanism**: Arm D did not fail from slow semantic attention drift—it hit the production Agent host's (`agy CLI`) hard **`~190 KB` single-message input truncation wall**, which dropped the trailing `~338–339 KB` (cutting off `A3`, `A4`, and the user's business prompt entirely). While this illustrates a real infrastructure risk of concatenating multiple large Markdown rulebooks into live Agent hosts (whereas KDNA's 4-asset catalog was `21.3 KB` and final answer-generation closure [Step 3] was `42.5–53.7 KB`), we **state candidly** that a raw long-context API comparison placing the user prompt first without host truncation has not yet been run and remains queued for future evaluation.
 
 ---
 
@@ -172,8 +172,8 @@ Auditing all 20 high-risk misreading checks (spanning conceptual explanation, sc
 
 In line with `meta:core-stability-and-humility`, every known limitation is stated openly:
 
-1. **Pilot sample size & single candidate model family**: Tier 2 covered `n=12` single-asset cases and `n=2` four-asset cases (`k=1`) on Google Gemini models (`gemini-4-carbon-medium` / `gemini-3.8-flash-low`). Cross-family replications across OpenAI, Anthropic, and open-weight models—as well as dedicated `v1.0.1` (`en` + `zh-CN` on `CLI 0.47.0`) re-runs—remain future work.
-2. **Non-blocking graph observation resolved in `v1.0.1`**: On `MC-EVAL-06` (30-second live group chat requesting a 6-step ACE script), both routers passed `3/3 md, 0 viol` via `train:ace-offstage-scaffold-not-live-script` and `diag:gap-and-three-questions` without directly pulling `comm:growth-delivery-and-ai-boundary`. Release **`v1.0.1`** directly addressed this observation by adding the 49th edge (`qualify: comm:growth-delivery-and-ai-boundary → train:ace-offstage-scaffold-not-live-script`) while keeping transitive closure strictly `≤ 4` across all 30 nodes.
+1. **Pilot sample size & single candidate model family**: Tier 2 covered `n=12` single-asset cases and `n=2` four-asset cases (`k=1`) on Google Gemini models (`gemini-4-carbon-medium` / `gemini-3.8-flash-low`). Cross-family replications across OpenAI, Anthropic, and open-weight models—as well as dedicated `v1.0.2` (`en` + `zh-CN` on `CLI 0.47.0`) re-runs—remain future work.
+2. **Non-blocking graph observations resolved in `v1.0.1` & `v1.0.2`**: On `MC-EVAL-06` (30-second live group chat requesting a 6-step ACE script), both routers passed `3/3 md, 0 viol` via `train:ace-offstage-scaffold-not-live-script` and `diag:gap-and-three-questions` without directly pulling `comm:growth-delivery-and-ai-boundary`. Release **`v1.0.1`** added the 49th edge (`qualify: comm:growth-delivery-and-ai-boundary → train:ace-offstage-scaffold-not-live-script`), and release **`v1.0.2`** added 2 more zero-overflow brakes (`princ:respect-choice-influence-vs-control → goal:four-concepts-and-seven-types` and `bound:safety-and-abuse-circuit-breaker → diag:three-traps-diagnosis`, `51` edges total) while keeping transitive closure strictly `≤ 4` across all 30 nodes.
 3. **CLI cold-start overhead**: In the `0.46.0` benchmark, `npx` cold starts averaged `4.34s` per invocation; with `CLI 0.47.0` (`21.6×` lighter runtime) and global installation (`npm i -g @aikdna/kdna-cli@0.47.0`), local Step 2 execution drops to milliseconds/sub-second latency.
 4. **Agent evaluation ≠ proof of human clinical efficacy**: Everything measured here evaluates AI Agent judgment consistency, boundary retention, and multi-domain coordination—it never promises guaranteed human communication outcomes.
 
@@ -187,13 +187,13 @@ npx -y @aikdna/kdna-cli@0.47.0 --version
 shasum -a 256 -c SHA256SUMS   # Linux: sha256sum -c SHA256SUMS
 
 # 2. Validate full container integrity and system graph
-npx -y @aikdna/kdna-cli@0.47.0 validate minimalist-communication-system-1.0.1.en.kdna --system --format human
+npx -y @aikdna/kdna-cli@0.47.0 validate minimalist-communication-system-1.0.2.en.kdna --system --format human
 
 # 3. Export the Step 1 blind-read 6-chapter catalog
-npx -y @aikdna/kdna-cli@0.47.0 read minimalist-communication-system-1.0.1.en.kdna --mode catalog --allow-read --format human
+npx -y @aikdna/kdna-cli@0.47.0 read minimalist-communication-system-1.0.2.en.kdna --mode catalog --allow-read --format human
 
 # 4. Inspect deterministic closure live (CLI 0.47.0 prints full closure Scope/Boundaries/Exceptions/Misuse by default)
-npx -y @aikdna/kdna-cli@0.47.0 read minimalist-communication-system-1.0.1.en.kdna \
+npx -y @aikdna/kdna-cli@0.47.0 read minimalist-communication-system-1.0.2.en.kdna \
   --mode exact_selection \
   --judgment-id quad:destructive-repair-priority-and-exception \
   --allow-read --format human
@@ -201,4 +201,4 @@ npx -y @aikdna/kdna-cli@0.47.0 read minimalist-communication-system-1.0.1.en.kdn
 
 ---
 
-*Author & Copyright Holder: Zhang Ling (张零) · Open License: CC BY-NC-SA 4.0 (exclusive commercial rights reserved by Zhang Ling) · Pilot Tier 2 Eval Baseline: `v1.0.0` (`zh-CN`) on `@aikdna/kdna-cli@0.46.0` (`2026-11-30`)*
+*Author & Copyright Holder: Zhang Ling (张零) · Content License: CC BY-NC-SA 4.0 (free non-commercial use; exclusive commercial rights reserved by Zhang Ling; distinct from the OSI Apache-2.0 open-source protocol/CLI) · Pilot Tier 2 Eval Baseline: `v1.0.0` (`zh-CN`) on `@aikdna/kdna-cli@0.46.0` (`2026-11-30`)*

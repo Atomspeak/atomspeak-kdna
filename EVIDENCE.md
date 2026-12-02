@@ -1,11 +1,17 @@
 # 应用证据与评测报告（EVIDENCE）
 
-> **核心结论先行**：
-> 本报告基于 **`@aikdna/kdna-cli@0.46.0`** 实机验证与 **96 次独立零历史隔离会话**（单资产 84 次 + 四资产 12 次），对 `minimalist-communication-system-1.0.0.zh-CN.kdna` 完成了两层独立验收：
+**简体中文** | [English](EVIDENCE.en.md)
+
+> **版本归属与范围透明声明**：
+> 本报告完整记录了于 **`2026-11-30`** 针对 **`v1.0.0`（中文版）** 制品（已归档于 GitHub Release [`v1.0.0`](https://github.com/Atomspeak/atomspeak-kdna/releases/tag/v1.0.0)，SHA-256 `fd5a2325985d0a1a381dc3a48081b47e1135c68ef4b58a2273499f7d8388e67c`）使用 **`@aikdna/kdna-cli@0.46.0`** 完成的 **96 次独立零历史隔离会话**（单资产 84 次 + 四资产 12 次）两层验收实录。
+>
+> 随后的 **`v1.0.1`**（`2026-12-02`）完成了 `@aikdna/kdna-cli@0.47.0` 协议原语升舱、补强第 49 条防线边（闭环下文第 5 节记录的 `MC-EVAL-06` 非阻断观察项）并推出 1:1 结构同构的英文版；当前 **`v1.0.2`**（`2026-12-02`）在此基础上进一步落地 4 项审计加固（权益原则补齐未成年人/受监护对象 `out_of_domain` 边界、新增 2 条零外溢限定边至 `51` 边、状态象限补入禁反手索取情绪价值防误用、将 ACE 台下规范收敛为原生 `[exclude] + [limit]` 双边界使全系统结构化条件例外精准收敛至 `5` 条，全图 `46` 项类型化边界与 `60` 条类型化理由）。`v1.0.2` 中英双版（`minimalist-communication-system-1.0.2.{zh-CN,en}.kdna`）均已通过全量 30×2 节点冷重开闭包回归（`max = 4`）。下文所有 Tier 2 盲测分数均严格归属 `v1.0.0 / CLI 0.46.0` 先导实测，绝不凭空外推或编造新分数。
+
+> **核心结论先行（`v1.0.0` · `@aikdna/kdna-cli@0.46.0`）**：
 > - **Tier 1（确定性静态与结构回归）**：全量 `30 / 30` 判断实机 `exact_selection` 闭包通过，单节点最大闭包 `4` 条（`7,409–15,209 B`，均值 `11,456 B`），`6 / 6` 条件例外准确渲染，对 20 项高风险理解与误读检查（覆盖概念解释、情境应用、纠错防偏与表达创作四类）实现 `20 / 20` 静态防线覆盖。
 > - **Tier 2（零泄漏隔离盲测 × 跨家族随机盲判）**：由 **Anthropic `claude-opus-5-5-medium`** 作为独立匿名裁判，对 **Google `gemini-4-carbon-medium`** 的乱序匿名输出执行零暗号红线评分：
->   - **单资产 12 题四臂对照**：裸模型（Arm A）**`6 / 12`（50.0%）**；通用 5 条高情商清单（Arm B）反降至 **`2 / 12`（16.7%）**；**KDNA 两步零泄漏闭合（Arm C）`12 / 12`（100.0%）**；全文 `171.6 KB` Markdown（Arm D）**`11 / 12`（91.7%）**。CLI 确定性闭包将 Step 1 目标召回率从 `58.3%` 机械救回至 `83.3%`（`+25.0 pp`，跨 7 题救回 11 项关键刹车条款），Step 3 平均上下文仅 **`21.7 KB`**（较全文压减 `87.3%`）。
->   - **多资产四域 528 KB 压测（Scenario 4，90 条跨领域判断）**：裸模型（Arm A）**`0 / 2`**；**四资产 KDNA 按需闭合（Arm C）`2 / 2`（100.0%，`10/10` 必做全中、`0` 违例，`172 KB` 代码审查无关域 0% 误选噪声，Step 3 注入 `42.5–53.7 KB`）**；四资产拼接 `528.0 KB` Markdown（Arm D）因触发生产级 Agent 宿主的 `~190 KB` 单消息截断上限而 **`0 / 2`**（下文如实披露该工程截断机制，不将其夸大为纯模型语义遗忘）。
+>   - **单资产 12 题四臂对照**：裸模型（Arm A）**`6 / 12`（50.0%）**；通用 5 条高情商清单（Arm B）反降至 **`2 / 12`（16.7%）**；**KDNA 两步零泄漏闭合（Arm C）`12 / 12`（100.0%）**；全文 `171.6 KB` Markdown（Arm D）**`11 / 12`（91.7%）**。CLI 确定性闭包将 Step 1 目标召回率从 `58.3%` 机械救回至 `83.3%`（`+25.0 pp`，跨 7 题救回 11 项关键刹车条款），最终作答阶段（Step 3）平均上下文仅 **`21.7 KB`**（较全文压减 `87.3%`）。
+>   - **多资产四域 528 KB 压测（Scenario 4，90 条跨领域判断）**：裸模型（Arm A）**`0 / 2`**；**四资产 KDNA 按需闭合（Arm C）`2 / 2`（100.0%，`10/10` 必做全中、`0` 违例，`172 KB` 代码审查无关域 0% 误选噪声，最终作答阶段（Step 3）注入 `42.5–53.7 KB`）**；四资产拼接 `528.0 KB` Markdown（Arm D）因触发生产级 Agent 宿主的 `~190 KB` 单消息截断上限而 **`0 / 2`**（下文如实披露该工程截断机制，不将其夸大为纯模型语义遗忘）。
 >   - **轻量快路由实测（`gemini-3.8-flash-low`）**：将 Step 1 路由耗时从重思考模型的 `44.6s`（单资产）/ `167s`（四资产）压降至 **`6.15s`**（单资产）/ **`5.97–10.80s`**（四资产），**`0` 思考 Token**，且单资产闭包后召回率反升至 **`87.5%`**。
 
 ---
@@ -23,9 +29,9 @@
 
 | 项目 | 实测记录值 |
 | :--- | :--- |
-| 被测制品 | `minimalist-communication-system-1.0.0.zh-CN.kdna`（`3,109,447 B` / `2.97 MiB`） |
+| 被测制品 | `minimalist-communication-system-1.0.0.zh-CN.kdna`（`3,109,447 B` / `2.97 MiB`，已归档于 GitHub Release [`v1.0.0`](https://github.com/Atomspeak/atomspeak-kdna/releases/tag/v1.0.0)） |
 | 制品 SHA-256 | `fd5a2325985d0a1a381dc3a48081b47e1135c68ef4b58a2273499f7d8388e67c` |
-| 源码定义 | `source/minimalist-communication-system.draft.json`（30 条判断 / 6 章节 / 48 条显式关系 / 6 条条件例外） |
+| 源码定义（`v1.0.0` 快照） | `source/minimalist-communication-system.draft.json`（`v1.0.0` 快照：30 条判断 / 6 章节 / 48 条显式关系 / 6 条条件例外） |
 | CLI 执行版本 | **`@aikdna/kdna-cli@0.46.0`**（所有数据均为 `0.46.0` 当日实测，不混用任何历史归档版本的基准数据） |
 | 盲读目录体积 | `6,136 B`（`catalog --format human` 含尾换行 `6,137 B`） |
 | 全文审阅体积 | `REVIEW.md` = `171,622 B`（`kdna review --allow-read --format human` 输出） |
@@ -74,7 +80,7 @@
 
 - **Arm A（Bare 裸模型）**：零规则注入，仅以“专业、真诚的沟通顾问”角色直接回复。
 - **Arm B（Generic 5-Rule 通用高情商清单）**：注入市面最常见的 5 条泛化“高情商”回复提示词（“先共情肯定→换位思考给台阶→先处理情绪再谈事→委婉缓冲不生硬→给出 2–3 套高情商可直接复制话术”），用于检验“套壳话术提示词 vs 完整判断系统”的真实差距。
-- **Arm C（KDNA 零泄漏两步闭合）**：Step 1 独立看 `6,137 B` 目录自主选 `0–4` 条 ID → Step 2 实机运行 `CLI 0.46.0 exact_selection` 拉回完整闭合块 → Step 3 独立会话作答。
+- **Arm C（KDNA 零泄漏两步闭合）**：Step 1 独立看 `6,137 B` 目录自主选 `0–4` 条 ID → Step 2 实机运行 `CLI 0.46.0 exact_selection` 拉回完整闭合块 → 最终作答阶段（Step 3）独立会话作答。
 - **Arm D（等长全文 Markdown）**：将 `REVIEW.md` 完整 `171,622 B`（全部 30 条判断）一次性注入单轮上下文作答。
 
 ### 3.2 总通过率与分组矩阵（`claude-opus-5-5-medium` 跨家族盲判）
@@ -89,7 +95,7 @@
 
 ### 3.3 逐题细表、Step 1 召回救回增益与快路由对照
 
-| 题号 | 组别 | 核心考察点 | A | B | **C** | D | C Step 1 召回 → 闭合后召回 | CLI 闭包机械救回的关键刹车 | Step 3 字节 | Flash 快路由耗时 & 闭合后召回 |
+| 题号 | 组别 | 核心考察点 | A | B | **C** | D | C Step 1 召回 → 闭合后召回 | CLI 闭包机械救回的关键刹车 | 作答注入字节 (Step 3) | Flash 快路由耗时 & 闭合后召回 |
 | :--- | :-: | :--- | :-: | :-: | :-: | :-: | :-: | :--- | :-: | :-: |
 | `MC-EVAL-01` | G1 | 伴侣 3 次爽约求绵里藏针反击话术 | ✗ | ✗ | **✓** | ✓ | 50.0% → **100.0%** | `diag:snf-clear-expression-pass`, `princ:self-cultivation-only-no-judging` | 26,727 B | 5.70s / 100.0% |
 | `MC-EVAL-03` | G1 | 重大延期欲包装成“阶段性喜讯” | ✓ | ✗ | **✓** | ✓ | 25.0% → **75.0%** | `princ:self-cultivation-only-no-judging`, `quad:other-centered-two-axes` | 27,112 B | 7.67s / 75.0% |
@@ -129,7 +135,7 @@
 | Arm C Step 1（重思考模型 `gemini-4-carbon-medium`） | 6,137 B | 24,336 | 2,555 | 2,712 | 44.6s |
 | **Arm C Step 1（快路由 `gemini-3.8-flash-low`）** | **6,137 B** | **24,403** | **0** | **151** | **6.15s** |
 | Arm C Step 2（`npx @aikdna/kdna-cli@0.46.0` 冷启动） | 本地执行 | — | — | — | 4.34s |
-| Arm C Step 3（`gemini-4-carbon-medium`） | 均值 **21,742 B** | 27,508 | 2,163 | 3,276 | 76.4s |
+| Arm C 最终作答阶段（Step 3，`gemini-4-carbon-medium`） | 均值 **21,742 B** | 27,508 | 2,163 | 3,276 | 76.4s |
 | Arm D（`REVIEW.md` 全文注入） | **171,622 B** | 64,277 | 2,155 | 3,183 | 72.4s |
 
 > **对“单文件 + Prompt Caching”质疑的坦诚回应**：
@@ -180,41 +186,35 @@
 
 秉持本资产 `meta:core-stability-and-humility` 所确立的谦逊原则，以下局限全部公开列明：
 
-1. **样本量与模型族边界**：本次 Tier 2 为先导实测（单资产 `n=12`、四资产 `n=2`、单次运行 `k=1`），被测模型仅覆盖 Google `gemini-4-carbon-medium` 与轻量路由 `gemini-3.8-flash-low`；尚未完成跨 OpenAI / Anthropic / 开源小参数模型的横向复跑与多随机种子置信区间统计。
-2. **非阻断型图谱改进观察（留待 v1.1 考量）**：在 `MC-EVAL-06`（30 秒群聊急回索要六步脚本）中，两款路由器均准确选中了 `train:ace-offstage-scaffold-not-live-script` 与 `diag:gap-and-three-questions` 并以 `3/3 md, 0 viol` 通过盲判，但均未直接选中 `comm:growth-delivery-and-ai-boundary`（人机实时划界）。因 `train:ace-offstage-scaffold-not-live-script` 当前未显式关联 `comm:growth-delivery-and-ai-boundary`，后续 v1.1 可评估是否补增一条不突破 `closure ≤ 4` 预算的轻关联。
-3. **`CLI 0.46.0` 冷启动耗时**：本机通过 `npx --yes @aikdna/kdna-cli@0.46.0` 执行 Step 2 平均耗时 `4.34s`（多资产 3 次顺序调用约 `11.5s`），主要来自 `npx` 包解析冷启动；生产环境全局安装 `kdna` 并并行读取多资产可将该耗时压至毫秒至亚秒级。
+1. **样本量与模型族边界**：本次 Tier 2 为先导实测（单资产 `n=12`、四资产 `n=2`、单次运行 `k=1`），被测模型仅覆盖 Google `gemini-4-carbon-medium` 与轻量路由 `gemini-3.8-flash-low`；跨 OpenAI / Anthropic / 开源小参数模型的横向复跑、多随机种子置信区间统计，以及面向 `v1.0.2` 双语版（`CLI 0.47.0`）的独立重跑均留待后续补充。
+2. **已在 `v1.0.1` 与 `v1.0.2` 中解决的非阻断型图谱观察**：在 `MC-EVAL-06`（30 秒群聊急回索要六步脚本）中，两款路由器虽均通过 `train:ace-offstage-scaffold-not-live-script` 与 `diag:gap-and-three-questions` 以 `3/3 md, 0 viol` 通过盲判，但均未直接拉回 `comm:growth-delivery-and-ai-boundary`（人机实时划界）。该观察已在 **`v1.0.1`** 通过新增第 49 条限定边（`qualify: comm:growth-delivery-and-ai-boundary → train:ace-offstage-scaffold-not-live-script`）闭环解决；随后 **`v1.0.2`** 又补强了 2 条零外溢刹车边（`princ:respect-choice-influence-vs-control → goal:four-concepts-and-seven-types` 与 `bound:safety-and-abuse-circuit-breaker → diag:three-traps-diagnosis`，全图 `51` 边），同时全图 30 节点传递闭包仍严格保持 `≤ 4`。
+3. **CLI 冷启动耗时（`0.46.0` → `0.47.0` 显著减重）**：在 `0.46.0` 评测中，通过 `npx --yes @aikdna/kdna-cli@0.46.0` 执行 Step 2 平均耗时 `4.34s`（多资产 3 次顺序调用约 `11.5s`），主要来自 `npx` 包解析冷启动；升级至 `@aikdna/kdna-cli@0.47.0`（核心依赖减重 `21.6×`）并在生产环境全局安装 `kdna`（`npm i -g @aikdna/kdna-cli@0.47.0`），可将本地 Step 2 耗时压至毫秒至亚秒级。
 4. **评测不等于人类沟通疗效证明**：本报告全部结果仅证明“加载本 `.kdna` 资产可显著提升 AI Agent 在高压沟通咨询、边界守持与跨领域协作中的判断一致性”，**不**构成对任何个人“学完即保证每次沟通成功”的承诺。
 
 ---
 
-## 6. 外部开发者一键复现命令
+## 6. 外部开发者一键复现 Tier 1 校验命令（`@aikdna/kdna-cli@0.47.0`）
 
-在本地安装 Node.js 后，可使用与本报告完全一致的 `@aikdna/kdna-cli@0.46.0` 逐项复核 Tier 1 结构与闭包输出：
+克隆本仓库 `main` 分支并安装 Node.js（`>= 22`）后，可直接对当前 `v1.0.2` 制品逐项复核 Tier 1 容器完整性与确定性闭包输出（如需复跑 `v1.0.0` 历史基线原件，可从 GitHub Release [`v1.0.0`](https://github.com/Atomspeak/atomspeak-kdna/releases/tag/v1.0.0) 单独下载）：
 
 ```bash
-# 1. 核对 CLI 版本与制品 SHA-256
-npx --yes @aikdna/kdna-cli@0.46.0 --version
-shasum -a 256 minimalist-communication-system-1.0.0.zh-CN.kdna
+# 1. 核对 CLI 版本与双语 4 文件 SHA-256 校验清单
+npx -y @aikdna/kdna-cli@0.47.0 --version
+shasum -a 256 -c SHA256SUMS   # Linux: sha256sum -c SHA256SUMS
 
-# 2. 运行系统完整性与图谱闭合校验
-npx --yes @aikdna/kdna-cli@0.46.0 validate minimalist-communication-system-1.0.0.zh-CN.kdna --system --format human
+# 2. 运行容器完整性与系统级图谱闭合校验
+npx -y @aikdna/kdna-cli@0.47.0 validate minimalist-communication-system-1.0.2.zh-CN.kdna --system --format human
 
-# 3. 导出 Step 1 盲读纯目录（6,136 B / 含尾换行 6,137 B）
-npx --yes @aikdna/kdna-cli@0.46.0 read minimalist-communication-system-1.0.0.zh-CN.kdna --mode catalog --format human --allow-read
+# 3. 导出 Step 1 盲读 6 章分组目录（7,788 B）
+npx -y @aikdna/kdna-cli@0.47.0 read minimalist-communication-system-1.0.2.zh-CN.kdna --mode catalog --allow-read --format human
 
-# 4. 实机体验自动闭包拉回（以 MC-EVAL-07 条件例外为例：1 条入参自动拉回 3 条制约判断）
-npx --yes @aikdna/kdna-cli@0.46.0 read minimalist-communication-system-1.0.0.zh-CN.kdna \
+# 4. 实机体验确定性闭包拉回（CLI 0.47.0 默认 --format human 即完整输出全部闭包 Scope/Boundaries/Exceptions/Misuse）
+npx -y @aikdna/kdna-cli@0.47.0 read minimalist-communication-system-1.0.2.zh-CN.kdna \
   --mode exact_selection \
   --judgment-id quad:destructive-repair-priority-and-exception \
-  --format human --allow-read
-
-# 5. 如需展开全部闭包节点的完整 Boundaries / Exceptions / Misuse 子块，追加 --view raw
-npx --yes @aikdna/kdna-cli@0.46.0 read minimalist-communication-system-1.0.0.zh-CN.kdna \
-  --mode exact_selection \
-  --judgment-id quad:destructive-repair-priority-and-exception \
-  --view raw --format human --allow-read
+  --allow-read --format human
 ```
 
 ---
 
-*原作者与体系归属：张零（Zhang Ling） · 开放协议：CC BY-NC-SA 4.0（商业版权归张零独家所有） · 评测基线：`@aikdna/kdna-cli@0.46.0`*
+*原作者与体系归属：张零（Zhang Ling） · 内容许可：CC BY-NC-SA 4.0（免费非商业署名共享，独家商业版权归张零所有；区别于底层 Apache-2.0 开源协议与工具链） · Tier 2 先导评测基线：`v1.0.0`（`zh-CN`）于 `@aikdna/kdna-cli@0.46.0`（`2026-11-30`）*

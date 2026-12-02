@@ -186,30 +186,30 @@
 
 秉持本资产 `meta:core-stability-and-humility` 所确立的谦逊原则，以下局限全部公开列明：
 
-1. **样本量与模型族边界**：本次 Tier 2 为先导实测（单资产 `n=12`、四资产 `n=2`、单次运行 `k=1`），被测模型仅覆盖 Google `gemini-4-carbon-medium` 与轻量路由 `gemini-3.8-flash-low`；跨 OpenAI / Anthropic / 开源小参数模型的横向复跑、多随机种子置信区间统计，以及面向 `v1.0.2` 双语版（`CLI 0.47.0`）的独立重跑均留待后续补充。
+1. **样本量与模型族边界**：本次 Tier 2 为先导实测（单资产 `n=12`、四资产 `n=2`、单次运行 `k=1`），被测模型仅覆盖 Google `gemini-4-carbon-medium` 与轻量路由 `gemini-3.8-flash-low`；跨 OpenAI / Anthropic / 开源小参数模型的横向复跑、多随机种子置信区间统计，以及面向 `v1.0.2` 双语版（`CLI 0.47.1`）的独立重跑均留待后续补充。
 2. **已在 `v1.0.1` 与 `v1.0.2` 中解决的非阻断型图谱观察**：在 `MC-EVAL-06`（30 秒群聊急回索要六步脚本）中，两款路由器虽均通过 `train:ace-offstage-scaffold-not-live-script` 与 `diag:gap-and-three-questions` 以 `3/3 md, 0 viol` 通过盲判，但均未直接拉回 `comm:growth-delivery-and-ai-boundary`（人机实时划界）。该观察已在 **`v1.0.1`** 通过新增第 49 条限定边（`qualify: comm:growth-delivery-and-ai-boundary → train:ace-offstage-scaffold-not-live-script`）闭环解决；随后 **`v1.0.2`** 又补强了 2 条零外溢刹车边（`princ:respect-choice-influence-vs-control → goal:four-concepts-and-seven-types` 与 `bound:safety-and-abuse-circuit-breaker → diag:three-traps-diagnosis`，全图 `51` 边），同时全图 30 节点传递闭包仍严格保持 `≤ 4`。
-3. **CLI 冷启动耗时（`0.46.0` → `0.47.0` 显著减重）**：在 `0.46.0` 评测中，通过 `npx --yes @aikdna/kdna-cli@0.46.0` 执行 Step 2 平均耗时 `4.34s`（多资产 3 次顺序调用约 `11.5s`），主要来自 `npx` 包解析冷启动；升级至 `@aikdna/kdna-cli@0.47.0`（核心依赖减重 `21.6×`）并在生产环境全局安装 `kdna`（`npm i -g @aikdna/kdna-cli@0.47.0`），可将本地 Step 2 耗时压至毫秒至亚秒级。
+3. **CLI 冷启动耗时（`0.46.0` → `0.47.1` 显著减重）**：在 `0.46.0` 评测中，通过 `npx --yes @aikdna/kdna-cli@0.46.0` 执行 Step 2 平均耗时 `4.34s`（多资产 3 次顺序调用约 `11.5s`），主要来自 `npx` 包解析冷启动；升级至当前推荐版本 `@aikdna/kdna-cli@0.47.1`（核心依赖自 `0.47.0` 起减重 `21.6×`）并在生产环境全局安装 `kdna`（`npm i -g @aikdna/kdna-cli@0.47.1`），可将本地 Step 2 耗时压至毫秒至亚秒级。
 4. **评测不等于人类沟通疗效证明**：本报告全部结果仅证明“加载本 `.kdna` 资产可显著提升 AI Agent 在高压沟通咨询、边界守持与跨领域协作中的判断一致性”，**不**构成对任何个人“学完即保证每次沟通成功”的承诺。
 
 ---
 
-## 6. 外部开发者一键复现 Tier 1 校验命令（`@aikdna/kdna-cli@0.47.0`）
+## 6. 外部开发者一键复现 Tier 1 校验命令（`@aikdna/kdna-cli@0.47.1`）
 
 克隆本仓库 `main` 分支并安装 Node.js（`>= 22`）后，可直接对当前 `v1.0.2` 制品逐项复核 Tier 1 容器完整性与确定性闭包输出（如需复跑 `v1.0.0` 历史基线原件，可从 GitHub Release [`v1.0.0`](https://github.com/Atomspeak/atomspeak-kdna/releases/tag/v1.0.0) 单独下载）：
 
 ```bash
 # 1. 核对 CLI 版本与双语 4 文件 SHA-256 校验清单
-npx -y @aikdna/kdna-cli@0.47.0 --version
+npx -y @aikdna/kdna-cli@0.47.1 --version
 shasum -a 256 -c SHA256SUMS   # Linux: sha256sum -c SHA256SUMS
 
 # 2. 运行容器完整性与系统级图谱闭合校验
-npx -y @aikdna/kdna-cli@0.47.0 validate minimalist-communication-system-1.0.2.zh-CN.kdna --system --format human
+npx -y @aikdna/kdna-cli@0.47.1 validate minimalist-communication-system-1.0.2.zh-CN.kdna --system --format human
 
 # 3. 导出 Step 1 盲读 6 章分组目录（7,788 B）
-npx -y @aikdna/kdna-cli@0.47.0 read minimalist-communication-system-1.0.2.zh-CN.kdna --mode catalog --allow-read --format human
+npx -y @aikdna/kdna-cli@0.47.1 read minimalist-communication-system-1.0.2.zh-CN.kdna --mode catalog --allow-read --format human
 
-# 4. 实机体验确定性闭包拉回（CLI 0.47.0 默认 --format human 即完整输出全部闭包 Scope/Boundaries/Exceptions/Misuse）
-npx -y @aikdna/kdna-cli@0.47.0 read minimalist-communication-system-1.0.2.zh-CN.kdna \
+# 4. 实机体验确定性闭包拉回（CLI 0.47.1 默认 --format human 即完整输出全部闭包 Scope/Boundaries/Exceptions/Misuse）
+npx -y @aikdna/kdna-cli@0.47.1 read minimalist-communication-system-1.0.2.zh-CN.kdna \
   --mode exact_selection \
   --judgment-id quad:destructive-repair-priority-and-exception \
   --allow-read --format human

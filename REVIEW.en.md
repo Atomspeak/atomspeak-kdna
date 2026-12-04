@@ -1,12 +1,12 @@
 # Minimalist Communication Judgment System
 
 - **Asset ID**: `asset:minimalist-communication-system`
-- **Version**: `1.0.2`
+- **Version**: `1.0.3`
 - **Judgments**: 30
 - **Languages**: en
 - **Author**: Zhang Ling
 - **License**: CC-BY-NC-SA-4.0
-- **Digest A**: `sha256:436e314234df…`
+- **Digest A**: `sha256:9fd5d1f6534b…`
 
 > An original communication judgment and self-cultivation system centered on choice, covering the nature of communication, the Three Traps, the Three Live Questions, Core Principles, the State Quadrant, the Goal Model, off-stage ACE practice boundaries, and the safety circuit breaker.
 
@@ -880,12 +880,13 @@
   - [qualify | qualified → qualifier] `meta:core-stability-and-humility` (Can anyone alter or rename Core Principles, the State Quadrant, or Goal Model—or pitch this system as proven sole communication law?) — System updates must keep the formal core stable and preserve epistemic humility, separating compatibility with reliable science from claims of direct clinical or empirical proof.
 
 ## 4. Sources
-- `src:book-2.0`: Minimalist Communication 2.0 — Zhang Ling, Zhejiang Science & Technology Press, 2025 (verified against the author's 2.0 manuscript source; does not claim page-by-page verification against the printed PDF)
-- `src:essay-13years`: Zhang Ling and Minimalist Communication: Thirteen Years of Mutual Shaping — Signed public essay by Zhang Ling, October 2026 (specific clauses on the Destructive-state exception and off-stage ACE positioning were updated by the author's November 2026 calibration)
-- `src:author-2026-revision`: Minimalist Communication Core Judgment System — 2026 Author Calibration — Authoritative November 2026 calibration by Zhang Ling finalizing core boundaries, the Destructive-state value-first exception, off-stage ACE positioning, and system evolution criteria
-- `src:covey-gap`: The 7 Habits of Highly Effective People (The Space Between Stimulus and Response) — Inspired by Stephen R. Covey; cited solely to credit the intellectual origin of 'the space between stimulus and response'
+- `src:book-2.0`: Minimalist Communication 2.0 — Zhang Ling, Zhejiang Science & Technology Press, 2025 (prepared from the author's 2.0 manuscript)
+- `src:essay-13years`: Zhang Ling and Minimalist Communication: Thirteen Years of Mutual Shaping — Signed public essay by Zhang Ling, October 2026 (selected boundary details updated in the November 2026 author edition)
+- `src:author-2026-revision`: Minimalist Communication Core Judgment System — 2026 Author Edition — Authoritative November 2026 edition by Zhang Ling finalizing core boundaries, the Destructive-state value-first exception, off-stage practice positioning, and evolution criteria
+- `src:covey-gap`: The 7 Habits of Highly Effective People (The Space Between Stimulus and Response) — Inspired by Stephen R. Covey; cited to credit the intellectual origin of 'the space between stimulus and response'
 
 ## 5. Revision History
-- **1.0.0 · 2026-11-30T01:32:00Z**: Initial public release of the Minimalist Communication Judgment System v1.0.0 (6 chapters, 30 judgments, 48 typed relationships, 6 conditional exceptions; Chinese edition).
-- **1.0.1 · 2026-12-02T03:30:00Z**: Upgraded to CLI 0.47.0 with provenance_mode, rights_holder, typed boundaries.effect (exclude/out_of_domain/limit), reasons.role (calibration), and checksums.json; added one comm:growth-delivery-and-ai-boundary -> train:ace-offstage-scaffold-not-live-script qualify edge (48 -> 49 edges, max closure strictly 4) and launched the isomorphic English edition.
-- **1.0.2 · 2026-12-02T11:00:00Z**: Fixed four logic and boundary gaps from the 2026-12-02 offline independent audit: added a minors/wards out_of_domain guardianship boundary to princ:respect-choice-influence-vs-control with synced statement wording; added two zero-spillover qualify brake edges (49 -> 51 edges; diag:three-traps-diagnosis closure 3 -> 4, goal:four-concepts-and-seven-types closure 2 -> 4, max closure strictly 4); added an explicit anti-misuse guard against demanding emotional validation on quad:other-centered-two-axes; replaced the off-stage replace_boundary exception on train:ace-offstage-scaffold-not-live-script with dual [exclude]+[limit] boundaries (reducing conditional exceptions 6 -> 5); and calibrated CC BY-NC-SA 4.0 public non-commercial sharing wording.
+- **1.0.0 · 2026-11-30T01:32:00Z**: Initial public release of the Minimalist Communication Judgment System (Chinese edition: 6 chapters, 30 core judgments).
+- **1.0.1 · 2026-12-02T03:30:00Z**: Introduced the 1:1 parallel English edition with embedded integrity checksums and structured boundary annotations.
+- **1.0.2 · 2026-12-02T11:00:00Z**: Clarified guardianship boundaries for minors, reinforced safety and ethics safeguards, and refined the off-stage scope of ACE practice.
+- **1.0.3 · 2026-12-04T08:00:00Z**: Refined asset-level overview, source attributions, and version history into natural reader-facing prose; all 30 core judgments and relationship structure remain unchanged.

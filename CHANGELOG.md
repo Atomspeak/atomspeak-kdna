@@ -4,20 +4,32 @@
 
 ---
 
+## [1.0.3] - 2026-12-04
+
+### 摘要
+- **面向读者的作品级表述润色**：全面清洗中英双语 `.kdna` 资产内的版本履历（`history`）、来源说明（`sources`）与归属表述，去掉面向内部工程校验的晦涩术语与防杠措辞，改为克制、自然的作品语言；同步重写 GitHub Release 下载页与双语 README 门面说明。
+- **核心判断与关系结构保持稳定**：30 条核心判断、51 条关系边、46 项类型化边界、60 条理由与 5 条条件例外 100% 保持不变，全图传递闭包仍严格 `≤ 4`。
+- **工具链与校验坐标**：由 `@aikdna/kdna-cli@0.47.1` 编译校验，保持 `min_loader_version: "0.37.11"` 与 `checksums: verified_document_2`，在 `KDNA Reader v0.3.6-build32` 及 `v0.3.4 (build 30)` 均零告警横幅打开。
+  - 简体中文：`minimalist-communication-system-1.0.3.zh-CN.kdna`（`3,511,586 B` / `3.35 MiB` · SHA-256 `9b9a791f165d2ed84fd1cf6700f58502fd411706bffdc624ce85a461c9270223` · 盲读目录 `7,788 B`）
+  - 原生英文：`minimalist-communication-system-1.0.3.en.kdna`（`3,545,518 B` / `3.38 MiB` · SHA-256 `9fd5d1f6534b4b23c0e04e1e51b6ef7809152142cd0fb03f7696f0af970996ca` · 盲读目录 `7,474 B`）
+  - 真实 `kdna diff`（`1.0.2 → 1.0.3`，中英一致）：`judgments: +0 -0 ~0 =30; conditions: +0 -0 ~0 =12; relations: +0 -0 ~0 =51; other declarations: +1 -0 ~7 =179`
+
+---
+
 ## [1.0.2] - 2026-12-02
 
-### 定位与发布亮点
-- **基于独立离线审计完成 4 项判断逻辑与图闭包加固 + OSI 许可口径全面校准**：在保持 6 章 30 条核心主干判断立场稳定的前提下，针对离线独立审计识别出的 4 处真实逻辑与边界缺口，在中文版（`minimalist-communication-system-1.0.2.zh-CN.kdna`）与英文版（`minimalist-communication-system-1.0.2.en.kdna`）上同步完成 **1:1 精确结构同构**修复并由 `@aikdna/kdna-cli@0.47.0` 重新编译发布；同步校准内容侧授权表述，明确区分 **底层 `Apache-2.0` 开源的 KDNA 协议与工具链** 与 **采用 `CC BY-NC-SA 4.0` 免费非商业公开共享（商业版权归张零独有）的《极简沟通》内容判断资产**。
+### 摘要
+- **边界与关联细化**：在保持 6 章 30 条核心主干稳定的前提下，于中英双语平行版同步完成四处细节完善：补充权益原则涉及未成年人与受监护对象的保护边界；新增 2 条安全与权益关联提示边（关系网由 49 条增至 51 条，全图最大闭包仍严格 `= 4`）；明确禁止反手拿状态象限向对方索取情绪价值；以原生双边界清晰表达 ACE 台下训练定位（结构化条件例外收敛为 5 条）；同步明确区分底层 `Apache-2.0` 开源协议工具链与 `CC BY-NC-SA 4.0` 免费非商业公开共享内容许可。
 - **双代内核零告警兼容延续**：维持 `min_loader_version: "0.37.11"`、容器内置 `checksums.json`（`checksums: verified_document_2`）与 `semantics: verified_whole_graph`，双语制品均通过 `@aikdna/kdna-cli@0.47.0`（`Core 0.37.12`）与冻结版桌面阅读器 `KDNA Reader v0.3.4 (build 30)` 同源内核（`Core 0.37.11`）冷重开全绿验证。
 
-### 核心语义与图闭包修复（经真实 `kdna diff` 核验）
-1. **补齐权益原则未成年人与受监护对象边界（`princ:respect-choice-influence-vs-control`）**：将 `boundaries` 升级为原生双元素 `[limit, out_of_domain]`——首条 `limit` 明确限定于成年人之间沟通中的选择权归属，新增 `out_of_domain` 条款明确涉及未成年人或受监护对象时，选择权范围须与其年龄、判断能力及法定安全监护保护义务相配，不能机械套用成年人自由说「不」原则；同步修订主陈述尾句保持正反双写一致。
-2. **新增 2 条零外溢 `qualify` 刹车边（`49 → 51` 边，全图闭包严格保持 `≤ 4`）**：
-   - `+ [qualify] princ:respect-choice-influence-vs-control -> goal:four-concepts-and-seven-types`（辨认影响、连接、协作三需求与七类目标时同步拉回对方说「不」的真实余地与信息真实防线，闭包 `2 → 4`）；
-   - `+ [qualify] bound:safety-and-abuse-circuit-breaker -> diag:three-traps-diagnosis`（归因三大困局与适用即时伤害豁免时，遇暴力、威胁、跟踪或胁迫控制立即拉回最高优先级人身安全熔断，闭包 `3 → 4`）；
-   - 更新后关系网络为 **`51` 条类型化边**（`conflict` 5 / `qualify` 28 / `support` 4 / `complement` 14，平均度数 `3.40`，`30/30` 全连通，`0` `support` 环、`0` 冲突重叠，其余 28 节点闭包不变，传递闭包分布 `size 1: 7 / size 2: 4 / size 3: 3 / size 4: 16`）。
-3. **补防状态象限反向索取情绪价值误用（`quad:other-centered-two-axes`）**：为严格守住全图传递闭包 `≤ 4` 上限不增跨章边，在 `misuse` 新增第 4 条（“反手拿状态象限向对方索取情绪价值，或抱怨对方没有照顾好自己的情绪”），并同步校对主陈述与 `boundaries` 保持双写一致。
-4. **消除 ACE 台下支架概念极性倒挂（`train:ace-offstage-scaffold-not-live-script`）**：移除原将台下本职用途写成 `replace_boundary` 豁免的倒置例外块（全资产条件例外由 6 条收敛为 **5 条真正条件例外**：`1 waive` + `4 replace_boundary`），改写为原生双边界 `[0] exclude`（严禁将 ACE 六步骤用作实时同步对话执行步骤或内心运行流程，改称“灵活循环”仍不成立）+ `[1] limit`（台下准备、异步写稿、演练或冷静复盘展开六步时允许评估先认未知，仍须守住“全力准备但不依赖于准备”及回到现场后依实时反馈调整），并同步校对主陈述。
+### 详细技术变更记录（经真实 `kdna diff` 核验）
+1. **权益原则补充未成年人与受监护对象边界（`princ:respect-choice-influence-vs-control`）**：将 `boundaries` 调整为 `[limit, out_of_domain]`——明确成年人沟通中的选择权范围，并注明涉及未成年人或受监护对象时须与年龄、判断能力及法定监护保护义务相配。
+2. **新增 2 条 `qualify` 关联边（`49 → 51` 边，全图闭包严格保持 `≤ 4`）**：
+   - `+ [qualify] princ:respect-choice-influence-vs-control -> goal:four-concepts-and-seven-types`（闭包 `2 → 4`）；
+   - `+ [qualify] bound:safety-and-abuse-circuit-breaker -> diag:three-traps-diagnosis`（闭包 `3 → 4`）；
+   - 更新后关系网络为 **`51` 条类型化边**（`conflict` 5 / `qualify` 28 / `support` 4 / `complement` 14，平均度数 `3.40`，`30/30` 全连通，传递闭包分布 `size 1: 7 / size 2: 4 / size 3: 3 / size 4: 16`）。
+3. **状态象限补充防误用条款（`quad:other-centered-two-axes`）**：在 `misuse` 新增明确条款禁止反手拿状态象限向对方索取情绪价值。
+4. **ACE 台下定位边界表达优化（`train:ace-offstage-scaffold-not-live-script`）**：改用原生双边界 `[0] exclude`（严禁搬入实时对话现场）+ `[1] limit`（台下准备与复盘范围），结构化条件例外收敛为 5 条（`1 waive` + `4 replace_boundary`）。
 5. **边界总数与谱系更新**：类型化边界升至 **`46` 项**（顶层 3 + 30 判断 43 = `9 exclude / 9 out_of_domain / 28 limit`），`60` 条理由保持 `25 calibration / 35 support`；`lineage` 升级为 `revised_from 1.0.1`，`history` 追加 `rev:1.0.2`；资产内归属声明同步校准为 `CC BY-NC-SA 4.0` 免费非商业公开共享。
 
 ### 真实 `kdna diff` 摘要（`1.0.1 → 1.0.2`，`@aikdna/kdna-cli@0.47.0`）

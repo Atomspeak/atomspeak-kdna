@@ -16,7 +16,7 @@
       "Zhang Ling"
     ],
     "language": "en",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "license": {
       "identifier": "CC-BY-NC-SA-4.0",
       "uri": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
@@ -25,33 +25,40 @@
     "lineage": [
       {
         "source_asset_id": "asset:minimalist-communication-system",
-        "source_version": "1.0.1",
+        "source_version": "1.0.2",
         "relationship": "revised_from"
       }
     ],
     "history": {
       "coverage": "complete",
-      "statement": "Revised from v1.0.0 through v1.0.1 to v1.0.2: building on v1.0.1's native boundary effects, rationale roles, and checksum upgrades, fixes four logic and boundary gaps identified in an offline independent audit (adding the minors/wards guardianship boundary to Rights, adding two zero-spillover safety and Rights qualify brake edges bringing the graph to 51 edges, adding an explicit anti-misuse guard against demanding emotional validation on the State Quadrant, and refactoring off-stage ACE positioning into dual [exclude]+[limit] boundaries so conditional exceptions narrow cleanly to 5 genuine exceptions), alongside 1:1 bilingual parity and OSI-accurate CC BY-NC-SA 4.0 wording.",
+      "statement": "Distilled by author Zhang Ling from thirteen years of research, writing, and practice, refined through multiple rounds of boundary calibration and bilingual editorial review.",
       "entries": [
         {
           "id": "rev:1.0.0",
           "version": "1.0.0",
           "at": "2026-11-30T01:32:00Z",
-          "summary": "Initial public release of the Minimalist Communication Judgment System v1.0.0 (6 chapters, 30 judgments, 48 typed relationships, 6 conditional exceptions; Chinese edition)."
+          "summary": "Initial public release of the Minimalist Communication Judgment System (Chinese edition: 6 chapters, 30 core judgments)."
         },
         {
           "id": "rev:1.0.1",
           "version": "1.0.1",
           "at": "2026-12-02T03:30:00Z",
           "previous": "rev:1.0.0",
-          "summary": "Upgraded to CLI 0.47.0 with provenance_mode, rights_holder, typed boundaries.effect (exclude/out_of_domain/limit), reasons.role (calibration), and checksums.json; added one comm:growth-delivery-and-ai-boundary -> train:ace-offstage-scaffold-not-live-script qualify edge (48 -> 49 edges, max closure strictly 4) and launched the isomorphic English edition."
+          "summary": "Introduced the 1:1 parallel English edition with embedded integrity checksums and structured boundary annotations."
         },
         {
           "id": "rev:1.0.2",
           "version": "1.0.2",
           "at": "2026-12-02T11:00:00Z",
           "previous": "rev:1.0.1",
-          "summary": "Fixed four logic and boundary gaps from the 2026-12-02 offline independent audit: added a minors/wards out_of_domain guardianship boundary to princ:respect-choice-influence-vs-control with synced statement wording; added two zero-spillover qualify brake edges (49 -> 51 edges; diag:three-traps-diagnosis closure 3 -> 4, goal:four-concepts-and-seven-types closure 2 -> 4, max closure strictly 4); added an explicit anti-misuse guard against demanding emotional validation on quad:other-centered-two-axes; replaced the off-stage replace_boundary exception on train:ace-offstage-scaffold-not-live-script with dual [exclude]+[limit] boundaries (reducing conditional exceptions 6 -> 5); and calibrated CC BY-NC-SA 4.0 public non-commercial sharing wording."
+          "summary": "Clarified guardianship boundaries for minors, reinforced safety and ethics safeguards, and refined the off-stage scope of ACE practice."
+        },
+        {
+          "id": "rev:1.0.3",
+          "version": "1.0.3",
+          "at": "2026-12-04T08:00:00Z",
+          "previous": "rev:1.0.2",
+          "summary": "Refined asset-level overview, source attributions, and version history into natural reader-facing prose; all 30 core judgments and relationship structure remain unchanged."
         }
       ]
     }
@@ -115,22 +122,22 @@
     {
       "id": "src:book-2.0",
       "title": "Minimalist Communication 2.0",
-      "identity": "Zhang Ling, Zhejiang Science & Technology Press, 2025 (verified against the author's 2.0 manuscript source; does not claim page-by-page verification against the printed PDF)"
+      "identity": "Zhang Ling, Zhejiang Science & Technology Press, 2025 (prepared from the author's 2.0 manuscript)"
     },
     {
       "id": "src:essay-13years",
       "title": "Zhang Ling and Minimalist Communication: Thirteen Years of Mutual Shaping",
-      "identity": "Signed public essay by Zhang Ling, October 2026 (specific clauses on the Destructive-state exception and off-stage ACE positioning were updated by the author's November 2026 calibration)"
+      "identity": "Signed public essay by Zhang Ling, October 2026 (selected boundary details updated in the November 2026 author edition)"
     },
     {
       "id": "src:author-2026-revision",
-      "title": "Minimalist Communication Core Judgment System — 2026 Author Calibration",
-      "identity": "Authoritative November 2026 calibration by Zhang Ling finalizing core boundaries, the Destructive-state value-first exception, off-stage ACE positioning, and system evolution criteria"
+      "title": "Minimalist Communication Core Judgment System — 2026 Author Edition",
+      "identity": "Authoritative November 2026 edition by Zhang Ling finalizing core boundaries, the Destructive-state value-first exception, off-stage practice positioning, and evolution criteria"
     },
     {
       "id": "src:covey-gap",
       "title": "The 7 Habits of Highly Effective People (The Space Between Stimulus and Response)",
-      "identity": "Inspired by Stephen R. Covey; cited solely to credit the intellectual origin of 'the space between stimulus and response'"
+      "identity": "Inspired by Stephen R. Covey; cited to credit the intellectual origin of 'the space between stimulus and response'"
     }
   ],
   "sections": [

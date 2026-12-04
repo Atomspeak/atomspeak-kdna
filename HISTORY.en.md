@@ -103,7 +103,7 @@ In October 2026, Zhang Ling published two long essays tracing the full decade-pl
 5. **Establishing *Stable Core, Evolving Practice* and *Epistemic Humility***  
    The formal core architecture (Choice, Three Traps, Three Live Questions, four principles, two-axis State Quadrant, Goal Model's 3 needs / 7 types / 12 pathways, ACE's 3 tasks / 6 steps) remains stable while situational practices evolve with evidence—without ever burying the core. Equally, the system practices epistemic humility: honoring classic traditions (*Nonviolent Communication*, *Crucial Conversations*), holding **Usefulness First, Simplicity Second**, stripping away unverified brain-percentage or habit-day claims, and baking four self-evaluation criteria directly into the system itself.
 
-In the same month, Zhang Ling made a decisive openness commitment: setting aside earlier plans to keep the underlying judgment framework behind closed licensing, and releasing the full core system publicly as `.kdna` (`v1.0.0` in Chinese on `2026-11-30`, followed on `2026-12-02` by bilingual `v1.0.1` on `CLI 0.47.0` and hardened `v1.0.2` with 51 typed edges, 5 true conditional exceptions, and full OSI license alignment).
+In the same month, Zhang Ling made a decisive openness commitment: setting aside earlier plans to keep the underlying judgment framework behind closed licensing, and releasing the full core system publicly as `.kdna`—starting with the Chinese edition on November 30, 2026, followed by the 1:1 parallel bilingual editions (`v1.0.3`).
 
 ---
 
@@ -117,7 +117,7 @@ In the same month, Zhang Ling made a decisive openness commitment: setting aside
 | **2020-04** | Published *Minimalist Communication* (`1.0`, China Textile & Apparel Press) | First complete printed presentation of the original framework |
 | **2025-03** | Published *Minimalist Communication 2.0* (Zhejiang Science & Technology Press; substantially rewritten from a blank draft) | Refined foundation from goals to **Needs** (3 needs, 7 types, 12 pathways); completed 8 quadrant pathways & ACE |
 | **2025–2026** | Deep human–AI collaboration; exploratory draft `3.0` → deliberate pause on draft `4.0` → return to first principles | Crystallized **The Three Traps**, **The Raft for Crossing**, **Choice** as center, and **The Three Live Questions**; repeated AI subject-flipping sparked `.kdna` |
-| **2026-11 / 12** | Completed full calibration, publicly released `v1.0.0` (`zh-CN`), and published bilingual `v1.0.1` / `v1.0.2` (`en` + `zh-CN` on `CLI 0.47.0`) | Locked off-stage ACE boundary, Value-First repair exception, two automatic reactions, *The Growing Self*, epistemic humility, and 51-edge audit hardening into verifiable public `.kdna` assets |
+| **2026-11 / 12** | Completed full system calibration and publicly released the bilingual `.kdna` editions (current `v1.0.3`) | Finalized off-stage ACE boundary, Value-First repair exception, two automatic reactions, *The Growing Self*, and epistemic humility as verifiable public `.kdna` assets |
 
 ### Restraint in `v1.0.x` and Road Ahead
 

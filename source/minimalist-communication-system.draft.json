@@ -16,7 +16,7 @@
       "张零"
     ],
     "language": "zh-CN",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "license": {
       "identifier": "CC-BY-NC-SA-4.0",
       "uri": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
@@ -25,33 +25,40 @@
     "lineage": [
       {
         "source_asset_id": "asset:minimalist-communication-system",
-        "source_version": "1.0.1",
+        "source_version": "1.0.2",
         "relationship": "revised_from"
       }
     ],
     "history": {
       "coverage": "complete",
-      "statement": "由 v1.0.0 经 v1.0.1 修订升级至 v1.0.2：在 v1.0.1 原生边界/理由/校验升级基础上，依据离线独立审计修复 4 处逻辑与边界缺口（补齐权益原则未成年人与受监护对象边界、新增 2 条零外溢安全与权益刹车边使关系网升至 51 条、在状态象限自身误用清单补防反手索取情绪价值、以双边界 [exclude]+[limit] 重构 ACE 台下定位消除极性倒挂并将条件例外收敛为 5 条真正例外），同步完成中英 1:1 同构与 OSI 许可口径校准。",
+      "statement": "《极简沟通判断系统》由作者张零基于十三年研究与教学实践原创提炼，经多轮边界打磨与中英双语审校，形成当前中英平行版本。",
       "entries": [
         {
           "id": "rev:1.0.0",
           "version": "1.0.0",
           "at": "2026-11-30T01:32:00Z",
-          "summary": "首次公开发布《极简沟通判断系统》v1.0.0（6 章 × 30 条判断 × 48 条关系边 × 6 项条件例外）。"
+          "summary": "首次公开发布《极简沟通判断系统》中文版（6 章 30 条核心判断）。"
         },
         {
           "id": "rev:1.0.1",
           "version": "1.0.1",
           "at": "2026-12-02T03:30:00Z",
           "previous": "rev:1.0.0",
-          "summary": "升级至 CLI 0.47.0 编译并启用 provenance_mode、rights_holder、语义化 boundaries.effect（exclude/out_of_domain/limit）、reasons.role（calibration）与 checksums.json；新增 1 条 comm:growth-delivery-and-ai-boundary -> train:ace-offstage-scaffold-not-live-script 限定边（48→49 边，全图最大闭包严格保持 4）。"
+          "summary": "推出中英双语平行版，并增强内置完整性校验与结构化边界表达。"
         },
         {
           "id": "rev:1.0.2",
           "version": "1.0.2",
           "at": "2026-12-02T11:00:00Z",
           "previous": "rev:1.0.1",
-          "summary": "依据 2026-12-02 离线独立审计修复 4 项判断逻辑与边界缺口：princ:respect-choice-influence-vs-control 补齐未成年人/受监护对象 out_of_domain 边界并同步核校正文；新增 2 条零外溢 qualify 刹车边（49→51 边，diag:three-traps-diagnosis 闭包 3→4、goal:four-concepts-and-seven-types 闭包 2→4，全图最大闭包严格保持 4）；quad:other-centered-two-axes 自身误用清单补防反手索取情绪价值；train:ace-offstage-scaffold-not-live-script 移除台下用途的 replace_boundary 例外并改写为 [exclude]+[limit] 双边界（全资产条件例外 6→5）；同步校准 CC BY-NC-SA 4.0 免费非商业公开共享表述。"
+          "summary": "补充未成年人监护场景说明与安全关联提示，进一步明确状态象限与台下训练的使用界限。"
+        },
+        {
+          "id": "rev:1.0.3",
+          "version": "1.0.3",
+          "at": "2026-12-04T08:00:00Z",
+          "previous": "rev:1.0.2",
+          "summary": "润色作品级说明、来源注记与版本履历表述，以更清晰克制的作品语言面向读者；30 条核心判断与关系结构保持稳定。"
         }
       ]
     }
@@ -68,13 +75,13 @@
     "id": "zhangling",
     "name": "张零",
     "kind": "person",
-    "statement": "本判断系统由张零原创并享有完整著作权与独家商业版权；个人学习、个人 AI 挂载与非商业署名共享按 CC BY-NC-SA 4.0 协议免费非商业公开共享，商业课程、商业培训或商业产品内置须获作者书面授权。文中提及的外部思想启发（如斯蒂芬·柯维关于「刺激与回应之间的间隙」）已单独归功于对应来源，其原作权利归原作者所有。本文件由作者主导审定并借助 AI 工具完成结构化编排，AI 不作为独立作者。"
+    "statement": "本判断系统由张零原创并享有完整著作权与独家商业版权；个人学习、个人 AI 助手挂载及非商业署名共享适用 CC BY-NC-SA 4.0 协议，商业课程、商业培训或商业产品内置须获作者书面授权。文中提及的外部思想启发（如斯蒂芬·柯维关于「刺激与回应之间的间隙」）均已单独归功，原权利归原作者所有。本文件由作者主导审定，AI 工具仅用于结构编排与校验，不作为独立作者。"
   },
   "rights_holder": {
     "id": "zhangling",
     "name": "张零",
     "kind": "person",
-    "statement": "张零享有《极简沟通判断系统》的完整著作权与独家商业版权；个人学习、个人 AI 挂载与非商业署名共享按 CC BY-NC-SA 4.0 协议免费非商业公开共享，商业课程、商业培训或商业产品内置须获作者书面授权。"
+    "statement": "张零享有《极简沟通判断系统》的完整著作权与独家商业版权；个人学习、个人 AI 助手挂载及非商业署名共享适用 CC BY-NC-SA 4.0 协议，商业课程、商业培训或商业产品内置须获作者书面授权。"
   },
   "highest_question": "在重要而困难的沟通分叉口，人如何不被未经审视的旧自动反应带走，重新看见信念、对象与需求，在守住边界与现实条件的前提下作出合适选择并持续修炼？",
   "boundaries": [
@@ -115,22 +122,22 @@
     {
       "id": "src:book-2.0",
       "title": "极简沟通 2.0",
-      "identity": "张零著，浙江科学技术出版社，2025（以作者 2.0 书稿底本为核对依据，不声称逐页校对印刷版 PDF）"
+      "identity": "张零著，浙江科学技术出版社，2025（依据作者 2.0 书稿底本整理）"
     },
     {
       "id": "src:essay-13years",
       "title": "张零与《极简沟通》：一场13年的彼此成就",
-      "identity": "张零公开署名文章，2026-10（局部关于破坏型例外与 ACE 定位已由作者 2026-11 最新校准定稿修订）"
+      "identity": "张零公开署名文章，2026 年 10 月（部分边界细则已依 2026 年 11 月作者定稿更新）"
     },
     {
       "id": "src:author-2026-revision",
-      "title": "《极简沟通》核心判断体系 2026 年作者最新校准定稿",
-      "identity": "张零于 2026 年 11 月定稿发布的《极简沟通》核心边界、破坏型状态路线例外、ACE 台下训练定位与系统演进准则最新作者口径"
+      "title": "《极简沟通》核心判断体系 2026 年作者定稿",
+      "identity": "张零于 2026 年 11 月审定发布的《极简沟通》核心边界、破坏型修复例外、台下训练定位与体系演进准则"
     },
     {
       "id": "src:covey-gap",
       "title": "高效能人士的七个习惯（刺激与回应之间的间隙）",
-      "identity": "斯蒂芬·柯维（Stephen R. Covey）著作启发，仅用于归功「刺激与回应之间的间隙」概念渊源"
+      "identity": "斯蒂芬·柯维（Stephen R. Covey）著作启发，用于归功「刺激与回应之间的间隙」这一概念渊源"
     }
   ],
   "sections": [

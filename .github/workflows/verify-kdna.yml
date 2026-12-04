@@ -20,8 +20,8 @@ jobs:
     runs-on: ubuntu-latest
     env:
       KDNA_CLI: "@aikdna/kdna-cli@0.47.1"
-      ZH_ASSET: "minimalist-communication-system-1.0.2.zh-CN.kdna"
-      EN_ASSET: "minimalist-communication-system-1.0.2.en.kdna"
+      ZH_ASSET: "minimalist-communication-system-1.0.3.zh-CN.kdna"
+      EN_ASSET: "minimalist-communication-system-1.0.3.en.kdna"
       ZH_DRAFT: "source/minimalist-communication-system.draft.json"
       EN_DRAFT: "source/minimalist-communication-system.en.draft.json"
 

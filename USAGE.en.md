@@ -4,13 +4,13 @@
 
 The *Minimalist Communication Judgment System* (`v1.0.3`, released in parallel **English** `minimalist-communication-system-1.0.3.en.kdna` and **Chinese** `minimalist-communication-system-1.0.3.zh-CN.kdna` editions) serves two audiences: **human readers** (offline study of the full architecture and topology) and **AI Agents / developers** (task-scoped selection with deterministic "accelerator–brake" graph closure). Every official tool and local reading workflow is **permanently account-free** and runs completely offline.
 
-> **`v1.0.3` Artifact Coordinates (Built & Verified with `@aikdna/kdna-cli@0.47.1`)**:
+> **`v1.0.3` Artifact Coordinates (Built with `@aikdna/kdna-cli@0.47.1` · Verified & Recommended Runtime `@aikdna/kdna-cli@0.47.4`)**:
 > - Official Public GitHub Repository: [`https://github.com/Atomspeak/atomspeak-kdna`](https://github.com/Atomspeak/atomspeak-kdna)
 > - Official Bilingual Homepage: [`https://atomspeak.github.io/?lang=en`](https://atomspeak.github.io/?lang=en)
 > - **English `.kdna`**: `minimalist-communication-system-1.0.3.en.kdna` (`3,545,518 B` / `3.38 MiB`, SHA-256 `9fd5d1f6534b4b23c0e04e1e51b6ef7809152142cd0fb03f7696f0af970996ca`) · Catalog: `7,474 B` (`3.94%` of review) · Source: `source/minimalist-communication-system.en.draft.json` (`177,457 B`) · Review sheet: `REVIEW.en.md` (`189,484 B` / `893` lines)
 > - **Chinese `.kdna`**: `minimalist-communication-system-1.0.3.zh-CN.kdna` (`3,511,586 B` / `3.35 MiB`, SHA-256 `9b9a791f165d2ed84fd1cf6700f58502fd411706bffdc624ce85a461c9270223`) · Catalog: `7,788 B` (`4.31%` of review) · Source: `source/minimalist-communication-system.draft.json` (`161,164 B`) · Review sheet: `REVIEW.md` (`180,541 B` / `892` lines)
 > - Checksum Manifest: `SHA256SUMS` (macOS: `shasum -a 256 -c SHA256SUMS` · Linux: `sha256sum -c SHA256SUMS`)
-> - Recommended Runtime: **`@aikdna/kdna-cli@0.47.1`** & **`@aikdna/kdna-mcp-server@0.8.6`** (`Core 0.37.12` + `Read 0.13.6`, `21.6×` lighter than `0.46.0`; `51` typed edges, `46` typed boundaries, `5` conditional exceptions, `checksums: verified_document_2`, `rights_holder`, `lineage`/`history`, `min_loader_version: "0.37.11"` zero-banner compatible with `KDNA Reader v0.3.6-build32` and frozen `v0.3.4 build 30`)
+> - Recommended Runtime: **`@aikdna/kdna-cli@0.47.4`** & **`@aikdna/kdna-mcp-server@0.8.9`** (`Core 0.37.14` + `Read 0.13.8`; `51` typed edges, `46` typed boundaries, `5` conditional exceptions, `checksums: verified_document_2`, `rights_holder`, `lineage`/`history`, `min_loader_version: "0.37.11"` zero-banner compatible with `KDNA Reader v0.3.7-build33` and frozen `v0.3.4 build 30`)
 > - Artifact Size Note (`~3.5 MB`): Compiled `.kdna` binaries (`3.35–3.38 MiB`) are ~20× larger than the plain JSON drafts because Container `0.6.0` uses uncompressed `STORED` packaging to support deterministic slice reads; deterministic container compression is evolving upstream in **`RFC-0024`** ([`aikdna/kdna#484`](https://github.com/aikdna/kdna/issues/484)).
 
 ---
@@ -19,7 +19,7 @@ The *Minimalist Communication Judgment System* (`v1.0.3`, released in parallel *
 
 - **When plain Markdown is enough**: If you only want an AI assistant to remember three to five personal writing habits, meeting preferences, or loose reading notes, a short Markdown file is simpler and better—you do not need `.kdna`.
 - **When `.kdna` earns its keep**:
-  1. **System-level tension & deterministic "Accelerator–Brake" closure**: When dozens of equally valid principles check and balance one another (*"I am responsible for my own emotions"* vs. *"never excuse another person's harm"*; *"usually address emotion first"* vs. *"deliver value first when meandering talk wastes time"*), the typed relationship graph automatically pulls every paired brake whenever an Agent selects an accelerator. On **`@aikdna/kdna-cli@0.47.1`**, default `--format human` (and `--compact` JSON) preserves **full closure `Scope`, `Boundaries`, `Exceptions`, `Misuse`, and inline `Qualified by:` links** out of the box—no `--view raw` workaround required.
+  1. **System-level tension & deterministic "Accelerator–Brake" closure**: When dozens of equally valid principles check and balance one another (*"I am responsible for my own emotions"* vs. *"never excuse another person's harm"*; *"usually address emotion first"* vs. *"deliver value first when meandering talk wastes time"*), the typed relationship graph automatically pulls every paired brake whenever an Agent selects an accelerator. On **`@aikdna/kdna-cli@0.47.4`**, default `--format human` (and `--compact` JSON) preserves **full closure `Scope`, `Boundaries`, `Exceptions`, `Misuse`, and inline `Qualified by:` links** out of the box—no `--view raw` workaround required.
   2. **Hard stage isolation & safety valves**: Stops an Agent from dragging the off-stage **ACE** training scaffold into a live argument, enforces anti-mind-reading verification when facts are missing, protects clear expression from needless rewriting, and trips the **Absolute Safety Circuit Breaker** on violence or coercion.
   3. **Multi-asset composition without dilution**: When loading communication, writing, engineering review, and compliance systems together, reading each asset's compact catalog (`~7–8 KB`) before pulling only directly governing judgments prevents hundreds of flat rules from colliding or hitting host message limits.
   4. **Portable, auditable authorship**: Lives locally outside any single chat vendor, renders cleanly for humans in **KDNA Reader**, and audits version changes semantically via `kdna diff` before upgrading.
@@ -31,11 +31,11 @@ The *Minimalist Communication Judgment System* (`v1.0.3`, released in parallel *
 
 ### Option A: Desktop **KDNA Reader** (macOS Apple Silicon, Recommended)
 
-**KDNA Reader** is a permanently free, offline read-only desktop app (recommended release `v0.3.6-build32`, Apple Silicon `arm64`, Apple-notarized; `v1.0.3` targets `min_loader_version: "0.37.11"` and opens with **0 warning banners** on both `v0.3.6-build32` and the frozen `v0.3.4 build 30` baseline):
+**KDNA Reader** is a permanently free, offline read-only desktop app (recommended release `v0.3.7-build33`, Apple Silicon `arm64`, Apple-notarized; `v1.0.3` targets `min_loader_version: "0.37.11"` and opens with **0 warning banners** on both `v0.3.7-build33` and the frozen `v0.3.4 build 30` baseline):
 
 1. **Account-free download**:
    - Official page: [`https://aikdna.com/en/downloads`](https://aikdna.com/en/downloads) (Chinese: [`https://aikdna.com/zh/downloads`](https://aikdna.com/zh/downloads))
-   - GitHub public mirror & SHA-256 verification: [`https://github.com/aikdna/kdna-reader-releases/releases/tag/v0.3.6-build32`](https://github.com/aikdna/kdna-reader-releases/releases/tag/v0.3.6-build32)
+   - GitHub public mirror & SHA-256 verification: [`https://github.com/aikdna/kdna-reader-releases/releases/tag/v0.3.7-build33`](https://github.com/aikdna/kdna-reader-releases/releases/tag/v0.3.7-build33)
 2. **Open offline without logging in**:
    - Drag `minimalist-communication-system-1.0.3.en.kdna` (or `.zh-CN.kdna`) onto KDNA Reader, or run:
      ```bash
@@ -50,19 +50,19 @@ The *Minimalist Communication Judgment System* (`v1.0.3`, released in parallel *
 
 ### Option B: Windows, Linux, Mobile, or Browser Reading
 
-Open [`REVIEW.en.md`](REVIEW.en.md) (or [`REVIEW.md`](REVIEW.md) in Chinese) directly in this repository—exported byte-for-byte via `@aikdna/kdna-cli@0.47.0 review` (and verified byte-identical under `@aikdna/kdna-cli@0.47.1`) with all 6 chapter headings, 30 judgments, conditional exceptions, misuse warnings, and typed relations intact.
+Open [`REVIEW.en.md`](REVIEW.en.md) (or [`REVIEW.md`](REVIEW.md) in Chinese) directly in this repository—exported byte-for-byte via `@aikdna/kdna-cli@0.47.1 review` (and verified byte-identical under `@aikdna/kdna-cli@0.47.4`) with all 6 chapter headings, 30 judgments, conditional exceptions, misuse warnings, and typed relations intact.
 
 ---
 
-## 3. Track 2: For AI Agents & Developers (`@aikdna/kdna-cli@0.47.1`)
+## 3. Track 2: For AI Agents & Developers (`@aikdna/kdna-cli@0.47.4`)
 
 ### 3.1 Prerequisites (macOS / Linux / Windows · Account-Free)
 
 - **Node.js `>= 22`** (`node -v`).
-- No global installation required: invoke directly with `npx -y @aikdna/kdna-cli@0.47.1` (or install globally with `npm i -g @aikdna/kdna-cli@0.47.1` to eliminate `npx` startup overhead).
+- No global installation required: invoke directly with `npx -y @aikdna/kdna-cli@0.47.4` (or install globally with `npm i -g @aikdna/kdna-cli@0.47.4` to eliminate `npx` startup overhead).
 - **Mainland China mirror fallback**: Prefer the official npm registry; *only* if `registry.npmjs.org` times out, place `--registry=https://registry.npmmirror.com` **before** `-y`:
   ```bash
-  npx --registry=https://registry.npmmirror.com -y @aikdna/kdna-cli@0.47.1 --version
+  npx --registry=https://registry.npmmirror.com -y @aikdna/kdna-cli@0.47.4 --version
   ```
 
 ### 3.2 Standard Two-Step CLI Workflow (Verify Checksums → Catalog → Exact Selection)
@@ -77,68 +77,68 @@ shasum -a 256 -c SHA256SUMS   # macOS
 # sha256sum -c SHA256SUMS     # Linux
 
 # 1. Environment self-check (available since CLI 0.47.0)
-npx -y @aikdna/kdna-cli@0.47.1 doctor --format human
+npx -y @aikdna/kdna-cli@0.47.4 doctor --format human
 
 # 2. Inspect metadata, embedded checksums (verified_document_2), and loader compatibility
-npx -y @aikdna/kdna-cli@0.47.1 inspect minimalist-communication-system-1.0.3.en.kdna --format human
+npx -y @aikdna/kdna-cli@0.47.4 inspect minimalist-communication-system-1.0.3.en.kdna --format human
 
 # 3. Validate container structure and full system graph (0 cycles, 0 conflicting edge overlaps)
-npx -y @aikdna/kdna-cli@0.47.1 validate minimalist-communication-system-1.0.3.en.kdna --system --format human
+npx -y @aikdna/kdna-cli@0.47.4 validate minimalist-communication-system-1.0.3.en.kdna --system --format human
 
 # 4. Step 1: Read the lightweight 6-chapter catalog first
-npx -y @aikdna/kdna-cli@0.47.1 read minimalist-communication-system-1.0.3.en.kdna \
+npx -y @aikdna/kdna-cli@0.47.4 read minimalist-communication-system-1.0.3.en.kdna \
   --mode catalog --allow-read --format human
 
 # 5. Step 2: Fetch only the 1–5 governing judgment IDs for the current task
-#    CLI 0.47.1 renders full Scope, Boundaries, Exceptions, Misuse, and inline Qualified by:
+#    CLI 0.47.4 renders full Scope, Boundaries, Exceptions, Misuse, and inline Qualified by:
 #    links for both selected judgments AND automatically pulled closure brakes by default.
-npx -y @aikdna/kdna-cli@0.47.1 read minimalist-communication-system-1.0.3.en.kdna \
+npx -y @aikdna/kdna-cli@0.47.4 read minimalist-communication-system-1.0.3.en.kdna \
   --mode exact_selection \
   --judgment-id diag:pseudo-choice-and-anti-script,quad:destructive-repair-priority-and-exception \
   --allow-read --format human
 ```
 
 > **Format & Zero-Selection Rules**:
-> - Choose **either** `--format human` (for Agent conversation context or human inspection) **or** `--compact` (for lean structured JSON preserving full closure constraints)—**never combine `--compact` with `--format human`** (`CLI 0.47.1` explicitly rejects the conflict with `KDNA_ARGUMENT_CONFLICT`).
+> - Choose **either** `--format human` (for Agent conversation context or human inspection) **or** `--compact` (for lean structured JSON preserving full closure constraints)—**never combine `--compact` with `--format human`** (`CLI 0.47.4` explicitly rejects the conflict with `KDNA_ARGUMENT_CONFLICT`).
 > - If **0** catalog judgments apply to the user's current task, **selecting 0 judgments is completely valid**—do not force unrelated rules onto unrelated work.
 
-### 3.3 `CLI 0.47.1` Capabilities: Chapter Reads, Multi-Asset Catalogs, Diagnostics & Semantic Diff
+### 3.3 `CLI 0.47.4` Capabilities: Chapter Reads, Multi-Asset Catalogs, Diagnostics & Semantic Diff
 
 ```bash
 # Read one authored chapter cleanly by section ID
 # Available section IDs: sec:essence-and-choice, sec:traps-and-gap, sec:core-principles,
 # sec:state-quadrant, sec:goal-model, sec:training-boundaries-meta
-npx -y @aikdna/kdna-cli@0.47.1 read minimalist-communication-system-1.0.3.en.kdna \
+npx -y @aikdna/kdna-cli@0.47.4 read minimalist-communication-system-1.0.3.en.kdna \
   --section sec:state-quadrant --allow-read --format human
 
 # Inspect multiple explicitly authorized .kdna catalogs in one call (no directory scanning)
-npx -y @aikdna/kdna-cli@0.47.1 read \
+npx -y @aikdna/kdna-cli@0.47.4 read \
   --assets minimalist-communication-system-1.0.3.en.kdna,/path/to/second-asset.kdna \
   --mode catalog --allow-read --format human
 
 # Explain any CLI diagnostic or error code
-npx -y @aikdna/kdna-cli@0.47.1 explain LOADER_VERSION_UNSUPPORTED
+npx -y @aikdna/kdna-cli@0.47.4 explain LOADER_VERSION_UNSUPPORTED
 
 # Export a 6-chapter human review sheet (byte-exact match to REVIEW.en.md; never overwrites existing files)
-npx -y @aikdna/kdna-cli@0.47.1 review minimalist-communication-system-1.0.3.en.kdna \
+npx -y @aikdna/kdna-cli@0.47.4 review minimalist-communication-system-1.0.3.en.kdna \
   --allow-read --format human --output local-review.en.md
 
 # Audit semantic differences and downstream affected judgments before upgrading to a new release
-npx -y @aikdna/kdna-cli@0.47.1 diff \
+npx -y @aikdna/kdna-cli@0.47.4 diff \
   minimalist-communication-system-1.0.3.en.kdna \
   /path/to/next-release.en.kdna --format human
 ```
 
 ---
 
-## 4. Copy-Paste Prompts & Optional Local MCP (`0.8.6`)
+## 4. Copy-Paste Prompts & Optional Local MCP (`0.8.9`)
 
 ### 4.1 Terminal / IDE AI Agents (Claude Code, Codex, Cursor, Antigravity, OpenCode)
 
 After cloning the repository, paste this prompt (replacing the file path and your situation):
 
 ```text
-Please consult https://aikdna.com/use.md and use the local CLI `npx -y @aikdna/kdna-cli@0.47.1` to read my local Minimalist Communication Judgment System file:
+Please consult https://aikdna.com/use.md and use the local CLI `npx -y @aikdna/kdna-cli@0.47.4` to read my local Minimalist Communication Judgment System file:
 <PATH_TO_REPO>/minimalist-communication-system-1.0.3.en.kdna
 
 Follow these rules strictly:
@@ -163,9 +163,9 @@ Attached is Zhang Ling's Minimalist Communication Judgment System (v1.0.3). Plea
 - At any sign of violence, coercion, stalking, or unlawful harm, stop relational repair advice immediately and prioritize physical safety and professional help.
 ```
 
-### 4.3 Optional Local Read-Only Multi-Asset MCP (`@aikdna/kdna-mcp-server@0.8.6`)
+### 4.3 Optional Local Read-Only Multi-Asset MCP (`@aikdna/kdna-mcp-server@0.8.9`)
 
-For MCP-native hosts that prefer a local read-only stdio server instead of shell execution, **`@aikdna/kdna-mcp-server@0.8.6`** (bound directly to **`@aikdna/kdna-cli@0.47.1`** / `Core 0.37.12` / `Read 0.13.6`) supports both single-asset binding and **explicit repeatable `--asset` multi-asset allowlists** (zero directory scanning):
+For MCP-native hosts that prefer a local read-only stdio server instead of shell execution, **`@aikdna/kdna-mcp-server@0.8.9`** (bound directly to **`@aikdna/kdna-cli@0.47.4`** / `Core 0.37.12` / `Read 0.13.6`) supports both single-asset binding and **explicit repeatable `--asset` multi-asset allowlists** (zero directory scanning):
 
 ```json
 {
@@ -174,7 +174,7 @@ For MCP-native hosts that prefer a local read-only stdio server instead of shell
       "command": "npx",
       "args": [
         "-y",
-        "@aikdna/kdna-mcp-server@0.8.6",
+        "@aikdna/kdna-mcp-server@0.8.9",
         "--asset",
         "/absolute/path/to/minimalist-communication-system-1.0.3.en.kdna",
         "--asset",
@@ -199,15 +199,15 @@ Both canonical declarative sources (`source/minimalist-communication-system.en.d
 cp source/minimalist-communication-system.en.draft.json my-custom-draft.json
 
 # 2. Validate structure and authoring craft (0 errors + 0 advisories)
-npx -y @aikdna/kdna-cli@0.47.1 validate-input my-custom-draft.json --format human
+npx -y @aikdna/kdna-cli@0.47.4 validate-input my-custom-draft.json --format human
 
 # 3. Compile atomically to a new file (generates checksums.json and 0644 permissions automatically)
-npx -y @aikdna/kdna-cli@0.47.1 create --draft my-custom-draft.json \
+npx -y @aikdna/kdna-cli@0.47.4 create --draft my-custom-draft.json \
   --output my-custom-comm-1.0.3.en.kdna --allow-create --format human
 
 # 4. Validate the full system graph and audit semantic differences against official v1.0.3
-npx -y @aikdna/kdna-cli@0.47.1 validate my-custom-comm-1.0.3.en.kdna --system --format human
-npx -y @aikdna/kdna-cli@0.47.1 diff \
+npx -y @aikdna/kdna-cli@0.47.4 validate my-custom-comm-1.0.3.en.kdna --system --format human
+npx -y @aikdna/kdna-cli@0.47.4 diff \
   minimalist-communication-system-1.0.3.en.kdna \
   my-custom-comm-1.0.3.en.kdna --format human
 ```
@@ -215,7 +215,7 @@ npx -y @aikdna/kdna-cli@0.47.1 diff \
 If you add private personal notes to your own local derivative and want offline AEAD encryption (account-free, zero cloud storage), use `--password-prompt` (interactive hidden TTY input) or `--password-env <VAR>` (never place passphrases in shell arguments or chat):
 
 ```bash
-npx -y @aikdna/kdna-cli@0.47.1 protect my-custom-comm-1.0.3.en.kdna \
+npx -y @aikdna/kdna-cli@0.47.4 protect my-custom-comm-1.0.3.en.kdna \
   --output my-custom-comm-1.0.3.protected.kdna --password-prompt
 ```
 

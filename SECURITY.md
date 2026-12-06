@@ -50,8 +50,8 @@ shasum -a 256 -c SHA256SUMS   # macOS
 sha256sum -c SHA256SUMS       # Linux
 
 # 2. 使用官方 CLI 核验中英双语容器完整性与图语义状态
-npx -y @aikdna/kdna-cli@0.47.1 validate minimalist-communication-system-1.0.3.zh-CN.kdna --system --format human
-npx -y @aikdna/kdna-cli@0.47.1 validate minimalist-communication-system-1.0.3.en.kdna --system --format human
+npx -y @aikdna/kdna-cli@0.47.4 validate minimalist-communication-system-1.0.3.zh-CN.kdna --system --format human
+npx -y @aikdna/kdna-cli@0.47.4 validate minimalist-communication-system-1.0.3.en.kdna --system --format human
 ```
 
 若校验和不匹配或容器报出格式/完整性异常，请立即停止使用并重新从本官方仓库获取原件。

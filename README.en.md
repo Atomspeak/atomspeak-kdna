@@ -44,7 +44,7 @@ Let's be plain: **if you only want an AI to remember three or five everyday pref
 Flat files run into structural limits only when a domain contains dozens of interlocking judgments, counter-intuitive conditional exceptions, or multiple judgment systems loaded side by side:
 
 1. **A stance shift against "high-EQ" scripts**: Each judgment names what it protects and what cost it accepts (`accepted_cost`), refusing to wrap the same controlling intent in ten diplomatic phrasings—while enforcing a **Zero-False-Positive Pass for Clear Expression** so an AI stops rewriting messages that are already factual, direct, and respectful.
-2. **Deterministic "Accelerator–Brake" graph closure**: Typed `conflict` and reverse `qualify` edges lock principles and stop-lines together at the container layer. When an Agent selects two or three topics relevant to the moment, the CLI automatically pulls in every paired brake—including full `Scope`, `Boundaries`, `Exceptions`, `Misuse`, and inline `Qualified by:` links by default on **`@aikdna/kdna-cli@0.47.1`**—so the model never hits the accelerator without its brakes.
+2. **Deterministic "Accelerator–Brake" graph closure**: Typed `conflict` and reverse `qualify` edges lock principles and stop-lines together at the container layer. When an Agent selects two or three topics relevant to the moment, the CLI automatically pulls in every paired brake—including full `Scope`, `Boundaries`, `Exceptions`, `Misuse`, and inline `Qualified by:` links by default on **`@aikdna/kdna-cli@0.47.4`**—so the model never hits the accelerator without its brakes.
 3. **Hard stage isolation and three safety valves**: Explicitly separates live interaction, off-stage preparation, post-conversation review, and long-term cultivation, locking three red lines into graph closure: (1) stop and verify instead of mind-reading when evidence is thin; (2) never drag the off-stage **ACE** scaffold into a live synchronous exchange; (3) trigger the **Absolute Safety Circuit Breaker** immediately upon violence, coercion, stalking, or unlawful harm.
 4. **Multi-asset resilience and independent authorship**: When mounting communication, writing, code-review, and compliance systems together, lightweight catalogs (`~7–8 KB` per asset) plus on-demand closure prevent hundreds of flat rules from diluting one another. The file lives locally outside any single chat vendor, backed by Git-friendly canonical JSON sources and semantic `kdna diff` audits across versions.
 
@@ -88,15 +88,15 @@ Flat files run into structural limits only when a domain contains dozens of inte
 | [`SHA256SUMS`](SHA256SUMS) | Standard SHA-256 verification manifest covering both `.kdna` binaries and both canonical `draft.json` sources | Verified in CI |
 | [`REVIEW.en.md`](REVIEW.en.md) / [`REVIEW.md`](REVIEW.md) | Official 6-chapter single-page human review exports (`CLI 0.47.1`: EN `189,484 B` / `893` lines · ZH `180,541 B` / `892` lines) | Byte-exact in CI |
 | [`HISTORY.en.md`](HISTORY.en.md) / [`HISTORY.md`](HISTORY.md) | Thirteen-year intellectual lineage of *Minimalist Communication* (2013–2026) | Ready |
-| [`USAGE.en.md`](USAGE.en.md) / [`USAGE.md`](USAGE.md) | Complete practical guide for human readers (**KDNA Reader**) and AI Agents / developers (`CLI 0.47.1` & `MCP 0.8.6`) | Ready |
+| [`USAGE.en.md`](USAGE.en.md) / [`USAGE.md`](USAGE.md) | Complete practical guide for human readers (**KDNA Reader**) and AI Agents / developers (`CLI 0.47.4` & `MCP 0.8.9`) | Ready |
 | [`EVIDENCE.en.md`](EVIDENCE.en.md) / [`EVIDENCE.md`](EVIDENCE.md) | 96-session zero-leak pilot blind evaluation & 528 KB four-asset stress test (executed on `v1.0.0` / `CLI 0.46.0`) | Audited |
 | [`CHANGELOG.md`](CHANGELOG.md) | Version release history (with verified `kdna diff`) and evolution roadmap | Ready |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | Single-author original judgment system contribution rules & privacy red lines | Ready |
 | [`SECURITY.md`](SECURITY.md) | Responsible disclosure for privacy/attribution, commercial compliance, and upstream toolchain issues | Ready |
 | [`LICENSE`](LICENSE) | Bilingual `CC BY-NC-SA 4.0` full notice + Zhang Ling's exclusive commercial rights reservation | Ready |
-| [`.github/workflows/verify-kdna.yml`](.github/workflows/verify-kdna.yml) | Automated CI gate (`@aikdna/kdna-cli@0.47.1`): `SHA256SUMS`, `validate-input`, `inspect`, `validate --system`, bilingual `catalog` budgets, byte-exact `REVIEW*.md` diff & hygiene guard | Configured |
+| [`.github/workflows/verify-kdna.yml`](.github/workflows/verify-kdna.yml) | Automated CI gate (`@aikdna/kdna-cli@0.47.4`): `SHA256SUMS`, `validate-input`, `inspect`, `validate --system`, bilingual `catalog` budgets, byte-exact `REVIEW*.md` diff & hygiene guard | Configured |
 
-> **Integrity Summary (`v1.0.3` · Built & Verified with `@aikdna/kdna-cli@0.47.1` · Zero-banner compatible with `KDNA Reader v0.3.6-build32` & `v0.3.4 build 30`)**:
+> **Integrity Summary (`v1.0.3` · Built with `@aikdna/kdna-cli@0.47.1` · Verified & Recommended Runtime `@aikdna/kdna-cli@0.47.4` · Zero-banner compatible with `KDNA Reader v0.3.7-build33` & `v0.3.4 build 30`)**:
 > - **English (`en`)**: `minimalist-communication-system-1.0.3.en.kdna` · Size `3,545,518 B` (`3.38 MiB`) · `SHA-256`: `9fd5d1f6534b4b23c0e04e1e51b6ef7809152142cd0fb03f7696f0af970996ca` · 6-chapter blind-read catalog: `7,474 B` (`3.94%` of `REVIEW.en.md`)
 > - **Chinese (`zh-CN`)**: `minimalist-communication-system-1.0.3.zh-CN.kdna` · Size `3,511,586 B` (`3.35 MiB`) · `SHA-256`: `9b9a791f165d2ed84fd1cf6700f58502fd411706bffdc624ce85a461c9270223` · 6-chapter blind-read catalog: `7,788 B` (`4.31%` of `REVIEW.md`)
 > - **1:1 Isomorphic Structure**: `46` typed boundaries · `60` typed reasons · `51` typed edges · `5` conditional exceptions · `checksums: verified_document_2` · `min_loader_version: "0.37.11"`
@@ -136,35 +136,35 @@ Or download either single `.kdna` file directly from GitHub:
 
 ### Track 1: For Human Readers (Offline Study & Topology Inspection)
 
-- **Desktop KDNA Reader (macOS Apple Silicon, recommended)**: Download the free, account-free native reader from AIKDNA ([aikdna.com](https://aikdna.com/) · Mainland China: [aikdna.cn](https://aikdna.cn/) · GitHub public mirror: [`v0.3.6-build32`](https://github.com/aikdna/kdna-reader-releases/releases/tag/v0.3.6-build32)) and double-click either `.kdna` file to inspect all 6 chapters, conditional exceptions, and the interactive relationship graph completely offline (`v1.0.3` targets `min_loader_version: "0.37.11"` and opens with zero warning banners on both `KDNA Reader v0.3.6-build32` and the frozen `v0.3.4 build 30` baseline).
+- **Desktop KDNA Reader (macOS Apple Silicon, recommended)**: Download the free, account-free native reader from AIKDNA ([aikdna.com](https://aikdna.com/) · Mainland China: [aikdna.cn](https://aikdna.cn/) · GitHub public mirror: [`v0.3.7-build33`](https://github.com/aikdna/kdna-reader-releases/releases/tag/v0.3.7-build33)) and double-click either `.kdna` file to inspect all 6 chapters, conditional exceptions, and the interactive relationship graph completely offline (`v1.0.3` targets `min_loader_version: "0.37.11"` and opens with zero warning banners on both `KDNA Reader v0.3.7-build33` and the frozen `v0.3.4 build 30` baseline).
 - **Direct Web Reading**: Open [`REVIEW.en.md`](REVIEW.en.md) (or [`REVIEW.md`](REVIEW.md) in Chinese) directly on GitHub to read all 30 judgments organized by chapter with zero software required.
 
-### Track 2: For AI Agents & Developers (Account-Free Offline CLI `0.47.1` · 21.6× Lighter Runtime)
+### Track 2: For AI Agents & Developers (Account-Free Offline CLI `0.47.4` · 21.6× Lighter Runtime)
 
-Any terminal-capable AI Agent (Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Antigravity, etc.) can run the official **`@aikdna/kdna-cli@0.47.1`** directly (sharing the exact same `Core 0.37.12` / `Read 0.13.6` runtime as `0.47.0`, **21.6× lighter** than `0.46.0`) and rendering complete closure `Scope`, `Boundaries`, `Exceptions`, `Misuse`, and inline `Qualified by:` links in default `--format human` output:
+Any terminal-capable AI Agent (Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Antigravity, etc.) can run the official **`@aikdna/kdna-cli@0.47.4`** directly (`Core 0.37.14` / `Read 0.13.8`), rendering complete closure `Scope`, `Boundaries`, `Exceptions`, `Misuse`, and inline `Qualified by:` links in default `--format human` output:
 
 ```bash
 # 1. Inspect metadata, embedded checksums (verified_document_2), and compatibility
-npx -y @aikdna/kdna-cli@0.47.1 inspect minimalist-communication-system-1.0.3.en.kdna --format human
+npx -y @aikdna/kdna-cli@0.47.4 inspect minimalist-communication-system-1.0.3.en.kdna --format human
 
 # 2. Run container and full system-graph validation
-npx -y @aikdna/kdna-cli@0.47.1 validate minimalist-communication-system-1.0.3.en.kdna --system --format human
+npx -y @aikdna/kdna-cli@0.47.4 validate minimalist-communication-system-1.0.3.en.kdna --system --format human
 
 # 3. Step 1: Read the lightweight 6-chapter catalog first
-npx -y @aikdna/kdna-cli@0.47.1 read minimalist-communication-system-1.0.3.en.kdna \
+npx -y @aikdna/kdna-cli@0.47.4 read minimalist-communication-system-1.0.3.en.kdna \
   --allow-read --mode catalog --format human
 
-# 4. Step 2: Fetch only the 1–4 governing judgments; CLI 0.47.1 returns full paired brakes automatically
-npx -y @aikdna/kdna-cli@0.47.1 read minimalist-communication-system-1.0.3.en.kdna \
+# 4. Step 2: Fetch only the 1–4 governing judgments; CLI 0.47.4 returns full paired brakes automatically
+npx -y @aikdna/kdna-cli@0.47.4 read minimalist-communication-system-1.0.3.en.kdna \
   --allow-read --mode exact_selection \
   --judgment-id princ:ownership-of-emotion-bidirectional --format human
 
 # 5. Optional (CLI 0.47.0+): Read one authored chapter or inspect multiple asset catalogs together
-npx -y @aikdna/kdna-cli@0.47.1 read minimalist-communication-system-1.0.3.en.kdna \
+npx -y @aikdna/kdna-cli@0.47.4 read minimalist-communication-system-1.0.3.en.kdna \
   --allow-read --section sec:state-quadrant --format human
 ```
 
-> **Programmatic JSON & Multi-Asset MCP**: Use `--compact` (instead of `--format human`—never combine the two) for structured JSON with full closure constraints. If your client prefers local stdio MCP, **`@aikdna/kdna-mcp-server@0.8.6`** (bound to `CLI 0.47.1`) supports explicit repeatable `--asset` multi-asset allowlists and `kdna.catalog_all`. See [`USAGE.en.md`](USAGE.en.md) for complete host setup, copy-paste prompts, `kdna doctor`, and `kdna diff`.
+> **Programmatic JSON & Multi-Asset MCP**: Use `--compact` (instead of `--format human`—never combine the two) for structured JSON with full closure constraints. If your client prefers local stdio MCP, **`@aikdna/kdna-mcp-server@0.8.9`** supports explicit repeatable `--asset` multi-asset allowlists and `kdna.catalog_all`. See [`USAGE.en.md`](USAGE.en.md) for complete host setup, copy-paste prompts, `kdna doctor`, and `kdna diff`.
 
 ---
 

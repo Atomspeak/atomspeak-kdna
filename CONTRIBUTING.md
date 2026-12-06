@@ -10,7 +10,7 @@
 
 1. **单作者原创判断主权**：《极简沟通》核心判断系统（含 6 章 30 条核心判断、边界、条件例外与关系拓扑）由 **张零（Zhang Ling）** 原创并享有完整著作权。核心判断条款的新增、改写、边界调整与正式版本签发，**始终由作者本人审定拍板**。
 2. **不接受直接改写核心立场的 Pull Request**：我们欢迎你在 [GitHub Issues](https://github.com/Atomspeak/atomspeak-kdna/issues) 中对任何一条判断提出质疑、反例或边界案例讨论，但**不接受直接修改 `source/minimalist-communication-system*.draft.json` 中核心立场或直接替换成品 `.kdna` 文件的 PR**。
-3. **单源修订与透明演化**：作者在采纳社区有价值的边界反馈后，会统一在中英双语声明式修订源（[`source/minimalist-communication-system.draft.json`](source/minimalist-communication-system.draft.json) 与 [`source/minimalist-communication-system.en.draft.json`](source/minimalist-communication-system.en.draft.json)）中更新并升级版本号，通过 `@aikdna/kdna-cli@0.47.1` 重新编译、同步更新 `REVIEW.md` / `REVIEW.en.md` 与 `SHA256SUMS`，并利用 `kdna diff` 向社区公开每一代判断的具体变动，供采用者知情决定是否升级。
+3. **单源修订与透明演化**：作者在采纳社区有价值的边界反馈后，会统一在中英双语声明式修订源（[`source/minimalist-communication-system.draft.json`](source/minimalist-communication-system.draft.json) 与 [`source/minimalist-communication-system.en.draft.json`](source/minimalist-communication-system.en.draft.json)）中更新并升级版本号，通过 `@aikdna/kdna-cli@0.47.4` 重新编译、同步更新 `REVIEW.md` / `REVIEW.en.md` 与 `SHA256SUMS`，并利用 `kdna diff` 向社区公开每一代判断的具体变动，供采用者知情决定是否升级。
 
 ---
 
@@ -47,10 +47,10 @@
 shasum -a 256 -c SHA256SUMS
 
 # 2. 校验中英双语单源与成品（要求 0 错误 0 建议、系统检查全绿）
-npx -y @aikdna/kdna-cli@0.47.1 validate-input source/minimalist-communication-system.draft.json --format human
-npx -y @aikdna/kdna-cli@0.47.1 validate-input source/minimalist-communication-system.en.draft.json --format human
-npx -y @aikdna/kdna-cli@0.47.1 validate minimalist-communication-system-1.0.3.zh-CN.kdna --system --format human
-npx -y @aikdna/kdna-cli@0.47.1 validate minimalist-communication-system-1.0.3.en.kdna --system --format human
+npx -y @aikdna/kdna-cli@0.47.4 validate-input source/minimalist-communication-system.draft.json --format human
+npx -y @aikdna/kdna-cli@0.47.4 validate-input source/minimalist-communication-system.en.draft.json --format human
+npx -y @aikdna/kdna-cli@0.47.4 validate minimalist-communication-system-1.0.3.zh-CN.kdna --system --format human
+npx -y @aikdna/kdna-cli@0.47.4 validate minimalist-communication-system-1.0.3.en.kdna --system --format human
 ```
 
 ---

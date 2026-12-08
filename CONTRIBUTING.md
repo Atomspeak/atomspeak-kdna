@@ -18,7 +18,7 @@
 
 ### 1. 通过 [GitHub Issues](https://github.com/Atomspeak/atomspeak-kdna/issues) 提交反馈与讨论
 
-- **真实 Agent 边界案例**：你在 Claude Code、Codex、Cursor、OpenCode、GitHub Copilot、Antigravity 或其他兼容 Agent 中加载本 `.kdna` 文件后，如果遇到某类真实高压沟通场景下 Agent 仍然出现漏选关键刹车、误读原则、话术跑偏或过度干预的情况，请提供**彻底脱敏后的情境摘要、触发问题、模型/宿主信息与实际表现**。
+- **真实 Agent 边界案例**：你在 Claude Code、Codex、Cursor、OpenCode、GitHub Copilot、Antigravity 或其他兼容 Agent 中加载本 `.kdna` 文件后，如果遇到某类真实高压沟通场景下 Agent 仍然出现漏掉关键边界提醒、误读原则、话术跑偏或过度干预的情况，请提供**彻底脱敏后的情境摘要、触发问题、模型/宿主信息与实际表现**。
 - **阅读与理解反馈**：在桌面端 **KDNA Reader** 或 [`REVIEW.md`](REVIEW.md) 中阅读时，若发现表述歧义、概念衔接不清或容易引发误读的句子，欢迎直接指出。
 - **多语言译名与表达讨论**：欢迎讨论《极简沟通》核心概念（如状态象限、核心原则、目标模型、渡河之筏等）的英文或其他语种精准译法，为后续多语版本积累共识。
 - **后续场景延伸需求**：针对未来 `v1.1.0` 亲密关系、家庭代际、职场协作等高频场景判断的延伸建议。

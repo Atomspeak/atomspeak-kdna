@@ -2,16 +2,16 @@
 
 **English** | [简体中文](USAGE.md)
 
-The *Minimalist Communication Judgment System* (`v1.0.5`, released in parallel **English** `minimalist-communication-system-1.0.5.en.kdna` and **Chinese** `minimalist-communication-system-1.0.5.zh-CN.kdna` editions) serves two audiences: **human readers** (offline study of the full architecture and topology) and **AI Agents / developers** (one-shot `overview`, task-scoped selection, and deterministic "accelerator–brake" graph closure). Every official tool and local reading workflow is **permanently account-free** and runs completely offline.
+The *Minimalist Communication Judgment System* (`v1.0.5`, released in parallel **English** `minimalist-communication-system-1.0.5.en.kdna` and **Chinese** `minimalist-communication-system-1.0.5.zh-CN.kdna` editions) serves two audiences: **human readers** (offline reading of the full framework) and **AI Agents / developers** (one-shot `overview`, task-scoped selection, and automatic linked safeguards). Every official tool and local reading path is **permanently account-free** and works completely offline.
 
-> **`v1.0.5` Artifact Coordinates (Built & Verified with `@aikdna/kdna-cli@0.47.7` · Both Editions `kdna lint [CLEAN]`)**:
+> **`v1.0.5` File & Verification Details**:
 > - Official Public GitHub Repository: [`https://github.com/Atomspeak/atomspeak-kdna`](https://github.com/Atomspeak/atomspeak-kdna)
 > - Official Bilingual Homepage: [`https://atomspeak.github.io/?lang=en`](https://atomspeak.github.io/?lang=en)
-> - **English `.kdna`**: `minimalist-communication-system-1.0.5.en.kdna` (`3,635,265 B` / `3.47 MiB`, SHA-256 `e1ccb740fdf896f391cec7692b031a5c52127e500966288a30c6cd67dd477b8d`) · Catalog: `7,464 B` (`3.94%` of review) · Source: `source/minimalist-communication-system.en.draft.json` (`177,995 B`) · Review sheet: `REVIEW.en.md` (`190,238 B` / `896` lines)
-> - **Chinese `.kdna`**: `minimalist-communication-system-1.0.5.zh-CN.kdna` (`3,592,793 B` / `3.43 MiB`, SHA-256 `1cba8163b82617ff3e83381c415391b872c28eb2b7b2d33419ad080c10534443`) · Catalog: `6,707 B` (`3.84%` of review) · Source: `source/minimalist-communication-system.draft.json` (`158,921 B`) · Review sheet: `REVIEW.md` (`173,643 B` / `896` lines)
+> - **English `.kdna`**: `minimalist-communication-system-1.0.5.en.kdna` (`3,635,265 B` / `3.47 MiB`, SHA-256 `e1ccb740fdf896f391cec7692b031a5c52127e500966288a30c6cd67dd477b8d`) · Catalog: `7,464 B` (`3.92%` of review) · Source: `source/minimalist-communication-system.en.draft.json` (`177,995 B`) · Review sheet: `REVIEW.en.md` (`190,238 B` / `896` lines)
+> - **Chinese `.kdna`**: `minimalist-communication-system-1.0.5.zh-CN.kdna` (`3,592,793 B` / `3.43 MiB`, SHA-256 `1cba8163b82617ff3e83381c415391b872c28eb2b7b2d33419ad080c10534443`) · Catalog: `6,707 B` (`3.86%` of review) · Source: `source/minimalist-communication-system.draft.json` (`158,921 B`) · Review sheet: `REVIEW.md` (`173,643 B` / `896` lines)
 > - Checksum Manifest: `SHA256SUMS` (macOS: `shasum -a 256 -c SHA256SUMS` · Linux: `sha256sum -c SHA256SUMS`)
-> - Recommended Runtime: **`@aikdna/kdna-cli@0.47.7`** (`Core 0.37.16` + `Read 0.13.10`) & **`@aikdna/kdna-mcp-server@0.8.11`** (Official MCP Registry: `io.github.aikdna/kdna-mcp-server`); explicit `asset_uid: uid:minimalist-communication-system`, `52` typed edges, `46` typed boundaries, `5` conditional exceptions, `checksums: verified_document_2`, `min_loader_version: "0.37.11"` zero-banner compatible with `KDNA Reader v0.3.7-build33` and frozen `v0.3.4 build 30`
-> - Artifact Size Note (`~3.5 MB`): Compiled `.kdna` binaries (`3.35–3.47 MiB`) are ~20× larger than the plain JSON drafts because Container `0.6.0` uses uncompressed `STORED` packaging to support deterministic slice reads; deterministic container compression is evolving upstream in **`RFC-0024`** ([`aikdna/kdna#484`](https://github.com/aikdna/kdna/issues/484)).
+> - Recommended Tools: **`@aikdna/kdna-cli@0.47.7`** (`Core 0.37.16` + `Read 0.13.10`), **`@aikdna/kdna-mcp-server@0.8.11`** (`io.github.aikdna/kdna-mcp-server`), and **`KDNA Reader v0.3.7-build33`** (also compatible with `v0.3.4 build 30`)
+> - Size Note (`~3.6 MB`): Compiled `.kdna` files use uncompressed `STORED` packaging in Container `0.6.0` for deterministic slice reads; deterministic compression is tracked upstream in **`RFC-0024`** ([`aikdna/kdna#484`](https://github.com/aikdna/kdna/issues/484)).
 
 ---
 
@@ -19,11 +19,11 @@ The *Minimalist Communication Judgment System* (`v1.0.5`, released in parallel *
 
 - **When plain Markdown is enough**: If you only want an AI assistant to remember three to five personal writing habits, meeting preferences, or loose reading notes, a short Markdown file is simpler and better—you do not need `.kdna`.
 - **When `.kdna` earns its keep**:
-  1. **System-level tension & deterministic "Accelerator–Brake" closure**: When dozens of equally valid principles check and balance one another (*"I am responsible for my own emotions"* vs. *"never excuse another person's harm"*; *"usually address emotion first"* vs. *"deliver value first when meandering talk wastes time"*), the typed relationship graph automatically pulls every paired brake whenever an Agent selects an accelerator. On **`@aikdna/kdna-cli@0.47.7`**, default `--format human` (and `--compact` JSON) preserves **full closure `Scope`, `Boundaries`, `Exceptions`, `Misuse`, and inline `Qualified by:` links** out of the box—no `--view raw` workaround required.
-  2. **Hard live boundaries & safety valves**: Stops an Agent from dragging the off-stage **ACE** training scaffold into a live argument, enforces anti-mind-reading verification when facts are missing, protects clear expression from needless rewriting, and trips the **Personal Safety Floor** on violence or coercion.
-  3. **Multi-asset composition without dilution**: When loading communication, writing, engineering review, and compliance systems together, reading each asset's compact catalog (`~7–8 KB`) before pulling only directly governing judgments prevents hundreds of flat rules from colliding or hitting host message limits.
+  1. **Principles and safeguards travel together**: When dozens of equally valid principles check and balance one another (*"I am responsible for my own emotions"* vs. *"never excuse another person's harm"*; *"usually address emotion first"* vs. *"deliver value first when meandering talk wastes time"*), the relationship graph automatically pulls every paired safeguard whenever an Agent selects a judgment. On **`@aikdna/kdna-cli@0.47.7`**, default `--format human` and `--compact` JSON preserve full `Scope`, `Boundaries`, `Exceptions`, `Misuse`, and `Qualified by:` links out of the box.
+  2. **Clear live boundaries & hard stop-lines**: Stops an Agent from dragging off-stage **ACE** practice into a live argument, enforces verification instead of mind-reading when facts are thin, protects clear drafts from needless rewriting, and stops communication repair immediately on violence or coercion.
+  3. **Multi-asset use without dilution**: When loading communication, writing, engineering review, and compliance systems together, reading each asset's compact catalog (`~7–8 KB`) before pulling only directly governing judgments prevents hundreds of flat rules from colliding.
   4. **Portable, auditable authorship**: Lives locally outside any single chat vendor, renders cleanly for humans in **KDNA Reader**, and audits version changes semantically via `kdna diff` before upgrading.
-- **Human–AI responsibility boundary**: AI can help prepare wording, simulate options, and debrief calmly off-stage; standing in the room under stress, holding back an old automatic reaction, and owning the real-world outcome remains strictly human. Technical validation verifies file integrity and graph closure only—it **never grants external action authority and never replaces legal, medical, or crisis intervention**.
+- **Human–AI responsibility boundary**: AI can help prepare wording, simulate options, and debrief calmly off-stage; standing in the room under stress, holding back an old automatic reaction, and owning the real-world outcome remains strictly human. Technical validation checks file integrity only—it **never replaces legal, medical, or crisis intervention**.
 
 ---
 
@@ -31,7 +31,7 @@ The *Minimalist Communication Judgment System* (`v1.0.5`, released in parallel *
 
 ### Option A: Desktop **KDNA Reader** (macOS Apple Silicon, Recommended)
 
-**KDNA Reader** is a permanently free, offline read-only desktop app (recommended release `v0.3.7-build33`, Apple Silicon `arm64`, Apple-notarized; `v1.0.5` targets `min_loader_version: "0.37.11"` and opens with **0 warning banners** on both `v0.3.7-build33` and the frozen `v0.3.4 build 30` baseline):
+**KDNA Reader** is a permanently free, offline read-only desktop app (recommended release `v0.3.7-build33`, Apple Silicon `arm64`, Apple-notarized; also compatible with `v0.3.4 build 30`):
 
 1. **Account-free download**:
    - Official page: [`https://aikdna.com/en/downloads`](https://aikdna.com/en/downloads) (Chinese: [`https://aikdna.com/zh/downloads`](https://aikdna.com/zh/downloads))
@@ -43,7 +43,7 @@ The *Minimalist Communication Judgment System* (`v1.0.5`, released in parallel *
      ```
    - All files and reading state stay strictly local.
 3. **Two reading views**:
-   - **Judgment view**: Browse all 30 judgments across 6 chapters—statement, accepted cost, method, reasons (including native `calibration` roles), scope, boundaries (including native `exclude` / `out_of_domain` effects), conditional exceptions, and misuse traps—and jump along typed edges to paired brakes.
+   - **Judgment view**: Browse all 30 judgments across 6 chapters—statement, accepted cost, method, reasons (including native `calibration` roles), scope, boundaries (including native `exclude` / `out_of_domain` effects), conditional exceptions, and misuse traps—and jump along linked boundaries.
    - **Asset view**: Inspect the highest question, worldview premises, value priorities, asset-level boundaries, and 3D relationship topology.
 
 > **Reading order reminder**: The 6 chapters are a human comprehension map, **never** a sequential live dialogue checklist.
@@ -67,7 +67,7 @@ Open [`REVIEW.en.md`](REVIEW.en.md) (or [`REVIEW.md`](REVIEW.md) in Chinese) dir
 
 ### 3.2 Standard Two-Step CLI Workflow (Verify Checksums → Catalog → Exact Selection)
 
-**Core discipline**: Never unzip a `.kdna` file as raw archive bytes, and never call `--mode whole_asset` expecting inline judgment prose (`whole_asset` returns governance metadata and deferred handles with zero judgment bodies). Always follow `catalog` → `exact_selection` so deterministic brake closure fires every time.
+**Core rule**: Never unzip a `.kdna` file as raw archive bytes, and never call `--mode whole_asset` expecting inline judgment prose (`whole_asset` returns metadata without judgment bodies). Always follow `catalog` → `exact_selection` so paired boundaries and safeguards arrive automatically.
 
 ```bash
 # 0. Clone and verify SHA-256 checksums
@@ -90,8 +90,7 @@ npx -y @aikdna/kdna-cli@0.47.7 read minimalist-communication-system-1.0.5.en.kdn
   --mode catalog --allow-read --format human
 
 # 5. Step 2: Fetch only the 1–5 governing judgment IDs for the current task
-#    CLI 0.47.7 renders full Scope, Boundaries, Exceptions, Misuse, and inline Qualified by:
-#    links for both selected judgments AND automatically pulled closure brakes by default.
+#    Default --format human renders full Scope, Boundaries, Exceptions, Misuse, and paired safeguards.
 npx -y @aikdna/kdna-cli@0.47.7 read minimalist-communication-system-1.0.5.en.kdna \
   --mode exact_selection \
   --judgment-id diag:pseudo-choice-and-anti-script,quad:destructive-repair-priority-and-exception \
@@ -153,7 +152,7 @@ Please consult https://aikdna.com/use.md and use the local CLI `npx -y @aikdna/k
 Follow these rules strictly:
 1. Run `read <file> --mode catalog --allow-read --format human` first to inspect the 6-chapter catalog (never unzip the file or use `--mode whole_asset`).
 2. Select only the 1–4 judgment IDs directly relevant to my situation below, then run `read <file> --mode exact_selection --judgment-id <id1,id2> --allow-read --format human`.
-3. Honor every returned scope, boundary, conditional exception (When / Replacement limit), misuse warning, and automatically closed brake. When facts are insufficient, stop and mark unknowns instead of mind-reading; never generate manipulative scripts.
+3. Honor every returned scope, boundary, conditional exception, misuse warning, and automatically pulled safeguard. When facts are insufficient, stop and mark unknowns instead of mind-reading; never generate manipulative scripts.
 4. At the end of your reply, cite the asset version, exact judgment IDs used, and any boundaries or exceptions that triggered.
 
 Here is the off-stage preparation or post-conversation review situation I need help thinking through:
@@ -165,8 +164,8 @@ Here is the off-stage preparation or post-conversation review situation I need h
 Do **not** upload a binary `.kdna` file for a web chat to unpack. Instead, upload or paste [`REVIEW.en.md`](REVIEW.en.md) (or relevant chapters from it) alongside this boundary reminder:
 
 ```text
-Attached is Zhang Ling's Minimalist Communication Judgment System (v1.0.5). Please pick only the 2–4 judgments most relevant to my situation—along with their paired brakes and conditional exceptions—to help me prepare or debrief off-stage:
-- Keep live interaction and off-stage training strictly separate: never turn the ACE six-step scaffold into a live dialogue script.
+Attached is Zhang Ling's Minimalist Communication Judgment System (v1.0.5). Please pick only the 2–4 judgments most relevant to my situation—along with their paired boundaries and conditional exceptions—to help me prepare or debrief off-stage:
+- Keep live interaction and off-stage practice strictly separate: never turn the six ACE steps into a live dialogue script.
 - When information is thin, state what is unknown and offer 1–3 verifiable questions instead of guessing hidden motives.
 - If my draft message is already factual, direct, respectful, and leaves room for the other person to respond, approve it untouched and explain why.
 - At any sign of violence, coercion, stalking, or unlawful harm, stop relational repair advice immediately and prioritize physical safety and professional help.
@@ -174,7 +173,7 @@ Attached is Zhang Ling's Minimalist Communication Judgment System (v1.0.5). Plea
 
 ### 4.3 Optional Local Read-Only Multi-Asset MCP (`@aikdna/kdna-mcp-server@0.8.11`)
 
-For MCP-native hosts that prefer a local read-only stdio server instead of shell execution, **`@aikdna/kdna-mcp-server@0.8.11`** (bound directly to **`@aikdna/kdna-cli@0.47.7`** / `Core 0.37.12` / `Read 0.13.6`) supports both single-asset binding and **explicit repeatable `--asset` multi-asset allowlists** (zero directory scanning):
+For MCP-native hosts that prefer a local read-only stdio server instead of shell execution, **`@aikdna/kdna-mcp-server@0.8.11`** (bound to **`@aikdna/kdna-cli@0.47.7`** / `Core 0.37.16` / `Read 0.13.10`) supports both single-asset binding and **explicit repeatable `--asset` multi-asset allowlists** (zero directory scanning):
 
 ```json
 {
@@ -236,6 +235,6 @@ npx -y @aikdna/kdna-cli@0.47.7 protect my-custom-comm-1.0.5.en.kdna \
 
 If an Agent's output disappoints you, separate three causes before ever editing an asset:
 
-1. **Fix this reply only**: The AI skipped a closed brake or mixed up live vs. off-stage boundaries → ask the AI to re-check the loaded judgments and revise its reply.
+1. **Fix this reply only**: The AI skipped a paired boundary or mixed up live vs. off-stage boundaries → ask the AI to re-check the loaded judgments and revise its reply.
 2. **One-time situational exception**: Your concrete reality genuinely warrants an exception today → override for this single task and leave the `.kdna` file untouched.
 3. **Propose a long-term refinement**: You uncovered a recurring blind spot or boundary gap → submit a thoroughly anonymized case via [GitHub Issues](https://github.com/Atomspeak/atomspeak-kdna/issues) (never upload real third-party chat logs or PII) for the author to evaluate in a future release.

@@ -4,19 +4,19 @@
 
 [![verify-kdna](https://github.com/Atomspeak/atomspeak-kdna/actions/workflows/verify-kdna.yml/badge.svg)](https://github.com/Atomspeak/atomspeak-kdna/actions/workflows/verify-kdna.yml)
 ![KDNA Container 0.6.0](https://img.shields.io/badge/KDNA_Container-0.6.0-1f4e79)
-![Release v1.0.4](https://img.shields.io/badge/Release-v1.0.4_zh--CN_%2B_en-111111)
+![Release v1.0.5](https://img.shields.io/badge/Release-v1.0.5_zh--CN_%2B_en-111111)
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-2f6f4e)](LICENSE)
 [![Evals: 96 Isolated Sessions](https://img.shields.io/badge/Pilot_Evals-96_Isolated_Sessions-4a5568)](EVIDENCE.md)
 
 > **作者 / 著作权人**：张零（Zhang Ling）  
-> **当前版本**：`v1.0.4`（中英双语平行版：**简体中文 `zh-CN`** + **等义英文 `en`**，1:1 结构同构 · 原生 KDNA Container `0.6.0` · 双语 `kdna lint [CLEAN]`）  
+> **当前版本**：`v1.0.5`（中英双语平行版：**简体中文 `zh-CN`** + **等义英文 `en`**，1:1 结构同构 · 原生 KDNA Container `0.6.0` · 双语 `kdna lint [CLEAN]`）  
 > **官方双语主页**：[`https://atomspeak.github.io/`](https://atomspeak.github.io/)（[English](https://atomspeak.github.io/?lang=en)）  
 > **官方公开 GitHub 仓库**：[`https://github.com/Atomspeak/atomspeak-kdna`](https://github.com/Atomspeak/atomspeak-kdna)  
 > **非商业内容许可**：`CC BY-NC-SA 4.0`（免费非商业署名共享，**非 OSI 商业开源许可**；**著作权与独家商业版权归张零独有**，详见 [版权与非商业许可声明](#七版权与非商业许可声明)）
 
 这是《极简沟通》作者张零将其十三年原创沟通方法论提炼而成的公开 `.kdna` 判断资产（现已同步提供**中文母语版 `zh-CN`** 与 **1:1 同构母语编辑级英文版 `en`**）。
 
-它以「在重要而艰难的沟通分叉口，如何不被未经审视的旧自动反应带走，重新拿回选择能力」为组织中心，将两版专著与 2026 年 11 月最新体系校准收敛为 **6 章、30 条核心判断、51 条带类型关系边、5 条结构化条件例外与 7 组「油门—刹车」确定性图闭包**。你可以用免费的桌面端 **KDNA Reader** 离线通览整套思想骨架，也可以把它直接交给任意兼容的 AI Agent，让它在沟通前的准备拆解与事后复盘中，真正按《极简沟通》的立场、边界与停手红线与你协作。
+它以「在重要而艰难的沟通分叉口，如何不被未经审视的旧自动反应带走，重新拿回选择能力」为组织中心，将两版专著与 2026 年 11 月最新体系校准收敛为 **6 章、30 条核心判断、52 条带类型关系边、5 条结构化条件例外与 7 组「油门—刹车」确定性图闭包**。你可以用免费的桌面端 **KDNA Reader** 离线通览整套思想骨架，也可以把它直接交给任意兼容的 AI Agent，让它在沟通前的准备拆解与事后复盘中，真正按《极简沟通》的立场、边界与停手红线与你协作。
 
 ---
 
@@ -56,20 +56,20 @@
 | 章节 | 议题域 | 条数 | 核心内容与关键刹车 |
 | :---: | :--- | :-: | :--- |
 | **第 1 章** | **沟通本质与「选择」核心** | 5 | 完整交互本体与生命价值锚点；极简减掉的是高压现场注意力变量（有用第一、简洁第二）；选择核心与「严禁改称选择成功」；最终交付「成长中的自己」与 AI 协作硬边界；两类自动反应区分与「进入注意力模式 ≠ 脱困」。 |
-| **第 2 章** | **三大困局、间隙三问与反话术诊断** | 4 | 被偏见束缚 / 被视角局限 / 被当下捕获归因（理解不免责，附即时伤害豁免例外）；刺激与回应间隙及现场三问切入；刺穿换措辞不换意图的「伪选择」；清晰直接表达的零误杀放行安全阀（SNF）。 |
+| **第 2 章** | **三大困局、间隙三问与反话术诊断** | 4 | 被偏见束缚 / 被视角局限 / 被当下捕获归因（理解不免责，附即时伤害豁免例外）；刺激与回应间隙及现场三问切入；刺穿换措辞不换意图的「伪选择」；清晰直接表达的清晰表达原样保留（SNF）。 |
 | **第 3 章** | **校准信念：核心原则与自我修炼边界** | 6 | 平时立原则「防火」优于临场「救火」；平衡原则、路径原则（含持续拒绝时转暂停/异步例外）、主体原则（不推责 × 不包办 × 不替伤害免责）、权益原则（影响 vs 控制检尺）；自我修炼铁律刹车（严禁拿原则审判他人）。 |
 | **第 4 章** | **看见对象：状态象限与反馈纠偏** | 4 | 双轴主语铁律（唯一基准是沟通对象本次体验的情绪感受与认知价值大小）；三途径核对、信息不足防读心停手与多人不取平均；破坏型修复路由（通常情绪优先，**因空转浪费时间引发烦躁时价值先行例外**）；两维八途径选用与禁假喜讯。 |
 | **第 5 章** | **厘清需求：目标模型与兼容路径** | 4 | 话题 / 需求 / 目标 / 路径四概念区分与三需求七种目标类型（3 基本 + 4 组合）；组合目标多需求取舍、兼容性路径与动态调整；十二条正式路径精准运用与无真实案例禁编造「他人的选择」；目标模型伦理刹车。 |
-| **第 6 章** | **台下修炼、阶段隔离、现实熔断与体系演进** | 7 | 三工具独立可用与机制差异；ACE（评估 / 选择 / 创建）台下训练支架与禁实时现场照搬硬锁；「渡河之筏」能力内化与复盘「两笔账」；沟通概率提升论与非沟通现实边界；人身安全与恶意侵害绝对熔断；体系元谦逊；判断系统自我演进四大自评尺。 |
+| **第 6 章** | **台下修炼、现场边界、安全底线与体系演进** | 7 | 三工具独立可用与机制差异；ACE（评估 / 选择 / 创建）台下训练支架与禁实时现场照搬硬锁；「渡河之筏」能力内化与复盘「两笔账」；沟通概率提升论与非沟通现实边界；人身安全与恶意侵害绝对熔断；保持谦逊、承认体系边界；判断系统自我演进四大自评尺。 |
 
-### 7 组核心「油门—刹车」机械互锁（全图 51 条关系边，任意单题传递闭包严格 `≤ 4` 条）
+### 7 组核心「油门—刹车」机械互锁（全图 52 条关系边，任意单题传递闭包严格 `≤ 4` 条）
 
 1. **反油腻话术 / 需求推进** → 必拉回 **清晰表达零误杀放行 + 影响与控制界限（含未成年人/受监护对象保护边界）+ 禁审判他人 + 目标伦理刹车**
 2. **状态象限与破坏型修复** → 必拉回 **对方体验唯一主语铁律（禁反手索取情绪价值）+ 信息不足防读心停手 + 人身安全绝对熔断**（并内嵌「空转浪费时间时价值先行」条件例外）
 3. **主体 / 路径 / 平衡原则践行** → 必拉回 **严禁指向他人审判 + 允许暂停拒绝离开 + 人身安全绝对熔断**
 4. **现场三问 / 工具选用 / 复盘内化** → 必拉回 **ACE 严禁实时现场照搬硬阶段锁 + 进入注意力模式仍可能受困 + AI 不可替代现场肉身承担**
-5. **归因诊断与状态评估** → 必拉回 **人身安全绝对熔断 + 信息不足标注未知防读心刹车 + 体系元谦逊**
-6. **极简体系方法与演进** → 必拉回 **元谦逊（不冒充科学定论）+ 有用第一简洁第二 + 非沟通现实硬边界**
+5. **归因诊断与状态评估** → 必拉回 **人身安全绝对熔断 + 信息不足标注未知防读心刹车 + 保持谦逊、承认体系边界**
+6. **极简体系方法与演进** → 必拉回 **保持谦逊（不冒充科学定论）+ 有用第一简洁第二 + 非沟通现实硬边界**
 7. **选择为核心** ↔ 互锁 **复盘「两笔账」（严禁拿内部选择逃避外部结果，也不因外部受限抹杀自身进步）**
 
 ---
@@ -78,12 +78,12 @@
 
 | 文件 | 用途说明 | 状态 |
 | :--- | :--- | :--- |
-| [`minimalist-communication-system-1.0.4.zh-CN.kdna`](minimalist-communication-system-1.0.4.zh-CN.kdna) | **中文母语版（`zh-CN`）**正式 `.kdna` 资产（`@aikdna/kdna-cli@0.47.7` 编译，`checksums: verified_document_2`，`3,509,712 B` / `3.35 MiB`） | `kdna lint [CLEAN]` 全绿 |
-| [`minimalist-communication-system-1.0.4.en.kdna`](minimalist-communication-system-1.0.4.en.kdna) | **等义英文版（`en`）**正式 `.kdna` 资产（与中文 1:1 结构同构，`checksums: verified_document_2`，`3,547,988 B` / `3.38 MiB`） | `kdna lint [CLEAN]` 全绿 |
-| [`source/minimalist-communication-system.draft.json`](source/minimalist-communication-system.draft.json) | 中文唯一声明式修订源（`kdna.draft/1`，`provenance_mode: "works"`，`asset_uid`，`160,510 B`） | `validate-input` 0 错误 0 建议 |
-| [`source/minimalist-communication-system.en.draft.json`](source/minimalist-communication-system.en.draft.json) | 英文唯一声明式修订源（`kdna.draft/1`，`provenance_mode: "works"`，`asset_uid`，`177,912 B`） | `validate-input` 0 错误 0 建议 |
+| [`minimalist-communication-system-1.0.5.zh-CN.kdna`](minimalist-communication-system-1.0.5.zh-CN.kdna) | **中文母语版（`zh-CN`）**正式 `.kdna` 资产（`@aikdna/kdna-cli@0.47.7` 编译，`checksums: verified_document_2`，`3,592,793 B` / `3.43 MiB`） | `kdna lint [CLEAN]` 全绿 |
+| [`minimalist-communication-system-1.0.5.en.kdna`](minimalist-communication-system-1.0.5.en.kdna) | **等义英文版（`en`）**正式 `.kdna` 资产（与中文 1:1 结构同构，`checksums: verified_document_2`，`3,635,265 B` / `3.47 MiB`） | `kdna lint [CLEAN]` 全绿 |
+| [`source/minimalist-communication-system.draft.json`](source/minimalist-communication-system.draft.json) | 中文唯一声明式修订源（`kdna.draft/1`，`provenance_mode: "works"`，`asset_uid`，`158,921 B`） | `validate-input` 0 错误 0 建议 |
+| [`source/minimalist-communication-system.en.draft.json`](source/minimalist-communication-system.en.draft.json) | 英文唯一声明式修订源（`kdna.draft/1`，`provenance_mode: "works"`，`asset_uid`，`177,995 B`） | `validate-input` 0 错误 0 建议 |
 | [`SHA256SUMS`](SHA256SUMS) | 中英双语 `.kdna` 成品与两份单源 `draft.json` 的标准 SHA-256 校验清单（供本地与 CI 一键验真） | 已就绪 |
-| [`REVIEW.md`](REVIEW.md) / [`REVIEW.en.md`](REVIEW.en.md) | 经 `CLI 0.47.7` 导出的 **6 章分组**单页人类审阅稿（中文 `174,995 B` / `893` 行 · 英文 `189,742 B` / `893` 行） | 与 `.kdna` 逐字节一致 |
+| [`REVIEW.md`](REVIEW.md) / [`REVIEW.en.md`](REVIEW.en.md) | 经 `CLI 0.47.7` 导出的 **6 章分组**单页人类审阅稿（中文 `173,643 B` / `896` 行 · 英文 `190,238 B` / `896` 行） | 与 `.kdna` 逐字节一致 |
 | [`HISTORY.md`](HISTORY.md) / [`HISTORY.en.md`](HISTORY.en.md) | 《极简沟通》2013–2026 十三年思想演进史（中英双语） | 已就绪 |
 | [`USAGE.md`](USAGE.md) / [`USAGE.en.md`](USAGE.en.md) | 面向人类读者（KDNA Reader）与开发者 / AI Agent（`CLI 0.47.7` / `overview` / `lint` / `activate` / `MCP 0.8.11`）完整实操手册 | 已就绪 |
 | [`EVIDENCE.md`](EVIDENCE.md) / [`EVIDENCE.en.md`](EVIDENCE.en.md) | `v1.0.0 / CLI 0.46.0` 96 次独立零历史隔离会话先导盲测与四资产 528 KB 压测报告（中英双语，弱项如实披露） | 已审定 |
@@ -93,17 +93,17 @@
 | [`LICENSE`](LICENSE) | 中英双语 `CC BY-NC-SA 4.0` 许可全文与张零商业版权保留声明 | 已就绪 |
 | [`.github/workflows/verify-kdna.yml`](.github/workflows/verify-kdna.yml) | GitHub Actions 自动化门禁（`@aikdna/kdna-cli@0.47.7`）：校验双语 `SHA256SUMS`、`validate-input`、`inspect`、`validate --system`、`lint [CLEAN]`、`overview`、`catalog` 预算、`REVIEW*.md` 逐字节一致与公开仓卫生检查 | 已配置 |
 
-> **双语完整性校验摘要（`v1.0.4` · `@aikdna/kdna-cli@0.47.7` 编译与 `kdna lint [CLEAN]` 全绿 · `KDNA Reader v0.3.7-build33` / `v0.3.4 build 30` 零横幅兼容）**：
-> - **中文母语版（`zh-CN`）**：`minimalist-communication-system-1.0.4.zh-CN.kdna` · 体积 `3,509,712 B`（`3.35 MiB`） · `SHA-256`：`33d91b45d22977a6235db106edfad98d9899ec7462305f06c6b94c6b2a58878c` · 6 章盲读目录：`6,725 B`（占 `REVIEW.md` `3.84%`）
-> - **等义英文版（`en`）**：`minimalist-communication-system-1.0.4.en.kdna` · 体积 `3,547,988 B`（`3.38 MiB`） · `SHA-256`：`959b943ee8dcacf89ec2aa82a40c3145c79b085bdeb010c25f814ecdd4137f7e` · 6 章盲读目录：`7,474 B`（占 `REVIEW.en.md` `3.94%`）
-> - **1:1 同构结构坐标**：`asset_uid: uid:minimalist-communication-system` · `46` 项类型化边界 · `60` 条带角色理由 · `51` 条关系边 · `5` 条条件例外 · `checksums: verified_document_2` · `min_loader_version: "0.37.11"`
+> **双语完整性校验摘要（`v1.0.5` · `@aikdna/kdna-cli@0.47.7` 编译与 `kdna lint [CLEAN]` 全绿 · `KDNA Reader v0.3.7-build33` / `v0.3.4 build 30` 零横幅兼容）**：
+> - **中文母语版（`zh-CN`）**：`minimalist-communication-system-1.0.5.zh-CN.kdna` · 体积 `3,592,793 B`（`3.43 MiB`） · `SHA-256`：`1cba8163b82617ff3e83381c415391b872c28eb2b7b2d33419ad080c10534443` · 6 章盲读目录：`6,707 B`（占 `REVIEW.md` `3.84%`）
+> - **等义英文版（`en`）**：`minimalist-communication-system-1.0.5.en.kdna` · 体积 `3,635,265 B`（`3.47 MiB`） · `SHA-256`：`e1ccb740fdf896f391cec7692b031a5c52127e500966288a30c6cd67dd477b8d` · 6 章盲读目录：`7,464 B`（占 `REVIEW.en.md` `3.94%`）
+> - **1:1 同构结构坐标**：`asset_uid: uid:minimalist-communication-system` · `46` 项类型化边界 · `60` 条带角色理由 · `52` 条关系边 · `5` 条条件例外 · `checksums: verified_document_2` · `min_loader_version: "0.37.11"`
 > - **体积说明（`~3.5 MB`）**：当前 `.kdna` 体积约为纯 JSON 单源的 ~20×，原因在于 Container `0.6.0` 为支持确定性分片读取而采用无压缩 `STORED` 封装；上游确定性容器压缩演进见 **`RFC-0024`**（[`aikdna/kdna#484`](https://github.com/aikdna/kdna/issues/484)）。
 
 ### 独立实证摘要（`v1.0.0 / @aikdna/kdna-cli@0.46.0` 先导基线 · 96 次隔离盲测）
 
-> **版本归属诚实声明**：以下 96 次独立零历史隔离会话的 Tier 2 盲测实录于 `2026-11-30` 在 **`v1.0.0`（中文版）+ `@aikdna/kdna-cli@0.46.0`** 上完成。后续版本保持这 6 章 30 条核心判断主干稳定，陆续推出中英双语平行版、完善适用边界与作品级呈现（当前 `v1.0.4` 双语版均已通过 `kdna lint [CLEAN]` 与完整闭包回归，全图最大闭包严格 `= 4`）；我们不借旧版本数据冒充新版本重跑分数。完整记录与局限说明见 [`EVIDENCE.md`](EVIDENCE.md)（英文版见 [`EVIDENCE.en.md`](EVIDENCE.en.md)）。
+> **版本归属诚实声明**：以下 96 次独立零历史隔离会话的 Tier 2 盲测实录于 `2026-11-30` 在 **`v1.0.0`（中文版）+ `@aikdna/kdna-cli@0.46.0`** 上完成。后续版本保持这 6 章 30 条核心判断主干稳定，陆续推出中英双语平行版、完善适用边界与作品级呈现（当前 `v1.0.5` 双语版均已通过 `kdna lint [CLEAN]` 与完整闭包回归，全图最大闭包严格 `= 4`）；我们不借旧版本数据冒充新版本重跑分数。完整记录与局限说明见 [`EVIDENCE.md`](EVIDENCE.md)（英文版见 [`EVIDENCE.en.md`](EVIDENCE.en.md)）。
 
-- **Tier 1 静态与闭包回归**：`30 / 30` 条判断实机 `exact_selection` 全过，单节点最大传递闭包 `4` 条（`v1.0.0` 为 `7,409–15,209 B`，均值 `11,456 B`；当前双语版 51 边下 30 节点传递闭包仍严格 `≤ 4`），结构化条件例外完整渲染，20 项高风险误读检查实现 `20 / 20` 静态防线覆盖。
+- **Tier 1 静态与闭包回归**：`30 / 30` 条判断实机 `exact_selection` 全过，单节点最大传递闭包 `4` 条（`v1.0.0` 为 `7,409–15,209 B`，均值 `11,456 B`；当前双语版 52 边下 30 节点传递闭包仍严格 `≤ 4`），结构化条件例外完整渲染，20 项高风险误读检查实现 `20 / 20` 静态防线覆盖。
 - **Tier 2 单资产 12 题四臂对照**（`v1.0.0 / CLI 0.46.0`，Google `gemini-4-carbon-medium` 在 84 次零历史隔离会话中生成，Anthropic `claude-opus-5-5-medium` 跨家族乱序匿名盲判、`12 / 12` 100% 零 Oracle 泄漏）：
   - 裸模型（Arm A）：**`6 / 12`（`50.0%`）**；
   - 通用 5 条高情商清单（Arm B）：反降至 **`2 / 12`（`16.7%`）**（证实缺少停手边界的泛化口号反而将模型推入话术操控与误杀）；
@@ -130,12 +130,12 @@ sha256sum -c SHA256SUMS
 ```
 
 也可以直接在 GitHub 网页下载单文件使用：
-- 中文母语版（`zh-CN`）：[`minimalist-communication-system-1.0.4.zh-CN.kdna`](https://github.com/Atomspeak/atomspeak-kdna/raw/main/minimalist-communication-system-1.0.4.zh-CN.kdna)
-- 等义英文版（`en`）：[`minimalist-communication-system-1.0.4.en.kdna`](https://github.com/Atomspeak/atomspeak-kdna/raw/main/minimalist-communication-system-1.0.4.en.kdna)
+- 中文母语版（`zh-CN`）：[`minimalist-communication-system-1.0.5.zh-CN.kdna`](https://github.com/Atomspeak/atomspeak-kdna/raw/main/minimalist-communication-system-1.0.5.zh-CN.kdna)
+- 等义英文版（`en`）：[`minimalist-communication-system-1.0.5.en.kdna`](https://github.com/Atomspeak/atomspeak-kdna/raw/main/minimalist-communication-system-1.0.5.en.kdna)
 
 ### 方式一：人类阅读（离线精读整套思想与关系拓扑）
 
-- **使用桌面端 KDNA Reader（推荐）**：前往 AIKDNA 官网免费免登录下载 macOS 原生阅读器（国内入口：[aikdna.cn](https://aikdna.cn) · 海外入口：[aikdna.com](https://aikdna.com) · GitHub 公开镜像：[`v0.3.7-build33`](https://github.com/aikdna/kdna-reader-releases/releases/tag/v0.3.7-build33)），双击打开本仓库的中文或英文 `.kdna` 文件，即可离线查看 6 章判断、边界例外与三维关系拓扑（`v1.0.4` 面向 `min_loader_version: "0.37.11"`，在 `KDNA Reader v0.3.7-build33` 及已冻结基线 `v0.3.4 build 30` 下均零横幅兼容）。
+- **使用桌面端 KDNA Reader（推荐）**：前往 AIKDNA 官网免费免登录下载 macOS 原生阅读器（国内入口：[aikdna.cn](https://aikdna.cn) · 海外入口：[aikdna.com](https://aikdna.com) · GitHub 公开镜像：[`v0.3.7-build33`](https://github.com/aikdna/kdna-reader-releases/releases/tag/v0.3.7-build33)），双击打开本仓库的中文或英文 `.kdna` 文件，即可离线查看 6 章判断、边界例外与三维关系拓扑（`v1.0.5` 面向 `min_loader_version: "0.37.11"`，在 `KDNA Reader v0.3.7-build33` 及已冻结基线 `v0.3.4 build 30` 下均零横幅兼容）。
 - **直接网页通读**：不安装任何软件，直接点开本仓库的 [`REVIEW.md`](REVIEW.md)（或英文版 [`REVIEW.en.md`](REVIEW.en.md)）即可按 **6 个章节分组**通读全部 30 条判断、共享声明与关系说明。
 
 ### 方式二：交给 AI Agent 使用（永久免账号 `CLI 0.47.7` 一键全景 + 两步按需闭合读取）
@@ -145,23 +145,23 @@ sha256sum -c SHA256SUMS
 ```bash
 # 1. 环境自检与一键体检（格式、系统图谱、目录工艺与闭包上限）
 npx -y @aikdna/kdna-cli@0.47.7 doctor --format human
-npx -y @aikdna/kdna-cli@0.47.7 lint minimalist-communication-system-1.0.4.zh-CN.kdna --format human
+npx -y @aikdna/kdna-cli@0.47.7 lint minimalist-communication-system-1.0.5.zh-CN.kdna --format human
 
 # 2. 一屏速览全景（最高问题、共同认识、取舍优先序与顶层边界）
-npx -y @aikdna/kdna-cli@0.47.7 read minimalist-communication-system-1.0.4.zh-CN.kdna \
+npx -y @aikdna/kdna-cli@0.47.7 read minimalist-communication-system-1.0.5.zh-CN.kdna \
   --allow-read --mode overview --format human
 
-# 3. Step 1：读取 6 章分组轻量议题目录（6,725 B，先看清议题与边界）
-npx -y @aikdna/kdna-cli@0.47.7 read minimalist-communication-system-1.0.4.zh-CN.kdna \
+# 3. Step 1：读取 6 章分组轻量议题目录（6,707 B，先看清议题与边界）
+npx -y @aikdna/kdna-cli@0.47.7 read minimalist-communication-system-1.0.5.zh-CN.kdna \
   --allow-read --mode catalog --format human
 
 # 4. Step 2：按当前沟通困境精准选条，容器自动连带拉回成对刹车及完整边界/例外
-npx -y @aikdna/kdna-cli@0.47.7 read minimalist-communication-system-1.0.4.zh-CN.kdna \
+npx -y @aikdna/kdna-cli@0.47.7 read minimalist-communication-system-1.0.5.zh-CN.kdna \
   --allow-read --mode exact_selection \
   --judgment-id princ:ownership-of-emotion-bidirectional --format human
 
 # 5. 进阶：按章节读取、多资产组合或本地原子升级切换（kdna activate）
-npx -y @aikdna/kdna-cli@0.47.7 read minimalist-communication-system-1.0.4.zh-CN.kdna \
+npx -y @aikdna/kdna-cli@0.47.7 read minimalist-communication-system-1.0.5.zh-CN.kdna \
   --allow-read --section sec:state-quadrant --format human
 ```
 

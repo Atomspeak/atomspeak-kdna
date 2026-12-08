@@ -4,6 +4,18 @@
 
 ---
 
+## [1.0.5] - 2026-12-08
+
+### 摘要
+- **作者逐项审定：全资产通俗平实语言打磨（兼顾人类阅读与 AI 协作）**：在完整保留《极简沟通》全部正式术语（三大困局、核心原则、状态象限、目标模型、ACE 自我训练、刺激与回应之间的间隙、渡河之筏、成长中的自己等）、30 条核心判断立场、46 项边界与 5 条条件例外的前提下，系统清理了非本体系的工程/互联网行话与 30 条适用场景开头的中英混排标签，并精简正文末尾的重复性防御措辞，让中英双语版对人类读者更清晰平实、对 AI 助手同样严谨可控。
+- **平衡原则补充第 52 条人身安全保护提醒边（`51 → 52` 条边，全图最大闭包严格保持 `≤ 4`）**：新增 `[qualify] bound:safety-and-abuse-circuit-breaker -> princ:balance-dignity-and-humility`，明确平衡原则用于普通互动中的不卑不亢，一旦遭遇暴力、威胁、跟踪、胁迫控制或严重职场霸凌，不再停留在「劣势中保持自尊」的姿态调整，立即转向人身安全保护与外部求助。更新后关系网络为 **`52` 条类型化边**（`conflict` 5 / `qualify` 29 / `support` 4 / `complement` 14，仅 `princ:balance-dignity-and-humility` 闭包 `3 → 4`，其余 29 条零外溢，传递闭包分布 `size 1: 7 / size 2: 4 / size 3: 2 / size 4: 17`）。
+- **双语 `kdna lint [CLEAN]` 与最新工具链坐标**：由 **`@aikdna/kdna-cli@0.47.7`**（`Core 0.37.16` / `Read 0.13.10`）编译校验，中英双版均实现 **`kdna lint [CLEAN]`（0 系统告警 / 0 工艺建议 / 闭包 max `4/30` / max hops `3`）**，同步校准《十三年演进史》中关于局部片段、系统整体感与提炼过程本身价值的表述。
+  - 简体中文：`minimalist-communication-system-1.0.5.zh-CN.kdna`（`3,592,793 B` / `3.43 MiB` · SHA-256 `1cba8163b82617ff3e83381c415391b872c28eb2b7b2d33419ad080c10534443` · 盲读目录 `6,707 B` · `REVIEW.md` `173,643 B` / 896 行）
+  - 原生英文：`minimalist-communication-system-1.0.5.en.kdna`（`3,635,265 B` / `3.47 MiB` · SHA-256 `e1ccb740fdf896f391cec7692b031a5c52127e500966288a30c6cd67dd477b8d` · 盲读目录 `7,464 B` · `REVIEW.en.md` `190,238 B` / 896 行）
+  - 真实 `kdna diff`（`1.0.4 → 1.0.5`）：中文 `judgments: +0 -0 ~30 =0; conditions: +0 -0 ~2 =10; relations: +1 -0 ~8 =43; other declarations: +1 -0 ~36 =152`；英文 `judgments: +0 -0 ~30 =0; conditions: +0 -0 ~1 =11; relations: +1 -0 ~6 =45; other declarations: +1 -0 ~8 =180`。
+
+---
+
 ## [1.0.4] - 2026-12-08
 
 ### 摘要

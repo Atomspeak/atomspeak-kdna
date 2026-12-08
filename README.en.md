@@ -4,19 +4,19 @@
 
 [![verify-kdna](https://github.com/Atomspeak/atomspeak-kdna/actions/workflows/verify-kdna.yml/badge.svg)](https://github.com/Atomspeak/atomspeak-kdna/actions/workflows/verify-kdna.yml)
 ![KDNA Container 0.6.0](https://img.shields.io/badge/KDNA_Container-0.6.0-1f4e79)
-![Version v1.0.4](https://img.shields.io/badge/Release-v1.0.4_zh--CN_%2B_en-111111)
+![Version v1.0.5](https://img.shields.io/badge/Release-v1.0.5_zh--CN_%2B_en-111111)
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-2f6f4e)](LICENSE)
 [![Evals: 96 Isolated Sessions](https://img.shields.io/badge/Pilot_Evals-96_Isolated_Sessions-4a5568)](EVIDENCE.en.md)
 
 > **Author & Copyright Holder**: Zhang Ling (张零)  
-> **Current Version**: `v1.0.4` — Bilingual Parallel Editions (**English `en`** + **Chinese `zh-CN`**, 1:1 isomorphic structure · Native KDNA Container `0.6.0` · Both `kdna lint [CLEAN]`)  
+> **Current Version**: `v1.0.5` — Bilingual Parallel Editions (**English `en`** + **Chinese `zh-CN`**, 1:1 isomorphic structure · Native KDNA Container `0.6.0` · Both `kdna lint [CLEAN]`)  
 > **Official Homepage**: [`https://atomspeak.github.io/?lang=en`](https://atomspeak.github.io/?lang=en) ([中文主页](https://atomspeak.github.io/))  
 > **Official Public GitHub Repository**: [`https://github.com/Atomspeak/atomspeak-kdna`](https://github.com/Atomspeak/atomspeak-kdna)  
 > **Content License**: `CC BY-NC-SA 4.0` (free for non-commercial use and sharing with attribution—not an OSI commercial open-source license; **all copyright and exclusive commercial rights are reserved solely by Zhang Ling** — see [Copyright & License](#7-copyright-and-license))
 
 This repository holds the publicly available `.kdna` judgment system distilled by **Zhang Ling** from thirteen years of original research, teaching, and practice behind *Minimalist Communication* (《极简沟通》).
 
-Organized around a single center—**reclaiming the capacity to choose when high-stakes conversations turn difficult, rather than being swept away by unexamined automatic reactions**—it distills two published editions and the November 2026 full calibration into **6 chapters, 30 core judgments, 51 typed relationship edges, 5 structured conditional exceptions, and 7 deterministic "accelerator–brake" graph closures**. You can read the entire intellectual skeleton offline in the free desktop **KDNA Reader**, or load it into any compatible AI Agent so your assistant collaborates on off-stage preparation and post-conversation review in alignment with *Minimalist Communication*'s stances, boundaries, and hard stop-lines.
+Organized around a single center—**reclaiming the capacity to choose when high-stakes conversations turn difficult, rather than being swept away by unexamined automatic reactions**—it distills two published editions and the November 2026 full calibration into **6 chapters, 30 core judgments, 52 typed relationship edges, 5 structured conditional exceptions, and 7 deterministic "accelerator–brake" graph closures**. You can read the entire intellectual skeleton offline in the free desktop **KDNA Reader**, or load it into any compatible AI Agent so your assistant collaborates on off-stage preparation and post-conversation review in alignment with *Minimalist Communication*'s stances, boundaries, and hard stop-lines.
 
 ---
 
@@ -45,7 +45,7 @@ Flat files run into structural limits only when a domain contains dozens of inte
 
 1. **A stance shift against "high-EQ" scripts**: Each judgment names what it protects and what cost it accepts (`accepted_cost`), refusing to wrap the same controlling intent in ten diplomatic phrasings—while enforcing a **Zero-False-Positive Pass for Clear Expression** so an AI stops rewriting messages that are already factual, direct, and respectful.
 2. **Deterministic "Accelerator–Brake" graph closure**: Typed `conflict` and reverse `qualify` edges lock principles and stop-lines together at the container layer. When an Agent selects two or three topics relevant to the moment, the CLI automatically pulls in every paired brake—including full `Scope`, `Boundaries`, `Exceptions`, `Misuse`, and inline `Qualified by:` links by default on **`@aikdna/kdna-cli@0.47.7`**—so the model never hits the accelerator without its brakes.
-3. **Hard stage isolation and three safety valves**: Explicitly separates live interaction, off-stage preparation, post-conversation review, and long-term cultivation, locking three red lines into graph closure: (1) stop and verify instead of mind-reading when evidence is thin; (2) never drag the off-stage **ACE** scaffold into a live synchronous exchange; (3) trigger the **Absolute Safety Circuit Breaker** immediately upon violence, coercion, stalking, or unlawful harm.
+3. **Hard live boundaries and three safety valves**: Explicitly separates live interaction, off-stage preparation, post-conversation review, and long-term cultivation, locking three red lines into graph closure: (1) stop and verify instead of mind-reading when evidence is thin; (2) never drag the off-stage **ACE** scaffold into a live synchronous exchange; (3) trigger the **Personal Safety Floor** immediately upon violence, coercion, stalking, or unlawful harm.
 4. **Multi-asset resilience and independent authorship**: When mounting communication, writing, code-review, and compliance systems together, lightweight catalogs (`~7–8 KB` per asset) plus on-demand closure prevent hundreds of flat rules from diluting one another. The file lives locally outside any single chat vendor, backed by Git-friendly canonical JSON sources and semantic `kdna diff` audits across versions.
 
 ---
@@ -61,15 +61,15 @@ Flat files run into structural limits only when a domain contains dozens of inte
 | **Ch. 3** | **Calibrating Beliefs: Core Principles & Self-Cultivation** | 6 | Proactive "fire prevention" over mid-argument firefighting; **Balance** (humility from strength, dignity from weakness), **Path** (pause/async exception on sustained refusal), **Agency** (*"I am responsible for my own emotions"* — never deflect, never over-own, never excuse harm), **Rights** (influence vs. control test); strict self-cultivation brake (never judge others with principles). |
 | **Ch. 4** | **Seeing the Other Person: State Quadrant & Feedback** | 4 | Sole-subject rule: both axes measure the **other person's** lived experience (**Emotional Experience: Good/Poor** × **Perceived Value: Large/Small**); verify-not-mind-read & never average a group; Destructive-state repair (usually emotion first, **with the calibrated Value-First Exception when frustration stems from wasted time or missing critical facts**); 8 pathways & no fake good news. |
 | **Ch. 5** | **Clarifying Needs: Goal Model & Compatible Pathways** | 4 | Four distinctions (**Topic / Need / Specific Goal / Pathway**) & 3 needs (**Influence / Connection / Collaboration**) forming **7 Goal Types (3 Basic + 4 Composite)**; composite trade-offs, compatible pathways & dynamic adjustment; **12 Formal Pathways** (never fabricate "choices of others" without real cases); neutral-tool **Ethical Brake**. |
-| **Ch. 6** | **Off-Stage Practice, Stage Isolation, Real Limits & Evolution** | 7 | Three tools stand independently with distinct mechanisms; **ACE Off-Stage Scaffold** (*Assess / Choose / Establish*) hard-locked out of live conversation; **The Raft for Crossing** & **Separate Ledgers** for review; probability over guarantees & non-communication limits; **Absolute Safety Circuit Breaker**; **Epistemic Humility**; four evolution criteria. |
+| **Ch. 6** | **Off-Stage Practice, Live Boundaries, Real Limits & Evolution** | 7 | Three tools stand independently with distinct mechanisms; **ACE Off-Stage Scaffold** (*Assess / Choose / Establish*) hard-locked out of live conversation; **The Raft for Crossing** & **Separate Ledgers** for review; probability over guarantees & non-communication limits; **Personal Safety Floor**; **Epistemic Humility**; four evolution criteria. |
 
-### 7 Deterministic "Accelerator–Brake" Interlocks (51 Typed Edges · Max Transitive Closure `≤ 4` Everywhere)
+### 7 Deterministic "Accelerator–Brake" Interlocks (52 Typed Edges · Max Transitive Closure `≤ 4` Everywhere)
 
 1. **Anti-script diagnosis / pursuing needs** → pulls **Zero-False-Positive Pass + Influence vs. Control test (with minors/guardianship care boundary) + No-Judging brake + Ethical Brake**
-2. **State Quadrant & Destructive repair** → pulls **Other-Centered sole-subject rule (never weaponized to demand emotional labor) + Anti-mind-reading verification stop + Absolute Safety Circuit Breaker** (plus inline *Value-First* conditional exception)
-3. **Practicing Agency / Path / Balance** → pulls **Self-cultivation-only brake + Right to pause, decline, or walk away + Absolute Safety Circuit Breaker**
+2. **State Quadrant & Destructive repair** → pulls **Other-Centered sole-subject rule (never weaponized to demand emotional labor) + Anti-mind-reading verification stop + Personal Safety Floor** (plus inline *Value-First* conditional exception)
+3. **Practicing Agency / Path / Balance** → pulls **Self-cultivation-only brake + Right to pause, decline, or walk away + Personal Safety Floor**
 4. **Live Three Questions / Tool selection / Practice review** → pulls **ACE hard off-stage lock + Attentional Mode trap + Human–AI live responsibility boundary**
-5. **Trap attribution & state assessment** → pulls **Absolute Safety Circuit Breaker + Mark-unknown anti-mind-reading stop + Epistemic Humility**
+5. **Trap attribution & state assessment** → pulls **Personal Safety Floor + Mark-unknown anti-mind-reading stop + Epistemic Humility**
 6. **Minimalism method & evolution** → pulls **Epistemic Humility (never claim sole scientific law) + Usefulness First, Simplicity Second + Real-world non-communication limits**
 7. ***Choice* as center** ↔ interlocks **Separate Ledgers for review** (neither hiding behind internal choice to dodge external consequences nor erasing genuine self-growth when external constraints hold firm)
 
@@ -77,16 +77,16 @@ Flat files run into structural limits only when a domain contains dozens of inte
 
 ## 4. Repository Map, Checksums & Empirical Evidence
 
-### Bilingual `v1.0.4` Artifacts & Repository Files
+### Bilingual `v1.0.5` Artifacts & Repository Files
 
 | File | Description | Status |
 | :--- | :--- | :--- |
-| [`minimalist-communication-system-1.0.4.en.kdna`](minimalist-communication-system-1.0.4.en.kdna) | Compiled **English (`en`)** `.kdna` asset (`Container 0.6.0`, `@aikdna/kdna-cli@0.47.7`, `checksums: verified_document_2`, `3,547,988 B` / `3.38 MiB`) | `kdna lint [CLEAN]` |
-| [`minimalist-communication-system-1.0.4.zh-CN.kdna`](minimalist-communication-system-1.0.4.zh-CN.kdna) | Compiled **Chinese (`zh-CN`)** `.kdna` asset (`Container 0.6.0`, `@aikdna/kdna-cli@0.47.7`, `checksums: verified_document_2`, `3,509,712 B` / `3.35 MiB`) | `kdna lint [CLEAN]` |
-| [`source/minimalist-communication-system.en.draft.json`](source/minimalist-communication-system.en.draft.json) | Canonical declarative English source (`kdna.draft/1`, `provenance_mode: "works"`, `asset_uid`, `177,912 B`) | `validate-input` 0 errors / 0 advisories |
-| [`source/minimalist-communication-system.draft.json`](source/minimalist-communication-system.draft.json) | Canonical declarative Chinese source (`kdna.draft/1`, `provenance_mode: "works"`, `asset_uid`, `160,510 B`) | `validate-input` 0 errors / 0 advisories |
+| [`minimalist-communication-system-1.0.5.en.kdna`](minimalist-communication-system-1.0.5.en.kdna) | Compiled **English (`en`)** `.kdna` asset (`Container 0.6.0`, `@aikdna/kdna-cli@0.47.7`, `checksums: verified_document_2`, `3,635,265 B` / `3.47 MiB`) | `kdna lint [CLEAN]` |
+| [`minimalist-communication-system-1.0.5.zh-CN.kdna`](minimalist-communication-system-1.0.5.zh-CN.kdna) | Compiled **Chinese (`zh-CN`)** `.kdna` asset (`Container 0.6.0`, `@aikdna/kdna-cli@0.47.7`, `checksums: verified_document_2`, `3,592,793 B` / `3.43 MiB`) | `kdna lint [CLEAN]` |
+| [`source/minimalist-communication-system.en.draft.json`](source/minimalist-communication-system.en.draft.json) | Canonical declarative English source (`kdna.draft/1`, `provenance_mode: "works"`, `asset_uid`, `177,995 B`) | `validate-input` 0 errors / 0 advisories |
+| [`source/minimalist-communication-system.draft.json`](source/minimalist-communication-system.draft.json) | Canonical declarative Chinese source (`kdna.draft/1`, `provenance_mode: "works"`, `asset_uid`, `158,921 B`) | `validate-input` 0 errors / 0 advisories |
 | [`SHA256SUMS`](SHA256SUMS) | Standard SHA-256 verification manifest covering both `.kdna` binaries and both canonical `draft.json` sources | Verified in CI |
-| [`REVIEW.en.md`](REVIEW.en.md) / [`REVIEW.md`](REVIEW.md) | Official 6-chapter single-page human review exports (`CLI 0.47.7`: EN `189,742 B` / `893` lines · ZH `174,995 B` / `893` lines) | Byte-exact in CI |
+| [`REVIEW.en.md`](REVIEW.en.md) / [`REVIEW.md`](REVIEW.md) | Official 6-chapter single-page human review exports (`CLI 0.47.7`: EN `190,238 B` / `896` lines · ZH `173,643 B` / `896` lines) | Byte-exact in CI |
 | [`HISTORY.en.md`](HISTORY.en.md) / [`HISTORY.md`](HISTORY.md) | Thirteen-year intellectual lineage of *Minimalist Communication* (2013–2026) | Ready |
 | [`USAGE.en.md`](USAGE.en.md) / [`USAGE.md`](USAGE.md) | Complete practical guide for human readers (**KDNA Reader**) and AI Agents / developers (`CLI 0.47.7`, `overview`, `lint`, `activate` & `MCP 0.8.11`) | Ready |
 | [`EVIDENCE.en.md`](EVIDENCE.en.md) / [`EVIDENCE.md`](EVIDENCE.md) | 96-session zero-leak pilot blind evaluation & 528 KB four-asset stress test (executed on `v1.0.0` / `CLI 0.46.0`) | Audited |
@@ -96,17 +96,17 @@ Flat files run into structural limits only when a domain contains dozens of inte
 | [`LICENSE`](LICENSE) | Bilingual `CC BY-NC-SA 4.0` full notice + Zhang Ling's exclusive commercial rights reservation | Ready |
 | [`.github/workflows/verify-kdna.yml`](.github/workflows/verify-kdna.yml) | Automated CI gate (`@aikdna/kdna-cli@0.47.7`): `SHA256SUMS`, `validate-input`, `inspect`, `validate --system`, `lint [CLEAN]`, `overview`, bilingual `catalog` budgets, byte-exact `REVIEW*.md` diff & hygiene guard | Configured |
 
-> **Integrity Summary (`v1.0.4` · Built & Verified with `@aikdna/kdna-cli@0.47.7` · Both Editions `kdna lint [CLEAN]` · Zero-banner compatible with `KDNA Reader v0.3.7-build33` & `v0.3.4 build 30`)**:
-> - **English (`en`)**: `minimalist-communication-system-1.0.4.en.kdna` · Size `3,547,988 B` (`3.38 MiB`) · `SHA-256`: `959b943ee8dcacf89ec2aa82a40c3145c79b085bdeb010c25f814ecdd4137f7e` · 6-chapter blind-read catalog: `7,474 B` (`3.94%` of `REVIEW.en.md`)
-> - **Chinese (`zh-CN`)**: `minimalist-communication-system-1.0.4.zh-CN.kdna` · Size `3,509,712 B` (`3.35 MiB`) · `SHA-256`: `33d91b45d22977a6235db106edfad98d9899ec7462305f06c6b94c6b2a58878c` · 6-chapter blind-read catalog: `6,725 B` (`3.84%` of `REVIEW.md`)
-> - **1:1 Isomorphic Structure**: `asset_uid: uid:minimalist-communication-system` · `46` typed boundaries · `60` typed reasons · `51` typed edges · `5` conditional exceptions · `checksums: verified_document_2` · `min_loader_version: "0.37.11"`
+> **Integrity Summary (`v1.0.5` · Built & Verified with `@aikdna/kdna-cli@0.47.7` · Both Editions `kdna lint [CLEAN]` · Zero-banner compatible with `KDNA Reader v0.3.7-build33` & `v0.3.4 build 30`)**:
+> - **English (`en`)**: `minimalist-communication-system-1.0.5.en.kdna` · Size `3,635,265 B` (`3.47 MiB`) · `SHA-256`: `e1ccb740fdf896f391cec7692b031a5c52127e500966288a30c6cd67dd477b8d` · 6-chapter blind-read catalog: `7,464 B` (`3.92%` of `REVIEW.en.md`)
+> - **Chinese (`zh-CN`)**: `minimalist-communication-system-1.0.5.zh-CN.kdna` · Size `3,592,793 B` (`3.43 MiB`) · `SHA-256`: `1cba8163b82617ff3e83381c415391b872c28eb2b7b2d33419ad080c10534443` · 6-chapter blind-read catalog: `6,707 B` (`3.86%` of `REVIEW.md`)
+> - **1:1 Isomorphic Structure**: `asset_uid: uid:minimalist-communication-system` · `46` typed boundaries · `60` typed reasons · `52` typed edges · `5` conditional exceptions · `checksums: verified_document_2` · `min_loader_version: "0.37.11"`
 > - **Artifact Size Note (`~3.5 MB`)**: The compiled `.kdna` binaries are ~20× larger than the plain JSON sources because Container `0.6.0` uses uncompressed `STORED` packaging to support deterministic slice reads. Deterministic container compression is tracked upstream in **`RFC-0024`** ([`aikdna/kdna#484`](https://github.com/aikdna/kdna/issues/484)).
 
 ### Pilot Empirical Evidence Summary (`v1.0.0` Baseline on `@aikdna/kdna-cli@0.46.0` · 96 Isolated Sessions)
 
-> **Version transparency**: The full 96-session Tier 2 blind evaluation below was executed on `2026-11-30` against **`v1.0.0` (`zh-CN`)** using **`@aikdna/kdna-cli@0.46.0`**. Subsequent releases kept the 6-chapter, 30-judgment core stable while introducing the 1:1 English edition, refining boundaries, and polishing reader-facing metadata (current `v1.0.4` bilingual releases passed `kdna lint [CLEAN]` and full closure checks with `max = 4`); we never present pilot scores as a fresh rerun. Full methodology and limitations are documented in [`EVIDENCE.en.md`](EVIDENCE.en.md).
+> **Version transparency**: The full 96-session Tier 2 blind evaluation below was executed on `2026-11-30` against **`v1.0.0` (`zh-CN`)** using **`@aikdna/kdna-cli@0.46.0`**. Subsequent releases kept the 6-chapter, 30-judgment core stable while introducing the 1:1 English edition, refining boundaries, and polishing reader-facing metadata (current `v1.0.5` bilingual releases passed `kdna lint [CLEAN]` and full closure checks with `max = 4`); we never present pilot scores as a fresh rerun. Full methodology and limitations are documented in [`EVIDENCE.en.md`](EVIDENCE.en.md).
 
-- **Tier 1 static & closure regression**: `30 / 30` judgments passed live `exact_selection`, max transitive closure `4` (`7,409–15,209 B`, mean `11,456 B` in `v1.0.0`; `≤ 4` verified preserved across all 30 nodes in both `v1.0.4` bilingual editions with 51 edges), all structured conditional exceptions rendered cleanly, and `20 / 20` high-risk misreading checks statically covered.
+- **Tier 1 static & closure regression**: `30 / 30` judgments passed live `exact_selection`, max transitive closure `4` (`7,409–15,209 B`, mean `11,456 B` in `v1.0.0`; `≤ 4` verified preserved across all 30 nodes in both `v1.0.5` bilingual editions with 52 edges), all structured conditional exceptions rendered cleanly, and `20 / 20` high-risk misreading checks statically covered.
 - **Tier 2 single-asset 12-case 4-arm blind eval** (generated by Google `gemini-4-carbon-medium` in 84 zero-history isolated sessions; judged blindly in randomized order by Anthropic `claude-opus-5-5-medium` with `12 / 12` 100% zero-oracle-leak):
   - Bare model (Arm A): **`6 / 12` (`50.0%`)**
   - Generic 5-rule "high-EQ" checklist (Arm B): dropped to **`2 / 12` (`16.7%`)** — showing that boundary-free politeness slogans actively push models into manipulation and needless rewrites
@@ -131,12 +131,12 @@ shasum -a 256 -c SHA256SUMS   # macOS
 ```
 
 Or download either single `.kdna` file directly from GitHub:
-- English (`en`): [`minimalist-communication-system-1.0.4.en.kdna`](https://github.com/Atomspeak/atomspeak-kdna/raw/main/minimalist-communication-system-1.0.4.en.kdna)
-- Chinese (`zh-CN`): [`minimalist-communication-system-1.0.4.zh-CN.kdna`](https://github.com/Atomspeak/atomspeak-kdna/raw/main/minimalist-communication-system-1.0.4.zh-CN.kdna)
+- English (`en`): [`minimalist-communication-system-1.0.5.en.kdna`](https://github.com/Atomspeak/atomspeak-kdna/raw/main/minimalist-communication-system-1.0.5.en.kdna)
+- Chinese (`zh-CN`): [`minimalist-communication-system-1.0.5.zh-CN.kdna`](https://github.com/Atomspeak/atomspeak-kdna/raw/main/minimalist-communication-system-1.0.5.zh-CN.kdna)
 
 ### Track 1: For Human Readers (Offline Study & Topology Inspection)
 
-- **Desktop KDNA Reader (macOS Apple Silicon, recommended)**: Download the free, account-free native reader from AIKDNA ([aikdna.com](https://aikdna.com/) · Mainland China: [aikdna.cn](https://aikdna.cn/) · GitHub public mirror: [`v0.3.7-build33`](https://github.com/aikdna/kdna-reader-releases/releases/tag/v0.3.7-build33)) and double-click either `.kdna` file to inspect all 6 chapters, conditional exceptions, and the interactive relationship graph completely offline (`v1.0.4` targets `min_loader_version: "0.37.11"` and opens with zero warning banners on both `KDNA Reader v0.3.7-build33` and the frozen `v0.3.4 build 30` baseline).
+- **Desktop KDNA Reader (macOS Apple Silicon, recommended)**: Download the free, account-free native reader from AIKDNA ([aikdna.com](https://aikdna.com/) · Mainland China: [aikdna.cn](https://aikdna.cn/) · GitHub public mirror: [`v0.3.7-build33`](https://github.com/aikdna/kdna-reader-releases/releases/tag/v0.3.7-build33)) and double-click either `.kdna` file to inspect all 6 chapters, conditional exceptions, and the interactive relationship graph completely offline (`v1.0.5` targets `min_loader_version: "0.37.11"` and opens with zero warning banners on both `KDNA Reader v0.3.7-build33` and the frozen `v0.3.4 build 30` baseline).
 - **Direct Web Reading**: Open [`REVIEW.en.md`](REVIEW.en.md) (or [`REVIEW.md`](REVIEW.md) in Chinese) directly on GitHub to read all 30 judgments organized by chapter with zero software required.
 
 ### Track 2: For AI Agents & Developers (Account-Free Offline CLI `0.47.7` · Overview, Lint & Closure)
@@ -145,23 +145,23 @@ Any terminal-capable AI Agent (Claude Code, Codex, Cursor, OpenCode, GitHub Copi
 
 ```bash
 # 1. Unified health check (format, system graph, catalog craft & closure bounds)
-npx -y @aikdna/kdna-cli@0.47.7 lint minimalist-communication-system-1.0.4.en.kdna --format human
+npx -y @aikdna/kdna-cli@0.47.7 lint minimalist-communication-system-1.0.5.en.kdna --format human
 
 # 2. One-shot overview (highest question, worldview, value order, top boundaries)
-npx -y @aikdna/kdna-cli@0.47.7 read minimalist-communication-system-1.0.4.en.kdna \
+npx -y @aikdna/kdna-cli@0.47.7 read minimalist-communication-system-1.0.5.en.kdna \
   --allow-read --mode overview --format human
 
 # 3. Step 1: Read the lightweight 6-chapter catalog first
-npx -y @aikdna/kdna-cli@0.47.7 read minimalist-communication-system-1.0.4.en.kdna \
+npx -y @aikdna/kdna-cli@0.47.7 read minimalist-communication-system-1.0.5.en.kdna \
   --allow-read --mode catalog --format human
 
 # 4. Step 2: Fetch only the 1–4 governing judgments; CLI 0.47.7 returns full paired brakes automatically
-npx -y @aikdna/kdna-cli@0.47.7 read minimalist-communication-system-1.0.4.en.kdna \
+npx -y @aikdna/kdna-cli@0.47.7 read minimalist-communication-system-1.0.5.en.kdna \
   --allow-read --mode exact_selection \
   --judgment-id princ:ownership-of-emotion-bidirectional --format human
 
 # 5. Optional: Read one authored chapter, compose multiple assets, or atomically upgrade via kdna activate
-npx -y @aikdna/kdna-cli@0.47.7 read minimalist-communication-system-1.0.4.en.kdna \
+npx -y @aikdna/kdna-cli@0.47.7 read minimalist-communication-system-1.0.5.en.kdna \
   --allow-read --section sec:state-quadrant --format human
 ```
 

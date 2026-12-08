@@ -4,6 +4,18 @@
 
 ---
 
+## [1.0.4] - 2026-12-08
+
+### 摘要
+- **双语 `kdna lint [CLEAN]` 达成与中文目录精炼**：按 `@aikdna/kdna-cli@0.47.6+` 的中英加权目录工艺检查，将中文版 25 条超长目录问句（`43–56` 语义单元）精炼为干脆自足的短问句（全部 `≤ 38` 单元），中文盲读目录由 `7,788 B` 压轻至 **`6,725 B`（`-13.6%`）**；中英双语版均实现 **`kdna lint [CLEAN]`（0 系统告警 / 0 工艺建议 / 闭包 max `4/30` / max hops `3`）**。
+- **显式 `asset_uid` 与最新工具链全面对齐**：双语单源显式写入 `asset.asset_uid: "uid:minimalist-communication-system"`，原生适配 `kdna activate` 原子切换回滚与 `kdna draft-patch`；同步由 **`@aikdna/kdna-cli@0.47.7`**（`Core 0.37.16` / `Read 0.13.10`）编译校验，推荐搭配 **`@aikdna/kdna-mcp-server@0.8.11`**（Official MCP Registry `io.github.aikdna/kdna-mcp-server`）与 **`KDNA Reader v0.3.7-build33`**（同时向后兼容 `v0.3.4 build 30` 零横幅打开）。
+- **核心判断正文、边界与关系完全不变**：30 条判断主陈述、46 项边界、60 条理由、5 条条件例外与 51 条关系边零改动。
+  - 简体中文：`minimalist-communication-system-1.0.4.zh-CN.kdna`（`3,509,712 B` / `3.35 MiB` · SHA-256 `33d91b45d22977a6235db106edfad98d9899ec7462305f06c6b94c6b2a58878c` · 盲读目录 `6,725 B`）
+  - 原生英文：`minimalist-communication-system-1.0.4.en.kdna`（`3,547,988 B` / `3.38 MiB` · SHA-256 `959b943ee8dcacf89ec2aa82a40c3145c79b085bdeb010c25f814ecdd4137f7e` · 盲读目录 `7,474 B`）
+  - 真实 `kdna diff`（`1.0.3 → 1.0.4`）：中文 `judgments: +0 -0 ~25 =5`（仅精炼 25 条 `focus` 问句）`conditions: =12; relations: =51; other declarations: +1 =187`；英文 `judgments: +0 -0 ~0 =30; conditions: =12; relations: =51; other declarations: +1 =187`。
+
+---
+
 ## [1.0.3] - 2026-12-04
 
 ### 摘要

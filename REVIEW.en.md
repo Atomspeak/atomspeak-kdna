@@ -1,12 +1,12 @@
 # Minimalist Communication Judgment System
 
 - **Asset ID**: `asset:minimalist-communication-system`
-- **Version**: `1.0.3`
+- **Version**: `1.0.4`
 - **Judgments**: 30
 - **Languages**: en
 - **Author**: Zhang Ling
 - **License**: CC-BY-NC-SA-4.0
-- **Digest A**: `sha256:9fd5d1f6534b…`
+- **Digest A**: `sha256:959b943ee8dc…`
 
 > An original communication judgment and self-cultivation system centered on choice, covering the nature of communication, the Three Traps, the Three Live Questions, Core Principles, the State Quadrant, the Goal Model, off-stage ACE practice boundaries, and the safety circuit breaker.
 
@@ -890,3 +890,4 @@
 - **1.0.1 · 2026-12-02T03:30:00Z**: Introduced the 1:1 parallel English edition with embedded integrity checksums and structured boundary annotations.
 - **1.0.2 · 2026-12-02T11:00:00Z**: Clarified guardianship boundaries for minors, reinforced safety and ethics safeguards, and refined the off-stage scope of ACE practice.
 - **1.0.3 · 2026-12-04T08:00:00Z**: Refined asset-level overview, source attributions, and version history into natural reader-facing prose; all 30 core judgments and relationship structure remain unchanged.
+- **1.0.4 · 2026-12-08T00:25:00Z**: Tightened Chinese catalog questions for faster scanning and retrieval, added explicit asset_uid metadata, and aligned with the latest KDNA toolchain; all 30 core judgments, boundaries, and relationships remain unchanged.

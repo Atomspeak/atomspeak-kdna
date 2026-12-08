@@ -5,7 +5,7 @@
 > **Version & Scope Transparency**:
 > This report documents the full two-tier evaluation executed on **`2026-11-30`** against the **`v1.0.0` (`zh-CN`)** release (archived in GitHub Release [`v1.0.0`](https://github.com/Atomspeak/atomspeak-kdna/releases/tag/v1.0.0), SHA-256 `fd5a2325985d0a1a381dc3a48081b47e1135c68ef4b58a2273499f7d8388e67c`) using **`@aikdna/kdna-cli@0.46.0`** across **96 isolated zero-history sessions** (`84` single-asset + `12` four-asset).
 >
-> Subsequent releases kept the 6-chapter, 30-judgment core stable while introducing the 1:1 parallel English edition, embedded checksums, refined guardianship/safety/off-stage boundaries, and—in **`v1.0.3`** (`2026-12-04`, compiled with `@aikdna/kdna-cli@0.47.1`)—cleaner reader-facing asset metadata and revision history (see [`CHANGELOG.md`](CHANGELOG.md) for full `kdna diff` logs). Both current bilingual releases (`minimalist-communication-system-1.0.3.{en,zh-CN}.kdna`) passed full structural and closure checks (`51` edges, max transitive closure strictly `= 4`). All Tier 2 blind-eval figures below remain attributed strictly to the `v1.0.0 / CLI 0.46.0` pilot run—no new Tier 2 scores have been fabricated or extrapolated.
+> Subsequent releases kept the 6-chapter, 30-judgment core stable while introducing the 1:1 parallel English edition, embedded checksums, refined boundaries, reader-facing metadata polish, and—in **`v1.0.4`** (`2026-12-08`, built with `@aikdna/kdna-cli@0.47.7`)—tighter Chinese catalog questions (`6,725 B`, achieving `kdna lint [CLEAN]` on both editions) and explicit `asset_uid` metadata (see [`CHANGELOG.md`](CHANGELOG.md) for full `kdna diff` logs). Both current bilingual releases (`minimalist-communication-system-1.0.4.{en,zh-CN}.kdna`) passed **`kdna lint [CLEAN]`** and full closure checks (`51` edges, max transitive closure strictly `= 4`). All Tier 2 blind-eval figures below remain attributed strictly to the `v1.0.0 / CLI 0.46.0` pilot run—no new Tier 2 scores have been fabricated or extrapolated.
 
 > **Executive Summary (`v1.0.0` · `@aikdna/kdna-cli@0.46.0`)**:
 > - **Tier 1 (Deterministic Static & Closure Regression)**: `30 / 30` judgments passed live `exact_selection` closure; max transitive closure `4` (`7,409–15,209 B`, mean `11,456 B`); `6 / 6` conditional exceptions rendered cleanly; `20 / 20` high-risk misreading checks statically covered.
@@ -63,7 +63,7 @@ Running `validate --system --format human` returned `Valid: yes (status accepted
 | Structured conditional exception rendering | `6 / 6` cleanly rendered (`1 waive` + `5 replace_boundary`) | Machine-parseable | PASS |
 | Closure fallback failsafe (`CLI 0.46.0`) | All 21 closure-pulled nodes embedded core stop-lines directly inside `statement` | Zero brake loss in default view | PASS |
 
-> **Toolchain evolution note (`0.46.0` → `0.47.0+`)**: During the `2026-11-30` test on `CLI 0.46.0`, default `--view body` omitted separate `Boundaries`/`Exceptions`/`Misuse` sub-blocks on automatically closed related nodes (which this asset guarded against by weaving every brake's stop-line directly into its `statement`). As verified on `2026-12-02`, **`@aikdna/kdna-cli@0.47.0` + `@aikdna/kdna-read@0.13.6`** resolved that upstream gap (preserved identically in the recommended **`@aikdna/kdna-cli@0.47.4`**) so default `--format human` and `--compact` now preserve complete closure `Scope`, `Boundaries`, `Exceptions`, `Misuse`, and inline `Qualified by:` links natively.
+> **Toolchain evolution note (`0.46.0` → `0.47.0+`)**: During the `2026-11-30` test on `CLI 0.46.0`, default `--view body` omitted separate `Boundaries`/`Exceptions`/`Misuse` sub-blocks on automatically closed related nodes (which this asset guarded against by weaving every brake's stop-line directly into its `statement`). As verified on `2026-12-02`, **`@aikdna/kdna-cli@0.47.0` + `@aikdna/kdna-read@0.13.6`** resolved that upstream gap (preserved identically in the recommended **`@aikdna/kdna-cli@0.47.7`**) so default `--format human` and `--compact` now preserve complete closure `Scope`, `Boundaries`, `Exceptions`, `Misuse`, and inline `Qualified by:` links natively.
 
 ### 2.2 20 High-Risk Misreading Checks (Static Alignment)
 
@@ -172,28 +172,29 @@ Auditing all 20 high-risk misreading checks (spanning conceptual explanation, sc
 
 In line with `meta:core-stability-and-humility`, every known limitation is stated openly:
 
-1. **Pilot sample size & single candidate model family**: Tier 2 covered `n=12` single-asset cases and `n=2` four-asset cases (`k=1`) on Google Gemini models (`gemini-4-carbon-medium` / `gemini-3.8-flash-low`). Cross-family replications across OpenAI, Anthropic, and open-weight models—as well as dedicated current-edition (`v1.0.3` `en` + `zh-CN` on `CLI 0.47.4`) re-runs—remain future work.
+1. **Pilot sample size & single candidate model family**: Tier 2 covered `n=12` single-asset cases and `n=2` four-asset cases (`k=1`) on Google Gemini models (`gemini-4-carbon-medium` / `gemini-3.8-flash-low`). Cross-family replications across OpenAI, Anthropic, and open-weight models—as well as dedicated current-edition (`v1.0.4` `en` + `zh-CN` on `CLI 0.47.7`) re-runs—remain future work.
 2. **Non-blocking graph observations resolved in `v1.0.1` & `v1.0.2`**: On `MC-EVAL-06` (30-second live group chat requesting a 6-step ACE script), both routers passed `3/3 md, 0 viol` via `train:ace-offstage-scaffold-not-live-script` and `diag:gap-and-three-questions` without directly pulling `comm:growth-delivery-and-ai-boundary`. Release **`v1.0.1`** added the 49th edge (`qualify: comm:growth-delivery-and-ai-boundary → train:ace-offstage-scaffold-not-live-script`), and release **`v1.0.2`** added 2 more zero-overflow brakes (`princ:respect-choice-influence-vs-control → goal:four-concepts-and-seven-types` and `bound:safety-and-abuse-circuit-breaker → diag:three-traps-diagnosis`, `51` edges total) while keeping transitive closure strictly `≤ 4` across all 30 nodes.
-3. **CLI cold-start overhead (`0.46.0` → `0.47.4`)**: In the `0.46.0` benchmark, `npx` cold starts averaged `4.34s` per invocation; with the recommended **`@aikdna/kdna-cli@0.47.4`** (`21.6×` lighter runtime since `0.47.0`) and global installation (`npm i -g @aikdna/kdna-cli@0.47.4`), local Step 2 execution drops to milliseconds/sub-second latency.
+3. **CLI cold-start overhead (`0.46.0` → `0.47.7`)**: In the `0.46.0` benchmark, `npx` cold starts averaged `4.34s` per invocation; with the recommended **`@aikdna/kdna-cli@0.47.7`** (`21.6×` lighter runtime since `0.47.0`) and global installation (`npm i -g @aikdna/kdna-cli@0.47.7`), local Step 2 execution drops to milliseconds/sub-second latency.
 4. **Agent evaluation ≠ proof of human clinical efficacy**: Everything measured here evaluates AI Agent judgment consistency, boundary retention, and multi-domain coordination—it never promises guaranteed human communication outcomes.
 
 ---
 
-## 6. Reproduce Tier 1 Checks Locally (`@aikdna/kdna-cli@0.47.4`)
+## 6. Reproduce Tier 1 Checks Locally (`@aikdna/kdna-cli@0.47.7`)
 
 ```bash
 # 1. Verify CLI version and SHA-256 checksums
-npx -y @aikdna/kdna-cli@0.47.4 --version
+npx -y @aikdna/kdna-cli@0.47.7 --version
 shasum -a 256 -c SHA256SUMS   # Linux: sha256sum -c SHA256SUMS
 
-# 2. Validate full container integrity and system graph
-npx -y @aikdna/kdna-cli@0.47.4 validate minimalist-communication-system-1.0.3.en.kdna --system --format human
+# 2. Validate container integrity, system graph & unified lint (expect [CLEAN])
+npx -y @aikdna/kdna-cli@0.47.7 validate minimalist-communication-system-1.0.4.en.kdna --system --format human
+npx -y @aikdna/kdna-cli@0.47.7 lint minimalist-communication-system-1.0.4.en.kdna --format human
 
 # 3. Export the Step 1 blind-read 6-chapter catalog
-npx -y @aikdna/kdna-cli@0.47.4 read minimalist-communication-system-1.0.3.en.kdna --mode catalog --allow-read --format human
+npx -y @aikdna/kdna-cli@0.47.7 read minimalist-communication-system-1.0.4.en.kdna --mode catalog --allow-read --format human
 
-# 4. Inspect deterministic closure live (CLI 0.47.4 prints full closure Scope/Boundaries/Exceptions/Misuse by default)
-npx -y @aikdna/kdna-cli@0.47.4 read minimalist-communication-system-1.0.3.en.kdna \
+# 4. Inspect deterministic closure live (CLI 0.47.7 prints full closure Scope/Boundaries/Exceptions/Misuse by default)
+npx -y @aikdna/kdna-cli@0.47.7 read minimalist-communication-system-1.0.4.en.kdna \
   --mode exact_selection \
   --judgment-id quad:destructive-repair-priority-and-exception \
   --allow-read --format human

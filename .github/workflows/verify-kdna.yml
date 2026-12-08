@@ -19,18 +19,18 @@ jobs:
     name: Verify bilingual integrity, contract & hygiene
     runs-on: ubuntu-latest
     env:
-      KDNA_CLI: "@aikdna/kdna-cli@0.47.4"
-      ZH_ASSET: "minimalist-communication-system-1.0.3.zh-CN.kdna"
-      EN_ASSET: "minimalist-communication-system-1.0.3.en.kdna"
+      KDNA_CLI: "@aikdna/kdna-cli@0.47.7"
+      ZH_ASSET: "minimalist-communication-system-1.0.4.zh-CN.kdna"
+      EN_ASSET: "minimalist-communication-system-1.0.4.en.kdna"
       ZH_DRAFT: "source/minimalist-communication-system.draft.json"
       EN_DRAFT: "source/minimalist-communication-system.en.draft.json"
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
       - name: Setup Node.js 22
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: "22"
 
@@ -73,6 +73,26 @@ jobs:
             printf '%s\n' "$OUT" | grep -q "Valid: yes (status accepted, format_valid true)"
             printf '%s\n' "$OUT" | grep -q "Diagnostics: none"
             printf '%s\n' "$OUT" | grep -q "System checks: clean"
+          done
+
+      - name: Lint compiled bilingual .kdna containers (0 system warnings, 0 craft advisories)
+        run: |
+          for ASSET in "${ZH_ASSET}" "${EN_ASSET}"; do
+            echo "=== lint: ${ASSET} ==="
+            OUT=$(npx --yes "${KDNA_CLI}" lint "${ASSET}" --format human)
+            printf '%s\n' "$OUT"
+            printf '%s\n' "$OUT" | grep -q "KDNA Lint \[CLEAN\]"
+            printf '%s\n' "$OUT" | grep -q "Tier B · System Warnings (0): clean"
+            printf '%s\n' "$OUT" | grep -q "Tier B · Craft Advisories (0): clean"
+          done
+
+      - name: Smoke-test bilingual overview projection (--mode overview)
+        run: |
+          for ASSET in "${ZH_ASSET}" "${EN_ASSET}"; do
+            echo "=== overview: ${ASSET} ==="
+            OUT=$(npx --yes "${KDNA_CLI}" read "${ASSET}" --mode overview --allow-read --format human)
+            printf '%s\n' "$OUT" | head -n 20
+            printf '%s\n' "$OUT" | grep -q "Read: ready (overview)"
           done
 
       - name: Check bilingual blind-read catalog size (<= 8192 bytes)

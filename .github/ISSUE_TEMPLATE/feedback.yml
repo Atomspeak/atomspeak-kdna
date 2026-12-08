@@ -7,7 +7,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        感谢你使用《极简沟通判断系统》（`v1.0.3` 中英双语 `.kdna` 资产：`minimalist-communication-system-1.0.3.zh-CN.kdna` / `minimalist-communication-system-1.0.3.en.kdna`）。
+        感谢你使用《极简沟通判断系统》（`v1.0.4` 中英双语 `.kdna` 资产：`minimalist-communication-system-1.0.4.zh-CN.kdna` / `minimalist-communication-system-1.0.4.en.kdna`）。
         提交前请先阅读 `CONTRIBUTING.md`：
         - **严禁粘贴真实他人的聊天记录、私人姓名、联系方式、公司内部机密或未经授权的第三方隐私内容**（请全部脱敏改写为匿名情境）；
         - 商业授权、隐私投诉或安全漏洞请勿在此公开提交，请直接发送邮件至 `hi@aikdna.com`（详见 `SECURITY.md`）。

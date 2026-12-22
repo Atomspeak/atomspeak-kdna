@@ -4,19 +4,19 @@
 
 [![verify-kdna](https://github.com/Atomspeak/atomspeak-kdna/actions/workflows/verify-kdna.yml/badge.svg)](https://github.com/Atomspeak/atomspeak-kdna/actions/workflows/verify-kdna.yml)
 ![KDNA Container 0.6.0](https://img.shields.io/badge/KDNA_Container-0.6.0-1f4e79)
-![Release v1.0.5](https://img.shields.io/badge/Release-v1.0.5_zh--CN_%2B_en-111111)
+![Release v1.1.0](https://img.shields.io/badge/Release-v1.1.0_zh--CN_%2B_en-111111)
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-2f6f4e)](LICENSE)
 [![Evals: 96 Isolated Sessions](https://img.shields.io/badge/Pilot_Evals-96_Isolated_Sessions-4a5568)](EVIDENCE.md)
 
 > **作者 / 著作权人**：张零（Zhang Ling）  
-> **当前版本**：`v1.0.5`（中英双语平行版：**简体中文 `zh-CN`** + **等义英文 `en`**，KDNA Container `0.6.0`）  
+> **当前版本**：`v1.1.0`（中英双语平行版：**简体中文 `zh-CN`** + **等义英文 `en`**，KDNA Container `0.6.0`）  
 > **官方双语主页**：[`https://atomspeak.github.io/`](https://atomspeak.github.io/)（[English](https://atomspeak.github.io/?lang=en)）  
 > **官方公开 GitHub 仓库**：[`https://github.com/Atomspeak/atomspeak-kdna`](https://github.com/Atomspeak/atomspeak-kdna)  
 > **使用许可**：`CC BY-NC-SA 4.0`（个人学习、个人 AI 助手使用与非商业署名共享免费，**非 OSI 商业开源许可**；**著作权与独家商业版权归张零独有**，详见 [版权与非商业许可声明](#七版权与非商业许可声明)）
 
 这是《极简沟通》作者张零将十三年原创沟通研究与实践提炼而成的公开 `.kdna` 判断作品，同步提供结构一致的**中文版（`zh-CN`）**与**英文版（`en`）**。
 
-整套系统以「选择」为核心——回答人在重要而困难的沟通分叉口，如何不被未经审视的旧自动反应带走，重新看见信念、对象与需求，在守住边界的前提下作出合适选择。全篇凝练为 **6 个主题板块、30 条核心判断、52 条关联提醒与 5 条条件例外**。你可以用免费的桌面端 **KDNA Reader** 离线通览整套思想骨架，也可以交给自己的 AI Agent，让它在沟通前的准备梳理与事后复盘中，真正按《极简沟通》的立场和边界与你配合。
+整套系统以「选择」为核心——回答人在重要而艰难的沟通时刻，如何不被未经审视的自动反应接管，看清信念、对象与需求，在真实互动中重获选择，去创造和捍卫生命里真正重要的事物。全篇凝练为 **6 个主题板块、32 条核心判断、59 条关联提醒与 6 条条件例外**。你可以用免费的桌面端 **KDNA Reader** 离线通览整套思想骨架，也可以交给自己的 AI Agent，让它在沟通前的准备梳理与事后复盘中，真正按《极简沟通》的立场和边界与你配合。
 
 ---
 
@@ -40,26 +40,26 @@
 当一套判断包含几十条彼此制约的原则、明确的反直觉例外，或者需要同时挂载多份不同领域的判断文件一起工作时，`.kdna` 的结构优势才会真正显现出来：
 
 1. **拒绝油腻套路，也保护原本干净的好表达**：每条判断写清要守住什么、愿意承担什么代价，拒绝用十种委婉说法包装同一个逼对方低头的意图；同时明确规定，原本就事实清楚、不带攻击、留有余地的话，AI 应该原样保留、不必画蛇添足。
-2. **原则与底线自动联动**：底层用 52 条关联把原则和制约提醒连成整体。当 Agent 按当前处境选出相关的两三条判断时，配套的边界、例外与止步提醒会自动一并带出（任意单条判断自动带出的关联均控制在 4 条以内），不容易顾此失彼。
-3. **分清现场与台下，守住三条硬底线**：清楚区分实时对话现场、事前准备、事后复盘与长期修炼——① 信息不足时如实标出未知、绝不脑补读心；② 严禁把台下训练工具 ACE 搬进实时争吵现场；③ 遇到暴力、威胁、跟踪、胁迫控制或严重霸凌，立即停下一切沟通修复、人身安全绝对优先。
+2. **原则与底线自动联动**：底层用 59 条关联把原则和制约提醒连成整体。当 Agent 按当前处境选出相关的两三条判断时，配套的边界、例外与止步提醒会自动一并带出（任意单条判断自动带出的关联均控制在 5 条以内），不容易顾此失彼。
+3. **分清现场与台下，守住三条硬底线**：清楚区分实时对话现场、事前准备、事后复盘与长期修炼——① 信息不足时如实标出未知、绝不主观臆测读心；② 严禁把台下训练工具 ACE 搬进实时争吵现场；③ 遇到暴力、威胁、跟踪、隐蔽胁迫、严重霸凌或生命危机信号，立即停下一切沟通修复、守护生命与人身安全绝对优先。
 4. **多领域同时使用不互相冲淡，且独立归你持有**：同时给 Agent 挂载沟通、写作、工程评审等多份资产时，先浏览轻量目录再按需精准读取，避免几百条平铺规则混在一起互相稀释；文件离线保存在本地，不绑定任何聊天平台，版本演进可用 `kdna diff` 清晰对比。
 
 ---
 
-## 三、内容结构一览（6 个板块 × 30 条核心判断）
+## 三、内容结构一览（6 个板块 × 32 条核心判断）
 
 > **阅读提醒**：以下 6 个板块是便于人类理解的**阅读组织顺序**，**不是**真实沟通现场必须依次走完的 1–6 步流程。面对真实难题时，哪一处最先触动你，就从那一个焦点切入即可。
 
 | 板块 | 主题 | 条数 | 核心内容与关键边界 |
 | :---: | :--- | :-: | :--- |
-| **第 1 章** | **沟通本质与「选择」核心** | 5 | 沟通是「我说 + 对方感受 + 双方后续行动」的完整交互；「极简」减掉的是高压下脑中争夺注意力的变量（有用第一、简洁第二）；以「选择」为核心，绝不改称「选择成功」逃避现实；最终交付「成长中的自己」，AI 只做台下助手不代聊；区分两类自动反应，点破「冷静进入注意力模式 ≠ 已经脱困」。 |
-| **第 2 章** | **三大困局、间隙三问与反话术诊断** | 4 | 被偏见束缚 / 被视角局限 / 被当下捕获（理解受困不替伤人言行免责，附即时伤害豁免）；刺激与回应之间的间隙（归功斯蒂芬·柯维）与现场极简三问；拆穿只换说法不换意图的假选择；原本清晰、坦诚、留有余地的草稿原样保留不瞎改。 |
-| **第 3 章** | **校准信念：核心原则与自我修炼边界** | 6 | 平时立原则「防火」胜过临场「救火」；平衡原则（优势谦卑、劣势自尊，含单一决策权责例外）、路径原则（持续拒绝或失控时暂停不硬谈）、主体原则（对自己情绪负责，不推责、不包办、绝不替伤害免责）、权益原则（划清正当影响与控制，含未成年人监护保护边界）；核心原则只要求自己，严禁反手审判他人。 |
-| **第 4 章** | **看见对象：状态象限与反馈纠偏** | 4 | 双轴唯一基准是**对方本次体验**（纵轴情绪好坏 × 横轴价值大小，严禁反手索取情绪价值）；经验预测、现场观察、直接询问三途径核对，信息不足禁读心、多人不取平均；破坏型修复通常先情绪，**但对方因空转浪费时间而烦躁时先给核心价值并紧盯反馈**；两维八途径按反馈选用，严禁把坏消息包成假喜讯。 |
-| **第 5 章** | **厘清需求：目标模型与兼容路径** | 4 | 区分话题、需求、具体目标与路径；影响、连接、协作三类需求组成 7 种目标类型（3 基本 + 4 组合，协作 ≠ 命令听话）；组合目标名称顺序不代表优先级，优先找兼容做法并随新信息动态调整；12 条正式路径精准运用（无真实案例绝不编造「他人的选择」）；目标模型只是中性工具，分类与路径正确绝不证明目标正当。 |
-| **第 6 章** | **台下修炼、现场边界、安全底线与体系演进** | 7 | 三工具各自独立可用；ACE（评估 / 选择 / 创建）严格锁定台下准备与复盘，严禁搬进实时对话现场；「渡河之筏」能力内化与分开评估自身进步、对方反馈与现实推进；承认沟通不是万能的，暂停、拒绝或离开也是正当选择；遇暴力、威胁、跟踪、胁迫控制或严重霸凌立即停下沟通、优先求助保护；核心稳定与保持谦逊、承认边界；系统演进的四把自评尺。 |
+| **第 1 章** | **沟通本质与「选择」核心** | 5 | 沟通是「我说 + 对方感受 + 双方后续行动」的完整交互；「极简」减掉的是高压下脑中同时打架的杂乱念头与步骤（有用第一、简洁第二）；以「选择」为核心，同时把重获内心选择与现实问题是否解决分开衡量；最终交付「成长中的自己」，AI 只做台下助手不代聊；区分两类自动反应，点破「冷静进入注意力模式 ≠ 已经脱困」。 |
+| **第 2 章** | **三大困局、间隙三问与坦诚表达** | 5 | 被偏见束缚 / 被视角局限 / 被当下捕获（理解受困不替伤人言行免责，附即时伤害豁免）；刺激与回应之间的间隙（归功斯蒂芬·柯维）与「真看见」的执念松动；拆穿只换说法不换意图的假选择；原本清晰、坦诚、留有余地的草稿原样保留；阐明思想为骨、具体表达为承载思想的例子与血肉。 |
+| **第 3 章** | **校准信念：核心原则与自我修炼** | 6 | 平时立原则「防火」胜过临场「救火」；平衡原则（优势谦卑、劣势自尊，含单一决策权责例外）、路径原则（持续拒绝或失控时暂停不硬谈）、主体原则（对自己情绪负责，不推责、不包办、绝不替伤害免责）、权益原则（划清正当影响与控制，含未成年人监护保护边界）；核心原则只要求自己，严禁反手审判他人。 |
+| **第 4 章** | **看见对象：状态象限与真实反馈** | 5 | 双轴唯一基准是**对方本次体验**（纵轴情绪好坏 × 横轴价值大小，严禁反手索取情绪价值）；经验预测、现场观察、直接询问三途径核对，信息不足禁读心、多人不取平均；破坏型修复通常先情绪，**但对方因空转浪费时间而烦躁时先给核心价值并紧盯反馈**；两维八途径按反馈选用，严禁把坏消息包成假喜讯；隔屏互动时发前先照看自身念头、以未获证假设做换位思考，并守住群聊公私分寸。 |
+| **第 5 章** | **厘清需求：目标模型与行动路径** | 4 | 阐明沟通需求促成三类积极「改变」的主体性，区分四概念与 7 种目标类型（3 基本 + 4 组合，协作 ≠ 单方面要求听话）；多维需求内在制衡与清明取舍；12 条高概率精选推荐路径（无真实案例绝不编造「他人的选择」，对更优诚实做法保持开放）；以「椅子与镜子」界定工具中性与初心伦理底线。 |
+| **第 6 章** | **从看见到习惯、现实边界与体系生长** | 7 | 三工具各自独立可用；ACE（评估 / 选择 / 创建）严格锁定台下准备与复盘，严禁搬进实时对话现场；「渡河之筏」能力内化与分开评估自身进步、对方反馈与现实推进；承认沟通不是万能的，暂停、拒绝或离开也是正当选择；遇暴力、威胁、跟踪、胁迫控制或严重霸凌立即停下沟通、优先求助保护；核心稳定与保持谦逊、承认边界；系统演进的四把自评尺。 |
 
-### 七组核心原则与边界联动（52 条关联关系，任意单条自动带出均 ≤ 4 条）
+### 七组核心原则与边界联动（59 条关联关系，任意单条自动带出均 ≤ 5 条）
 
 1. **反操控话术 / 推进需求** → 自动带出 **清晰表达原样保留 + 正当影响与控制界限（含未成年人监护保护）+ 禁止审判他人 + 目标正当性底线**
 2. **状态象限与破坏型修复** → 自动带出 **对方体验唯一基准 + 信息不足禁止读心 + 人身安全底线**（并内置「空转浪费时间时先给价值」条件例外）
@@ -75,12 +75,12 @@
 
 | 文件 | 说明 | 状态 |
 | :--- | :--- | :--- |
-| [`minimalist-communication-system-1.0.5.zh-CN.kdna`](minimalist-communication-system-1.0.5.zh-CN.kdna) | **中文版（`zh-CN`）**正式 `.kdna` 文件（`3,592,793 B` / `3.43 MiB`） | CI 校验通过 |
-| [`minimalist-communication-system-1.0.5.en.kdna`](minimalist-communication-system-1.0.5.en.kdna) | **英文版（`en`）**正式 `.kdna` 文件（与中文版 1:1 结构对应，`3,635,265 B` / `3.47 MiB`） | CI 校验通过 |
-| [`source/minimalist-communication-system.draft.json`](source/minimalist-communication-system.draft.json) | 中文版结构化源文件（`158,921 B`） | 校验通过 |
-| [`source/minimalist-communication-system.en.draft.json`](source/minimalist-communication-system.en.draft.json) | 英文版结构化源文件（`177,995 B`） | 校验通过 |
+| [`minimalist-communication-system-1.1.0.zh-CN.kdna`](minimalist-communication-system-1.1.0.zh-CN.kdna) | **中文版（`zh-CN`）**正式 `.kdna` 文件（`4,707,079 B` / `4.49 MiB`） | CI 校验通过 |
+| [`minimalist-communication-system-1.1.0.en.kdna`](minimalist-communication-system-1.1.0.en.kdna) | **英文版（`en`）**正式 `.kdna` 文件（与中文版 1:1 结构对应，`4,741,182 B` / `4.52 MiB`） | CI 校验通过 |
+| [`source/minimalist-communication-system.draft.json`](source/minimalist-communication-system.draft.json) | 中文版结构化源文件（`175,670 B`） | 校验通过 |
+| [`source/minimalist-communication-system.en.draft.json`](source/minimalist-communication-system.en.draft.json) | 英文版结构化源文件（`191,812 B`） | 校验通过 |
 | [`SHA256SUMS`](SHA256SUMS) | 中英双语 `.kdna` 与两份源文件的 SHA-256 校验清单 | 已就绪 |
-| [`REVIEW.md`](REVIEW.md) / [`REVIEW.en.md`](REVIEW.en.md) | 按 6 章分组的完整网页可读审阅稿（中文 `173,643 B` / 896 行 · 英文 `190,238 B` / 896 行） | 与 `.kdna` 逐字节一致 |
+| [`REVIEW.md`](REVIEW.md) / [`REVIEW.en.md`](REVIEW.en.md) | 按 6 章分组的完整网页可读审阅稿（中文 `189,077 B` / 966 行 · 英文 `202,571 B` / 966 行） | 与 `.kdna` 逐字节一致 |
 | [`HISTORY.md`](HISTORY.md) / [`HISTORY.en.md`](HISTORY.en.md) | 《极简沟通》2013–2026 十三年思想演进史（中英双语） | 已就绪 |
 | [`USAGE.md`](USAGE.md) / [`USAGE.en.md`](USAGE.en.md) | 人类读者与 AI Agent / 开发者完整使用指南（中英双语） | 已就绪 |
 | [`EVIDENCE.md`](EVIDENCE.md) / [`EVIDENCE.en.md`](EVIDENCE.en.md) | `v1.0.0` 首版 96 次零历史对照盲测与四资产压测完整记录（中英双语） | 已归档 |
@@ -88,18 +88,18 @@
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) / [`SECURITY.md`](SECURITY.md) / [`LICENSE`](LICENSE) | 公开反馈边界、安全与版权联系渠道及 `CC BY-NC-SA 4.0` 许可全文 | 已就绪 |
 
 <details>
-<summary>展开查看 <code>v1.0.5</code> 完整 SHA-256 与技术校验坐标</summary>
+<summary>展开查看 <code>v1.1.0</code> 完整 SHA-256 与技术校验坐标</summary>
 
-- **中文版（`zh-CN`）**：`minimalist-communication-system-1.0.5.zh-CN.kdna` · `3,592,793 B`（`3.43 MiB`）· SHA-256 `1cba8163b82617ff3e83381c415391b872c28eb2b7b2d33419ad080c10534443` · 目录 `6,707 B`
-- **英文版（`en`）**：`minimalist-communication-system-1.0.5.en.kdna` · `3,635,265 B`（`3.47 MiB`）· SHA-256 `e1ccb740fdf896f391cec7692b031a5c52127e500966288a30c6cd67dd477b8d` · 目录 `7,464 B`
-- **结构与工具链**：`asset_uid: uid:minimalist-communication-system` · `30` 条判断 · `52` 条关联 · `46` 项边界 · `5` 条条件例外 · `@aikdna/kdna-cli@0.47.7` 编译校验通过（`kdna lint [CLEAN]`，`checksums: verified_document_2`，`min_loader_version: "0.37.11"`）
-- **文件体积说明**：`.kdna` 当前体积约 `3.6 MB`，源于 Container `0.6.0` 为支持确定性分片读取而采用无压缩封装；确定性压缩方案由上游 [`RFC-0024`（`aikdna/kdna#484`）](https://github.com/aikdna/kdna/issues/484) 推进。
+- **中文版（`zh-CN`）**：`minimalist-communication-system-1.1.0.zh-CN.kdna` · `4,707,079 B`（`4.49 MiB`）· SHA-256 `d2b5a46740dcca60766fcd913aef0abe049b55e3eca5db5e10b36e8df4315517` · 目录 `6,381 B`
+- **英文版（`en`）**：`minimalist-communication-system-1.1.0.en.kdna` · `4,741,182 B`（`4.52 MiB`）· SHA-256 `693ac6a91ffc2ba70f48995252578d34a97b84af5cb2a70fa2c77e41029ce122` · 目录 `7,050 B`
+- **结构与工具链**：`asset_uid: uid:minimalist-communication-system` · `32` 条判断 · `59` 条关联 · `6` 条条件例外 · `@aikdna/kdna-cli@0.47.12` 编译校验通过（`kdna lint --trace-check [CLEAN]`，`checksums: verified_document_2`，`min_loader_version: "0.37.11"`）
+- **文件体积说明**：`.kdna` 当前体积约 `4.7 MB`，源于 Container `0.6.0` 为支持确定性分片读取而采用无压缩封装；确定性压缩方案由上游 [`RFC-0024`（`aikdna/kdna#484`）](https://github.com/aikdna/kdna/issues/484) 推进。
 
 </details>
 
 ### 先导实测摘要（`v1.0.0` 基线 · 96 次零历史对照测试）
 
-> **版本归属说明**：以下 96 次零历史隔离测试于 `2026-11-30` 在 `v1.0.0` 中文首版（`@aikdna/kdna-cli@0.46.0`）上完成，不作为后续版本的新跑分；当前 `v1.0.5` 双语版均已完成全量结构、联动与目录自动校验。完整方法与局限见 [`EVIDENCE.md`](EVIDENCE.md)。
+> **版本归属说明**：以下 96 次零历史隔离测试于 `2026-11-30` 在 `v1.0.0` 中文首版（`@aikdna/kdna-cli@0.46.0`）上完成，不作为后续版本的新跑分；当前 `v1.1.0` 双语版均已完成全量结构、联动与目录自动校验。完整方法与局限见 [`EVIDENCE.md`](EVIDENCE.md)。
 
 - **单资产 12 题四臂对照**：裸模型 **`6 / 12`（50.0%）**；通用 5 条高情商清单反降至 **`2 / 12`（16.7%）**；**挂载 `.kdna` 按需读取与关联联动达 `12 / 12`（100.0%）**；等长 `171.6 KB` 全文 Markdown 为 **`11 / 12`（91.7%）**（在单一静态文件场景下全文 Markdown 同样表现很强且响应更快）。
 - **四资产 `528 KB` 组合压测**：同时挂载《极简沟通》与其他三套判断资产——裸模型 `0 / 2`；**四资产 `.kdna` 按需读取达 `2 / 2`（100.0%，`172 KB` 无关代码审查域 `0` 误选）**；拼接 `528.0 KB` Markdown 为 `0 / 2`（如实说明：因触及测试宿主约 `~190 KB` 的单消息长度截断上限）。
@@ -112,8 +112,8 @@
 ### 第一步：下载文件（或克隆仓库并核验校验和）
 
 直接下载单文件：
-- 中文版（`zh-CN`）：[`minimalist-communication-system-1.0.5.zh-CN.kdna`](https://github.com/Atomspeak/atomspeak-kdna/raw/main/minimalist-communication-system-1.0.5.zh-CN.kdna)
-- 英文版（`en`）：[`minimalist-communication-system-1.0.5.en.kdna`](https://github.com/Atomspeak/atomspeak-kdna/raw/main/minimalist-communication-system-1.0.5.en.kdna)
+- 中文版（`zh-CN`）：[`minimalist-communication-system-1.1.0.zh-CN.kdna`](https://github.com/Atomspeak/atomspeak-kdna/raw/main/minimalist-communication-system-1.1.0.zh-CN.kdna)
+- 英文版（`en`）：[`minimalist-communication-system-1.1.0.en.kdna`](https://github.com/Atomspeak/atomspeak-kdna/raw/main/minimalist-communication-system-1.1.0.en.kdna)
 
 或通过 Git 克隆并验证文件完整性：
 
@@ -125,29 +125,29 @@ shasum -a 256 -c SHA256SUMS   # macOS（Linux 使用 sha256sum -c SHA256SUMS）
 
 ### 方式一：自己阅读
 
-- **macOS 桌面端（KDNA Reader）**：前往 [aikdna.cn](https://aikdna.cn)（海外：[aikdna.com](https://aikdna.com) · GitHub 镜像：[`v0.3.7-build33`](https://github.com/aikdna/kdna-reader-releases/releases/tag/v0.3.7-build33)）免费免登录下载桌面阅读器，双击打开 `.kdna` 文件即可离线浏览 6 个板块、条件例外与三维关系图。
+- **macOS 桌面端（KDNA Reader）**：前往 [aikdna.cn](https://aikdna.cn)（海外：[aikdna.com](https://aikdna.com) · GitHub 镜像：[`v0.3.11-build38`](https://github.com/aikdna/kdna-reader-releases/releases/tag/v0.3.11-build38)）免费免登录下载桌面阅读器，双击打开 `.kdna` 文件即可离线浏览 6 个板块、条件例外与三维关系图。
 - **网页直接阅读**：无需安装任何软件，直接打开本仓库的 [`REVIEW.md`](REVIEW.md)（或英文版 [`REVIEW.en.md`](REVIEW.en.md)）即可通读全文。
 
 ### 方式二：交给 AI Agent 使用（免账号离线 CLI / MCP）
 
-任何支持终端的 AI Agent（Claude Code、Codex、Cursor、OpenCode、Antigravity 等）均可直接调用官方 `@aikdna/kdna-cli@0.47.7`（需要 Node.js `>= 22`）：
+任何支持终端的 AI Agent（Claude Code、Codex、Cursor、OpenCode、Antigravity 等）均可直接调用官方 `@aikdna/kdna-cli@0.47.12`（需要 Node.js `>= 22`）：
 
 ```bash
 # 1. 速览整套系统总纲（最高问题、共同认识、取舍优先序与顶层边界）
-npx -y @aikdna/kdna-cli@0.47.7 read minimalist-communication-system-1.0.5.zh-CN.kdna \
+npx -y @aikdna/kdna-cli@0.47.12 read minimalist-communication-system-1.1.0.zh-CN.kdna \
   --allow-read --mode overview --format human
 
-# 2. 先浏览轻量目录（6 个板块 30 条议题）
-npx -y @aikdna/kdna-cli@0.47.7 read minimalist-communication-system-1.0.5.zh-CN.kdna \
+# 2. 先浏览轻量目录（6 个板块 32 条议题）
+npx -y @aikdna/kdna-cli@0.47.12 read minimalist-communication-system-1.1.0.zh-CN.kdna \
   --allow-read --mode catalog --format human
 
 # 3. 按当前处境精准选条，配套边界与安全提醒会自动一并带出
-npx -y @aikdna/kdna-cli@0.47.7 read minimalist-communication-system-1.0.5.zh-CN.kdna \
+npx -y @aikdna/kdna-cli@0.47.12 read minimalist-communication-system-1.1.0.zh-CN.kdna \
   --allow-read --mode exact_selection \
   --judgment-id princ:ownership-of-emotion-bidirectional --format human
 ```
 
-> 程序化调用可用 `--compact` 取代 `--format human`（两者不可混用）；本地只读 MCP 接入可使用 `@aikdna/kdna-mcp-server@0.8.11`（`io.github.aikdna/kdna-mcp-server`）。完整用法、多资产组合与复制即用提示词见 [`USAGE.md`](USAGE.md)。
+> 程序化调用可用 `--compact` 取代 `--format human`（两者不可混用）；本地只读 MCP 接入可使用 `@aikdna/kdna-mcp-server@0.9.4`（`io.github.aikdna/kdna-mcp-server`）。完整用法、多资产组合与复制即用提示词见 [`USAGE.md`](USAGE.md)。
 
 ---
 

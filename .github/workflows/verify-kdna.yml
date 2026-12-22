@@ -4,6 +4,8 @@ on:
   push:
     branches:
       - main
+    tags:
+      - "v*"
   pull_request:
   workflow_dispatch:
 
@@ -19,9 +21,9 @@ jobs:
     name: Verify bilingual integrity, contract & hygiene
     runs-on: ubuntu-latest
     env:
-      KDNA_CLI: "@aikdna/kdna-cli@0.47.7"
-      ZH_ASSET: "minimalist-communication-system-1.0.5.zh-CN.kdna"
-      EN_ASSET: "minimalist-communication-system-1.0.5.en.kdna"
+      KDNA_CLI: "@aikdna/kdna-cli@0.47.12"
+      ZH_ASSET: "minimalist-communication-system-1.1.0.zh-CN.kdna"
+      EN_ASSET: "minimalist-communication-system-1.1.0.en.kdna"
       ZH_DRAFT: "source/minimalist-communication-system.draft.json"
       EN_DRAFT: "source/minimalist-communication-system.en.draft.json"
 
@@ -59,7 +61,7 @@ jobs:
             OUT=$(npx --yes "${KDNA_CLI}" inspect "${ASSET}" --format human)
             printf '%s\n' "$OUT"
             printf '%s\n' "$OUT" | grep -q "Format valid: yes"
-            printf '%s\n' "$OUT" | grep -q "Judgments: 30"
+            printf '%s\n' "$OUT" | grep -q "Judgments: 32"
             printf '%s\n' "$OUT" | grep -q "checksums: verified_document_2"
             printf '%s\n' "$OUT" | grep -q "Diagnostics: none"
           done
@@ -79,11 +81,12 @@ jobs:
         run: |
           for ASSET in "${ZH_ASSET}" "${EN_ASSET}"; do
             echo "=== lint: ${ASSET} ==="
-            OUT=$(npx --yes "${KDNA_CLI}" lint "${ASSET}" --format human)
+            OUT=$(npx --yes "${KDNA_CLI}" lint "${ASSET}" --closure --trace-check --allow-read --format human)
             printf '%s\n' "$OUT"
             printf '%s\n' "$OUT" | grep -q "KDNA Lint \[CLEAN\]"
             printf '%s\n' "$OUT" | grep -q "Tier B · System Warnings (0): clean"
             printf '%s\n' "$OUT" | grep -q "Tier B · Craft Advisories (0): clean"
+            printf '%s\n' "$OUT" | grep -q "Trace Check \[CLEAN\]"
           done
 
       - name: Smoke-test bilingual overview projection (--mode overview)
@@ -119,7 +122,7 @@ jobs:
           printf '%s\n' "$OUT" | grep -q "Read: ready (multi-asset catalog, 2 assets)"
           printf '%s\n' "$OUT" | grep -q "${ZH_ASSET}"
           printf '%s\n' "$OUT" | grep -q "${EN_ASSET}"
-          COUNT=$(printf '%s\n' "$OUT" | grep -c "Catalog (30 judgments)")
+          COUNT=$(printf '%s\n' "$OUT" | grep -c "Catalog (32 judgments)")
           echo "Multi-asset catalogs found: ${COUNT}"
           test "${COUNT}" -eq 2
 
@@ -176,3 +179,82 @@ jobs:
               sys.exit(1)
           print("Public repository hygiene check passed.")
           PY
+
+  release:
+    name: Publish verified bilingual GitHub Release
+    needs: verify
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      ZH_ASSET: "minimalist-communication-system-1.1.0.zh-CN.kdna"
+      EN_ASSET: "minimalist-communication-system-1.1.0.en.kdna"
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Re-verify 4-file checksums and publish bilingual GitHub Release
+        run: |
+          sha256sum -c SHA256SUMS
+          TAG="${GITHUB_REF_NAME}"
+          NOTES_FILE="$(mktemp)"
+          python3 - "${TAG}" "${ZH_ASSET}" "${EN_ASSET}" "${NOTES_FILE}" <<'PY'
+          import hashlib, pathlib, sys
+          tag, zh_name, en_name, out_file = sys.argv[1:5]
+          zh_p, en_p, sum_p = pathlib.Path(zh_name), pathlib.Path(en_name), pathlib.Path("SHA256SUMS")
+          def info(p):
+              b = p.read_bytes()
+              return f"{len(b):,} B", f"{len(b)/(1024*1024):.2f} MiB", hashlib.sha256(b).hexdigest()
+          zh_b, zh_m, zh_h = info(zh_p)
+          en_b, en_m, en_h = info(en_p)
+          sm_b, _, sm_h = info(sum_p)
+          notes = f"""# 《极简沟通判断系统》`{tag}`（中英双语版）
+
+          > 唯一作者与独家商业版权人：**张零（Zhang Ling）** ｜ 内容许可：[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（个人学习、个人 AI 助手挂载与非商业署名共享免费；商业用途须另获书面授权）
+
+          由《极简沟通》作者张零基于十三年原创研究、教学与实践持续打磨而成的双语 `.kdna` 判断作品。本版收录 **6 章 × 32 条核心判断、59 条关联关系与 6 条条件例外**，中英文版本结构 1:1 平行对应，既可由读者在桌面阅读器或网页审阅稿中直接通读，也可交给兼容的 AI Agent 在台下准备与复盘中按情境精准查阅。
+
+          ### 本次常规升级亮点
+
+          - **阐明思想与具体表达的骨肉关系，补齐隔屏与多人群聊分寸（新增 2 条核心判断，共 32 条）**：清晰界定思想、原则与需求理解是由内而外的「骨」，平实坦诚的表达示范则是承载思想、让善意落地的例子与「血肉」；同时针对看不见即时表情语气的文字互动与线上群聊，确立发前向内滤除陷阱式信念、向外以「尚未获证的假设」做换位推演及私事不进公群、断联即停手的清晰分寸。
+          - **深化目标模型与自我修炼的哲学表达，全卷语言进一步凝练通透**：进一步点透沟通需求促成三类积极「改变」的主体性、以「椅子与镜子」界定工具中性与初心责任、阐明十二条推荐路径的减法定位与开放性，并精修全卷主结论与边界行文，阅读节奏更清朗从容。
+          - **强化安全、监护与生命危机联动（共 59 条关联、6 条条件例外）**：完善权益原则与人身安全止步底线的联动，明确面对暴力、隐蔽胁迫、未成年人受侵害或他人生命危机信号时，守护生命与安全保护无条件优先于日常不干涉与保密约定。
+          - **支持最新桌面阅读器与离线工具链**：可直接用免费本地桌面端 **KDNA Reader `v0.3.11-build38`** 打开浏览，或通过 `@aikdna/kdna-cli@0.47.12` / `@aikdna/kdna-mcp-server@0.9.4` 离线接入个人 AI Agent。
+
+          ### 下载与校验
+
+          | 文件 | 语言 | 大小 | SHA-256 |
+          | :--- | :---: | ---: | :--- |
+          | `{zh_name}` | 简体中文 | `{zh_b}` (`{zh_m}`) | `{zh_h}` |
+          | `{en_name}` | English | `{en_b}` (`{en_m}`) | `{en_h}` |
+          | `SHA256SUMS` | 校验清单 | `{sm_b}` | `{sm_h}` |
+
+          ---
+
+          # Minimalist Communication Judgment System `{tag}` (Bilingual Edition)
+
+          > Sole Author & Exclusive Commercial Rights Holder: **Zhang Ling (张零)** · Content License: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (free for personal study, personal AI Agent use, and non-commercial sharing with attribution; commercial use requires prior written authorization)
+
+          A living bilingual `.kdna` judgment work distilled by **Zhang Ling** from thirteen years of original research, teaching, and practice behind *Minimalist Communication*. Version `{tag}` comprises **6 chapters, 32 core judgments, 59 linked safeguards, and 6 conditional exceptions** across 1:1 parallel Chinese (`zh-CN`) and English (`en`) editions—crafted both as a readable philosophical work and as a structured guide for off-stage AI Agent preparation and debriefing.
+
+          - **Thought as bones, concrete phrasing as living flesh, plus screen & group-chat proportion**: Clarifies how grounded example wording embodies inner principles without sliding into manipulative scripts, and defines clear awareness and public-versus-private boundaries for text threads and multi-person group chats.
+          - **Deeper philosophical clarity & crisper prose**: Illuminates human agency toward three kinds of positive change beneath surface topics, the chair-and-mirror neutrality of tools, high-odds pathway recommendations open to better honest practices, and strengthened life-safety and guardianship safeguards (`59` links, `6` conditional exceptions).
+          - **Documentation**: [`README.md`](https://github.com/Atomspeak/atomspeak-kdna/blob/main/README.md) · [`README.en.md`](https://github.com/Atomspeak/atomspeak-kdna/blob/main/README.en.md) · [`REVIEW.md`](https://github.com/Atomspeak/atomspeak-kdna/blob/main/REVIEW.md) · [`REVIEW.en.md`](https://github.com/Atomspeak/atomspeak-kdna/blob/main/REVIEW.en.md) · [`USAGE.md`](https://github.com/Atomspeak/atomspeak-kdna/blob/main/USAGE.md) · [`HISTORY.md`](https://github.com/Atomspeak/atomspeak-kdna/blob/main/HISTORY.md) · [`CHANGELOG.md`](https://github.com/Atomspeak/atomspeak-kdna/blob/main/CHANGELOG.md)
+          """
+          lines = [line[10:] if line.startswith("          ") else line for line in notes.splitlines()]
+          pathlib.Path(out_file).write_text("\n".join(lines).strip() + "\n", encoding="utf-8")
+          PY
+          TITLE="${TAG} — 《极简沟通判断系统》（中英双语版）| Minimalist Communication Judgment System"
+          if gh release view "${TAG}" >/dev/null 2>&1; then
+            gh release edit "${TAG}" --title "${TITLE}" --notes-file "${NOTES_FILE}" --latest
+            gh release upload "${TAG}" "${ZH_ASSET}" "${EN_ASSET}" SHA256SUMS --clobber
+          else
+            gh release create "${TAG}" "${ZH_ASSET}" "${EN_ASSET}" SHA256SUMS \
+              --verify-tag \
+              --title "${TITLE}" \
+              --notes-file "${NOTES_FILE}" \
+              --latest
+          fi

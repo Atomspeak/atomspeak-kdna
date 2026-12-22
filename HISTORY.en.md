@@ -43,7 +43,7 @@ Digging deeper below the State Quadrant surfaced two turning points.
 
 First, emotion matters enormously, yet emotion alone cannot carry the full weight of human communication. Meanwhile, popular talk of "high-EQ communication" was steadily narrowing into slick, people-pleasing phrasing.
 
-Second, most adults already handle routine exchanges well enough. True breakdowns happen in **important, difficult, complex moments**—when feelings spike, positions collide, and real stakes tighten attention. Under that strain, sprawling technique lists collapse. Drawing on subtraction thinking, the 80/20 lens, and first-principles reasoning, Zhang Ling pivoted to minimalism: not trimming word count or pretending hard problems are simple, but **radically reducing the number of variables competing for attention in a tense moment**, focusing on just three entry points—**beliefs, the other person, and real needs**.
+Second, most adults already handle routine exchanges well enough. True breakdowns happen in **important, difficult, complex moments**—when feelings spike, positions collide, and real stakes tighten attention. Under that strain, sprawling technique lists collapse. Drawing on subtraction thinking, the 80/20 lens, and first-principles reasoning, Zhang Ling pivoted to minimalism: not trimming word count or pretending hard problems are simple, but **radically reducing the competing thoughts and steps crowding attention in a tense moment**, focusing on just three entry points—**beliefs, the other person, and real needs**.
 
 During these same years, a second bedrock conviction settled into place: **communication capability is not static conceptual knowledge; it is the result of behavioral practice.**
 
@@ -105,7 +105,7 @@ In October 2026, Zhang Ling published two long essays tracing the full decade-pl
 5. **Establishing *Stable Core, Evolving Practice* and *Humility About Scope***  
    The formal core architecture (Choice, Three Traps, Three Live Questions, four principles, two-axis State Quadrant, Goal Model's 3 needs / 7 types / 12 pathways, ACE's 3 tasks / 6 steps) remains stable while situational practices evolve with evidence—without ever burying the core. Equally, the system stays candid about its scope: honoring classic traditions (*Nonviolent Communication*, *Crucial Conversations*), holding **Usefulness First, Simplicity Second**, stripping away unverified brain-percentage or habit-day claims, and baking four self-evaluation criteria directly into the system itself.
 
-In the same month, Zhang Ling made a decisive openness commitment: setting aside earlier plans to keep the underlying judgment framework behind closed licensing, and releasing the full core system publicly as `.kdna`—starting with the Chinese edition on November 30, 2026, followed by the 1:1 parallel bilingual editions and refined through direct author review into the plain-language current edition (**`v1.0.5`**).
+In the same month, Zhang Ling made a decisive openness commitment: setting aside earlier plans to keep the underlying judgment framework behind closed licensing, and releasing the full core system publicly as `.kdna`—starting with the Chinese edition on November 30, 2026, followed by the 1:1 parallel bilingual editions and continued growing through author reflection from the initial `v1.0.x` series (30 judgments) into **`v1.1.0`** (6 chapters, 32 core judgments, 59 relationships, and 6 conditional exceptions)—illuminating concrete wording as living flesh on conceptual bones, screen-mediated and group-chat boundaries, human agency toward positive change beneath the Goal Model, and the chair-and-mirror neutrality of tools.
 
 ---
 
@@ -115,17 +115,17 @@ In the same month, Zhang Ling made a decisive openness commitment: setting aside
 | :--- | :--- | :--- |
 | **2013–2015** | Pivoted into communication teaching and research; early phase of gathering techniques | Recognized that techniques too numerous to recall under stress fail when needed most |
 | **~2016** | Drew the **State Quadrant** during offline communication workshops | Anchored quality in the *other person's* emotional experience × perceived value |
-| **2016–2019** | Developed Core Principles, Goal Model, and practice philosophy; adopted the name *Minimalist Communication* | Shifted from single-axis emotion focus to subtraction of attention variables + behavioral training |
+| **2016–2019** | Developed Core Principles, Goal Model, and practice philosophy; adopted the name *Minimalist Communication* | Shifted from single-axis emotion focus to focusing on three key entry points + behavioral training |
 | **2020-04** | Published *Minimalist Communication* (`1.0`, China Textile & Apparel Press) | First complete printed presentation of the original framework |
 | **2025-03** | Published *Minimalist Communication 2.0* (Zhejiang Science & Technology Press; substantially rewritten from a blank draft) | Refined foundation from goals to **Needs** (3 needs, 7 types, 12 pathways); completed 8 quadrant pathways & ACE |
 | **2025–2026** | Deep human–AI collaboration; exploratory draft `3.0` → deliberate pause on draft `4.0` → return to first principles | Crystallized **The Three Traps**, **The Raft for Crossing**, **Choice** as center, and **The Three Live Questions**; wrestling with fragmented AI reads and messy raw archives sparked `.kdna` as both format and clarifying craft |
-| **2026-11 / 12** | Completed full system calibration and publicly released bilingual `.kdna` editions (current **`v1.0.5`**) | Finalized off-stage ACE boundary, Value-First repair exception, two automatic reactions, *The Growing Self*, and candid scope limits as a clear `.kdna` work built for both human readers and AI collaboration |
+| **2026-11 / 12** | Completed full system calibration and publicly released bilingual `.kdna` editions (current **`v1.1.0`**) | Finalized off-stage ACE boundary, Value-First repair exception, two automatic reactions, *The Growing Self*, and candid scope limits as a clear `.kdna` work built for both human readers and AI collaboration |
 
-### Restraint in `v1.0.x` and Road Ahead
+### Disciplined Growth of the Core Spine and Road Ahead
 
-The `v1.0.x` series deliberately practices **Usefulness First, Simplicity Second**: converging on **6 chapters × 30 high-purity core judgments** authored and calibrated directly by Zhang Ling, with explicit symmetric tensions and conditional exceptions.
+Across `v1.0.x` (30 judgments) and `v1.1.0` (**6 chapters × 32 core judgments**), this work holds strictly to **Usefulness First, Simplicity Second**: admitting new core judgments only where real human interactions demand a distinct lens (how concrete phrasing embodies inner thought, and how awareness and boundaries hold across screens and group chats), while weaving life-safety and guardianship protection directly into the relationship graph.
 
-Specialized scenario extensions—such as intimate partnerships, intergenerational family conversations, and workplace coordination—were intentionally held back rather than rushed into `v1.0.x`, awaiting line-by-line author review for traceable `v1.1.0` evolution via `kdna diff`.
+Broader scenario extensions—across intimate partnerships, intergenerational family life, and workplace coordination—remain intentionally separate from the core spine, awaiting author review for future companion releases traceable via `kdna diff`.
 
 ---
 

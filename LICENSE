@@ -8,13 +8,12 @@ Copyright (c) 2026 张零 (Zhang Ling). All rights reserved.
 ---------------------------------------------------------------------------------------
 
 1. 著作权与商业版权归属
-   本仓库所载《极简沟通判断系统》（包括但不限于中英双语 `.kdna` 判断资产原件
-   `minimalist-communication-system-*.zh-CN.kdna` / `minimalist-communication-system-*.en.kdna`、
-   双语声明式判断源稿 `source/minimalist-communication-system.draft.json` /
-   `source/minimalist-communication-system.en.draft.json`、`REVIEW.md`、`REVIEW.en.md`、
-   `HISTORY.md`、`HISTORY.en.md`、`USAGE.md`、`USAGE.en.md`、`EVIDENCE.md`、`EVIDENCE.en.md`、
-   `README.md`、`README.en.md` 及相关原创文字与结构编排）的全部著作权与**独家商业版权**归原作者
-   **张零（Zhang Ling）** 独有。
+   本仓库所载《极简沟通判断系统》（Atomspeak Judgment System，包括但不限于中英双语 `.kdna`
+   判断资产原件 `atomspeak-*.zh-CN.kdna` / `atomspeak-*.en.kdna` 及历史归档版本、
+   双语声明式判断源稿 `source/atomspeak.draft.json` / `source/atomspeak.en.draft.json`、
+   `REVIEW.md`、`REVIEW.en.md`、`HISTORY.md`、`HISTORY.en.md`、`USAGE.md`、`USAGE.en.md`、
+   `EVIDENCE.md`、`EVIDENCE.en.md`、`README.md`、`README.en.md` 及相关原创文字与结构编排）
+   的全部著作权与**独家商业版权**归原作者 **张零（Zhang Ling）** 独有。
 
 2. 免费非商业公开共享许可（CC BY-NC-SA 4.0，非 OSI 商业开源许可）
    除另有明确注明外，本作品依据《知识共享 署名-非商业性使用-相同方式共享 4.0 国际许可协议》
@@ -35,8 +34,8 @@ Copyright (c) 2026 张零 (Zhang Ling). All rights reserved.
 3. 商业使用范围与书面授权
    凡以直接或间接获取商业利益、经济回报或付费转化为目的的使用，均属于商业使用，**必须事先取得
    作者张零（Zhang Ling）的书面授权**，包括但不限于：
-   - 将本判断系统（含中英双语 `.kdna`、`source/minimalist-communication-system.draft.json`、
-     `source/minimalist-communication-system.en.draft.json` 或其改写/翻译版本）打包进付费课程、
+   - 将本判断系统（含中英双语 `.kdna`、`source/atomspeak.draft.json`、
+     `source/atomspeak.en.draft.json` 或其改写/翻译版本）打包进付费课程、
      商业培训、企业内训、付费训练营、付费咨询工具包或出版物；
    - 将本判断系统内置、集成或作为核心内容封装于商业软件、商业 SaaS、付费智能体产品、
      付费 API 服务或付费知识库中对外提供；
@@ -46,12 +45,14 @@ Copyright (c) 2026 张零 (Zhang Ling). All rights reserved.
 
 4. 第三方归功与边界说明
    - 本判断系统中提及的外部思想启发（例如斯蒂芬·柯维 Stephen R. Covey 关于“刺激与回应之间的间隙”
-     的表述）其原作著作权归各自原作者所有，本许可不覆盖亦不转让任何第三方权利；
+     的表述）及独立尊重的经典学派（例如《非暴力沟通》《关键对话》）其原作著作权归各自原作者所有，
+     本许可不覆盖亦不转让任何第三方权利；
    - 协议开源与内容非商业共享的明确区隔：`.kdna` 开放文件格式规范与 AIKDNA 开源工具链（如
      `@aikdna/kdna-cli`、`@aikdna/kdna-core`、`@aikdna/kdna-read`、`@aikdna/kdna-mcp-server`）
-     由各自独立开源仓库按 OSI 认可的 Apache-2.0 开源许可另行治理；而本仓库所载《极简沟通》判断
-     资产正文与配套文档采用 `CC BY-NC-SA 4.0` 免费非商业署名共享许可（保留独家商业版权，不称作
-     OSI 定义下的商业开源许可）。`AIKDNA` 与 `KDNA` 相关品牌与标识权利归其权利人保留；
+     由各自独立开源仓库按 OSI 认可的 Apache-2.0 开源许可另行治理；而本仓库所载《极简沟通》
+     （Atomspeak）判断资产正文与配套文档采用 `CC BY-NC-SA 4.0` 免费非商业署名共享许可
+     （保留独家商业版权，不称作 OSI 定义下的商业开源许可）。`AIKDNA`、`KDNA` 与 `Atomspeak`
+     相关品牌与标识权利归各自权利人保留；
    - 本作品为作者原创的沟通方法论与判断系统，按“现状（AS IS）”提供，不构成法律意见、医疗建议、
      心理危机干预或任何效果保证。
 
@@ -60,17 +61,16 @@ English Copyright & License Notice
 ---------------------------------------------------------------------------------------
 
 1. Ownership & Exclusive Commercial Rights
-   All copyright and **exclusive commercial rights** in the *Minimalist Communication
-   Judgment System* (《极简沟通判断系统》) contained in this repository—including both the
-   Chinese and English `.kdna` judgment assets (`minimalist-communication-system-*.zh-CN.kdna`
-   and `minimalist-communication-system-*.en.kdna`), their canonical declarative sources
-   (`source/minimalist-communication-system.draft.json` and
-   `source/minimalist-communication-system.en.draft.json`), `REVIEW.md`, `REVIEW.en.md`,
-   `HISTORY.md`, `HISTORY.en.md`, `USAGE.md`, `USAGE.en.md`, `EVIDENCE.md`, `EVIDENCE.en.md`,
-   `README.md`, `README.en.md`, and original prose/structure—belong solely to the author,
-   **Zhang Ling (张零)**.
+   All copyright and **exclusive commercial rights** in the *Atomspeak Judgment System*
+   (Chinese title: 《极简沟通判断系统》) contained in this repository, including both the
+   Chinese and English `.kdna` judgment assets (`atomspeak-*.zh-CN.kdna` and
+   `atomspeak-*.en.kdna`, plus prior archived releases), their canonical declarative
+   sources (`source/atomspeak.draft.json` and `source/atomspeak.en.draft.json`),
+   `REVIEW.md`, `REVIEW.en.md`, `HISTORY.md`, `HISTORY.en.md`, `USAGE.md`, `USAGE.en.md`,
+   `EVIDENCE.md`, `EVIDENCE.en.md`, `README.md`, `README.en.md`, and original prose and
+   structure, belong solely to the author, **Zhang Ling (张零)**.
 
-2. Free Non-Commercial Public License (CC BY-NC-SA 4.0 — Not an OSI Open-Source License)
+2. Free Non-Commercial Public License (CC BY-NC-SA 4.0, Not an OSI Open-Source License)
    Unless otherwise noted, this work is publicly available under the **Creative Commons
    Attribution-NonCommercial-ShareAlike 4.0 International License (`CC BY-NC-SA 4.0`)**:
    - **You are free to** copy, redistribute, mount in personal AI Agents, study, and adapt
@@ -84,20 +84,20 @@ English Copyright & License Notice
        under the identical `CC BY-NC-SA 4.0` license.
 
 3. Commercial Licensing
-   Any commercial use—including paid courses, commercial training, paid consulting kits,
-   commercial publications, or bundling/embedding into commercial software, SaaS, paid
-   AI agent products, or paid APIs—requires **prior written authorization** from Zhang Ling.
+   Any commercial use (including paid courses, commercial training, paid consulting kits,
+   commercial publications, or bundling and embedding into commercial software, SaaS, paid
+   AI agent products, or paid APIs) requires **prior written authorization** from Zhang Ling.
    Commercial inquiries: hi@aikdna.com
 
 4. Third-Party Attributions, Format Separation & Disclaimer
    - External intellectual inspirations referenced in the work (such as Stephen R. Covey's
-     framing of "the space between stimulus and response") remain the property of their
-     respective authors and are not sublicensed herein.
+     framing of "the space between stimulus and response") and peer traditions respected
+     therein remain the property of their respective authors and are not sublicensed herein.
    - Open-Source Protocol vs. Non-Commercial Content Distinction: The underlying `.kdna`
      container specification and AIKDNA reference tools (`@aikdna/kdna-cli`, `@aikdna/kdna-core`,
      `@aikdna/kdna-read`, `@aikdna/kdna-mcp-server`) are governed separately by their own
      repositories under the OSI-approved Apache-2.0 open-source license. By contrast, the
-     *Minimalist Communication* judgment content in this repository is publicly available under
+     *Atomspeak* judgment content in this repository is publicly available under
      `CC BY-NC-SA 4.0` for free non-commercial use with exclusive commercial rights reserved
      (and is intentionally not described as an OSI commercial open-source license).
    - Provided "AS IS" without warranty of any kind; this work does not constitute legal,

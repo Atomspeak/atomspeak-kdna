@@ -7,7 +7,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        感谢你使用《极简沟通判断系统》（`v1.0.5` 中英双语 `.kdna` 资产：`minimalist-communication-system-1.0.5.zh-CN.kdna` / `minimalist-communication-system-1.0.5.en.kdna`）。
+        感谢你使用《极简沟通判断系统》（Atomspeak Judgment System，`v1.2.0` 中英双语 `.kdna` 资产：`atomspeak-1.2.0.zh-CN.kdna` / `atomspeak-1.2.0.en.kdna`）。
         提交前请先阅读 `CONTRIBUTING.md`：
         - **严禁粘贴真实他人的聊天记录、私人姓名、联系方式、公司内部机密或未经授权的第三方隐私内容**（请全部脱敏改写为匿名情境）；
         - 商业授权、隐私投诉或安全漏洞请勿在此公开提交，请直接发送邮件至 `hi@aikdna.com`（详见 `SECURITY.md`）。
@@ -30,7 +30,7 @@ body:
     id: judgment_ids
     attributes:
       label: 涉及的判断 ID（可选）/ Related Judgment ID(s) (Optional)
-      description: 若涉及具体判断条目，请填写 ID（例如 `quad:destructive-repair-priority-and-exception`、`diag:snf-clear-expression-pass`）
+      description: 若涉及具体判断条目，请填写 ID（例如 `quad:destructive-repair-priority-and-exception`、`diag:preserve-clear-expression`）
       placeholder: "例如：diag:pseudo-choice-and-anti-script"
 
   - type: textarea
@@ -60,5 +60,5 @@ body:
       options:
         - label: 我确认以上内容已完成彻底脱敏，不含任何真实他人隐私、未脱敏聊天记录或保密商业信息。
           required: true
-        - label: 我理解《极简沟通》核心判断系统为张零原创作品，反馈供作者评估后续版本演进，不构成对原作品的外部改写授权。
+        - label: 我理解《极简沟通》（Atomspeak）核心判断系统为张零原创作品，反馈供作者评估后续版本演进，不构成对原作品的外部改写授权。
           required: true

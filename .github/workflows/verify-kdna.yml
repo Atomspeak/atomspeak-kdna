@@ -21,11 +21,11 @@ jobs:
     name: Verify bilingual integrity, contract & hygiene
     runs-on: ubuntu-latest
     env:
-      KDNA_CLI: "@aikdna/kdna-cli@0.47.12"
-      ZH_ASSET: "minimalist-communication-system-1.1.0.zh-CN.kdna"
-      EN_ASSET: "minimalist-communication-system-1.1.0.en.kdna"
-      ZH_DRAFT: "source/minimalist-communication-system.draft.json"
-      EN_DRAFT: "source/minimalist-communication-system.en.draft.json"
+      KDNA_CLI: "@aikdna/kdna-cli@0.48.0"
+      ZH_ASSET: "atomspeak-1.2.0.zh-CN.kdna"
+      EN_ASSET: "atomspeak-1.2.0.en.kdna"
+      ZH_DRAFT: "source/atomspeak.draft.json"
+      EN_DRAFT: "source/atomspeak.en.draft.json"
 
     steps:
       - name: Checkout repository
@@ -52,6 +52,7 @@ jobs:
             printf '%s\n' "$OUT" | grep -q "Valid input: yes"
             printf '%s\n' "$OUT" | grep -q "Diagnostics: none"
             printf '%s\n' "$OUT" | grep -q "Advisories: none"
+            printf '%s\n' "$OUT" | grep -q "CRAFT_CHECKED: CLEAN"
           done
 
       - name: Inspect compiled bilingual .kdna containers (verified_document_2)
@@ -61,7 +62,7 @@ jobs:
             OUT=$(npx --yes "${KDNA_CLI}" inspect "${ASSET}" --format human)
             printf '%s\n' "$OUT"
             printf '%s\n' "$OUT" | grep -q "Format valid: yes"
-            printf '%s\n' "$OUT" | grep -q "Judgments: 32"
+            printf '%s\n' "$OUT" | grep -q "Judgments: 34"
             printf '%s\n' "$OUT" | grep -q "checksums: verified_document_2"
             printf '%s\n' "$OUT" | grep -q "Diagnostics: none"
           done
@@ -122,7 +123,7 @@ jobs:
           printf '%s\n' "$OUT" | grep -q "Read: ready (multi-asset catalog, 2 assets)"
           printf '%s\n' "$OUT" | grep -q "${ZH_ASSET}"
           printf '%s\n' "$OUT" | grep -q "${EN_ASSET}"
-          COUNT=$(printf '%s\n' "$OUT" | grep -c "Catalog (32 judgments)")
+          COUNT=$(printf '%s\n' "$OUT" | grep -c "Catalog (34 judgments)")
           echo "Multi-asset catalogs found: ${COUNT}"
           test "${COUNT}" -eq 2
 
@@ -189,8 +190,8 @@ jobs:
       contents: write
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      ZH_ASSET: "minimalist-communication-system-1.1.0.zh-CN.kdna"
-      EN_ASSET: "minimalist-communication-system-1.1.0.en.kdna"
+      ZH_ASSET: "atomspeak-1.2.0.zh-CN.kdna"
+      EN_ASSET: "atomspeak-1.2.0.en.kdna"
 
     steps:
       - name: Checkout repository
@@ -215,14 +216,14 @@ jobs:
 
           > 唯一作者与独家商业版权人：**张零（Zhang Ling）** ｜ 内容许可：[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（个人学习、个人 AI 助手挂载与非商业署名共享免费；商业用途须另获书面授权）
 
-          由《极简沟通》作者张零基于十三年原创研究、教学与实践持续打磨而成的双语 `.kdna` 判断作品。本版收录 **6 章 × 32 条核心判断、59 条关联关系与 6 条条件例外**，中英文版本结构 1:1 平行对应，既可由读者在桌面阅读器或网页审阅稿中直接通读，也可交给兼容的 AI Agent 在台下准备与复盘中按情境精准查阅。
+          由《极简沟通》（Atomspeak）作者张零基于十三年原创研究、教学与实践持续打磨而成的双语 `.kdna` 判断作品。本版演进至 **7 章 × 34 条核心判断、68 条关联关系与 6 条条件例外**，中英文版本结构 1:1 平行对应，底层的稳定标识 `asset_uid` 完整保留，确保老版本用户可通过 `kdna activate` 与 `kdna diff` 无缝升级。
 
-          ### 本次常规升级亮点
+          ### 本次核心升级亮点
 
-          - **阐明思想与具体表达的骨肉关系，补齐隔屏与多人群聊分寸（新增 2 条核心判断，共 32 条）**：清晰界定思想、原则与需求理解是由内而外的「骨」，平实坦诚的表达示范则是承载思想、让善意落地的例子与「血肉」；同时针对看不见即时表情语气的文字互动与线上群聊，确立发前向内滤除陷阱式信念、向外以「尚未获证的假设」做换位推演及私事不进公群、断联即停手的清晰分寸。
-          - **深化目标模型与自我修炼的哲学表达，全卷语言进一步凝练通透**：进一步点透沟通需求促成三类积极「改变」的主体性、以「椅子与镜子」界定工具中性与初心责任、阐明十二条推荐路径的减法定位与开放性，并精修全卷主结论与边界行文，阅读节奏更清朗从容。
-          - **强化安全、监护与生命危机联动（共 59 条关联、6 条条件例外）**：完善权益原则与人身安全止步底线的联动，明确面对暴力、隐蔽胁迫、未成年人受侵害或他人生命危机信号时，守护生命与安全保护无条件优先于日常不干涉与保密约定。
-          - **支持最新桌面阅读器与离线工具链**：可直接用免费本地桌面端 **KDNA Reader `v0.3.11-build38`** 打开浏览，或通过 `@aikdna/kdna-cli@0.47.12` / `@aikdna/kdna-mcp-server@0.9.4` 离线接入个人 AI Agent。
+          - **新增两条独立承重判断（`7 章 × 34 条`）**：新增「人情温度与真道歉」（保护寒暄、公开留面子、铺台阶与真挚道歉，划清策略性假道歉边界）与「科学实证谦逊与日常不掉书袋」（科学只做安静地基，日常情绪沟通绝不掉书袋，被追问时严格区分机制共振与临床证明并剔除伪科学）。
+          - **核心架构消歧与三层同心圆定型**：唯一界分未经审视的「自动反应」与「习惯性模式下的新习惯」；明确状态象限空间方位与双主体精髓、ACE 依存三工具的台下定位与立体具身准备、重大人生决断不代写红线与跨境危机安全原则；将变与不变安放于内环第一性内核、中环框架工具与外环开放演进，确立终极进化北极星与四把公开标尺。
+          - **英文版正式正名为 `Atomspeak` 并新增科学实证总览**：英文正文与配套文档全面正名为 `Atomspeak`，清扫冗余破折号；配套 `EVIDENCE.md` / `EVIDENCE.en.md` 新增第二部分同行评审文献机制共振、局限与 10 条流行伪科学排雷。
+          - **支持最新桌面阅读器与离线工具链**：可直接用免费本地桌面端 **KDNA Reader `v0.3.11-build38`** 打开浏览，或通过 `@aikdna/kdna-cli@0.48.0` / `@aikdna/kdna-mcp-server@0.10.0` 离线接入个人 AI Agent。
 
           ### 下载与校验
 
@@ -234,20 +235,21 @@ jobs:
 
           ---
 
-          # Minimalist Communication Judgment System `{tag}` (Bilingual Edition)
+          # Atomspeak Judgment System `{tag}` (Bilingual Edition)
 
           > Sole Author & Exclusive Commercial Rights Holder: **Zhang Ling (张零)** · Content License: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (free for personal study, personal AI Agent use, and non-commercial sharing with attribution; commercial use requires prior written authorization)
 
-          A living bilingual `.kdna` judgment work distilled by **Zhang Ling** from thirteen years of original research, teaching, and practice behind *Minimalist Communication*. Version `{tag}` comprises **6 chapters, 32 core judgments, 59 linked safeguards, and 6 conditional exceptions** across 1:1 parallel Chinese (`zh-CN`) and English (`en`) editions—crafted both as a readable philosophical work and as a structured guide for off-stage AI Agent preparation and debriefing.
+          A living bilingual `.kdna` judgment work distilled by **Zhang Ling** from thirteen years of original research, teaching, and practice behind *Atomspeak* (Chinese title: 《极简沟通》). Version `{tag}` comprises **7 chapters, 34 core judgments, 68 linked safeguards, and 6 conditional exceptions** across 1:1 parallel English (`en`) and Chinese (`zh-CN`) editions, preserving the stable underlying `asset_uid` for seamless `kdna activate` and `kdna diff` continuity.
 
-          - **Thought as bones, concrete phrasing as living flesh, plus screen & group-chat proportion**: Clarifies how grounded example wording embodies inner principles without sliding into manipulative scripts, and defines clear awareness and public-versus-private boundaries for text threads and multi-person group chats.
-          - **Deeper philosophical clarity & crisper prose**: Illuminates human agency toward three kinds of positive change beneath surface topics, the chair-and-mirror neutrality of tools, high-odds pathway recommendations open to better honest practices, and strengthened life-safety and guardianship safeguards (`59` links, `6` conditional exceptions).
-          - **Documentation**: [`README.md`](https://github.com/Atomspeak/atomspeak-kdna/blob/main/README.md) · [`README.en.md`](https://github.com/Atomspeak/atomspeak-kdna/blob/main/README.en.md) · [`REVIEW.md`](https://github.com/Atomspeak/atomspeak-kdna/blob/main/REVIEW.md) · [`REVIEW.en.md`](https://github.com/Atomspeak/atomspeak-kdna/blob/main/REVIEW.en.md) · [`USAGE.md`](https://github.com/Atomspeak/atomspeak-kdna/blob/main/USAGE.md) · [`HISTORY.md`](https://github.com/Atomspeak/atomspeak-kdna/blob/main/HISTORY.md) · [`CHANGELOG.md`](https://github.com/Atomspeak/atomspeak-kdna/blob/main/CHANGELOG.md)
+          - **Expanded to 7 chapters × 34 core judgments**: Adds dedicated judgments on human warmth and genuine apology (protecting small talk, public dignity, and heartfelt repair) and on scientific grounding without pedantry (keeping empirical research as a quiet foundation, never lecturing in distress, and separating mechanism resonance from clinical proof).
+          - **Sharper conceptual architecture & cross-era layers**: Clarifies a single class of unexamined automatic reactions vs. new habits in Habitual Mode, exact State Quadrant coordinates, off-stage ACE dependence on the three tools, non-ghostwriting boundaries for major life decisions, cross-border crisis safety discipline, three concentric layers of permanence and evolution, and the Ultimate North Star.
+          - **Official English naming & empirical overview**: Aligns the English edition to **Atomspeak**, tightens prose throughout, and adds Part II to `EVIDENCE.en.md` mapping verified peer-reviewed DOIs, ecological boundaries, and ten communication pseudoscience debunks.
+          - **Documentation**: [`README.md`](https://github.com/Atomspeak/atomspeak-kdna/blob/main/README.md) · [`README.en.md`](https://github.com/Atomspeak/atomspeak-kdna/blob/main/README.en.md) · [`REVIEW.md`](https://github.com/Atomspeak/atomspeak-kdna/blob/main/REVIEW.md) · [`REVIEW.en.md`](https://github.com/Atomspeak/atomspeak-kdna/blob/main/REVIEW.en.md) · [`EVIDENCE.en.md`](https://github.com/Atomspeak/atomspeak-kdna/blob/main/EVIDENCE.en.md) · [`USAGE.en.md`](https://github.com/Atomspeak/atomspeak-kdna/blob/main/USAGE.en.md) · [`HISTORY.en.md`](https://github.com/Atomspeak/atomspeak-kdna/blob/main/HISTORY.en.md) · [`CHANGELOG.md`](https://github.com/Atomspeak/atomspeak-kdna/blob/main/CHANGELOG.md)
           """
           lines = [line[10:] if line.startswith("          ") else line for line in notes.splitlines()]
           pathlib.Path(out_file).write_text("\n".join(lines).strip() + "\n", encoding="utf-8")
           PY
-          TITLE="${TAG} — 《极简沟通判断系统》（中英双语版）| Minimalist Communication Judgment System"
+          TITLE="${TAG} | 《极简沟通判断系统》（中英双语版）| Atomspeak Judgment System"
           if gh release view "${TAG}" >/dev/null 2>&1; then
             gh release edit "${TAG}" --title "${TITLE}" --notes-file "${NOTES_FILE}" --latest
             gh release upload "${TAG}" "${ZH_ASSET}" "${EN_ASSET}" SHA256SUMS --clobber
